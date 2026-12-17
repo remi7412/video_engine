@@ -1,0 +1,1757 @@
+{
+  "NB01_comic_pop_hook": {
+    "id": "NB01_comic_pop_hook",
+    "meta": {
+      "category": "neo_brutalist",
+      "name": "Comic Pop Hook",
+      "desc": "High-contrast neo-brutalist card with thick 4px border, hard shadow, eyebrow pill and pop tags.",
+      "defaultSize": [
+        1080,
+        380
+      ],
+      "defaultY": 410,
+      "sfx": "pop_crisp.wav"
+    },
+    "defaults": {
+      "eyebrow": "RUK JAO • SECRET",
+      "badge": "AI WORKFLOW",
+      "title": "Cartoon Video Banana Hai?",
+      "tags": [
+        "2D & 3D Animation",
+        "100% FREE Trick"
+      ],
+      "bg": "#D4FF00",
+      "secondary": "#FF5E8A",
+      "icon": "bolt"
+    }
+  },
+  "NB02_brutal_split_vs": {
+    "id": "NB02_brutal_split_vs",
+    "meta": {
+      "category": "neo_brutalist",
+      "name": "Brutal Split VS",
+      "desc": "Two colliding high-contrast comic blocks separated by an energetic popping VS badge.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 410,
+      "sfx": "punch_hit.wav"
+    },
+    "defaults": {
+      "leftLabel": "OLD WAY",
+      "leftText": "5 Ghante Editing",
+      "rightLabel": "AI SKILL",
+      "rightText": "5 Min Mein Ready",
+      "vsText": "VS",
+      "leftBg": "#FFFFFF",
+      "rightBg": "#D4FF00",
+      "badgeBg": "#FF5E8A"
+    }
+  },
+  "NB03_sticker_stack_3": {
+    "id": "NB03_sticker_stack_3",
+    "meta": {
+      "category": "neo_brutalist",
+      "name": "Sticker Stack 3",
+      "desc": "Three stacked tilted neo-brutalist sticker strips slapping down sequentially for 3-point lists.",
+      "defaultSize": [
+        1080,
+        400
+      ],
+      "defaultY": 400,
+      "sfx": "pop_dry.wav"
+    },
+    "defaults": {
+      "items": [
+        {
+          "num": "01",
+          "text": "Auto Silence Cut",
+          "tag": "FAST",
+          "bg": "#D4FF00"
+        },
+        {
+          "num": "02",
+          "text": "Word-Lock Captions",
+          "tag": "SYNC",
+          "bg": "#FFFFFF"
+        },
+        {
+          "num": "03",
+          "text": "50+ Motion Designs",
+          "tag": "PRO",
+          "bg": "#FF5E8A",
+          "darkText": false
+        }
+      ]
+    }
+  },
+  "NB04_brutal_alert_banner": {
+    "id": "NB04_brutal_alert_banner",
+    "meta": {
+      "category": "neo_brutalist",
+      "name": "Brutal Alert Banner",
+      "desc": "Black-and-lime hazard striped frame for warnings, common mistakes, and stop hooks.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 400,
+      "sfx": "error_short.wav"
+    },
+    "defaults": {
+      "label": "COMMON MISTAKE",
+      "title": "Ye Galti Mat Karna!",
+      "sub": "Tokens jaldi khatam ho jayenge",
+      "accent": "#D4FF00",
+      "danger": "#FF3B5C"
+    }
+  },
+  "NB05_comic_speech_bubble": {
+    "id": "NB05_comic_speech_bubble",
+    "meta": {
+      "category": "neo_brutalist",
+      "name": "Comic Speech Bubble",
+      "desc": "Comic vector speech bubble with tail, halftone corner accents, and reacting pill.",
+      "defaultSize": [
+        1080,
+        370
+      ],
+      "defaultY": 400,
+      "sfx": "pop_bubble.wav"
+    },
+    "defaults": {
+      "speaker": "CLIENT BOLTA HAI:",
+      "quote": "Bhai 10 min mein edit chahiye!",
+      "reaction": "SOLVED WITH AI",
+      "bg": "#FFFFFF",
+      "accent": "#D4FF00"
+    }
+  },
+  "NB06_brutal_step_pill": {
+    "id": "NB06_brutal_step_pill",
+    "meta": {
+      "category": "neo_brutalist",
+      "name": "Brutal Step Card",
+      "desc": "Numbered bold tutorial step card with animated step progress ribbon.",
+      "defaultSize": [
+        1080,
+        310
+      ],
+      "defaultY": 410,
+      "sfx": "click_mech.wav"
+    },
+    "defaults": {
+      "step": "STEP 01",
+      "total": "OF 03",
+      "title": "Silence Trim + 9:16 Prep",
+      "sub": "Auto-Editor se zero A/V drift cuts",
+      "progress": 0.35,
+      "bg": "#FFFFFF",
+      "accent": "#D4FF00"
+    }
+  },
+  "NB07_price_drop_slash": {
+    "id": "NB07_price_drop_slash",
+    "meta": {
+      "category": "neo_brutalist",
+      "name": "Price Drop Slash",
+      "desc": "Animated diagonal slash crossing out old price/cost and popping the new value.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 410,
+      "sfx": "coin_win.wav",
+      "sfxCues": [
+        {
+          "offset": 0.28,
+          "file": "swoosh_whip.wav",
+          "gain_db": -11
+        },
+        {
+          "offset": 0.52,
+          "file": "coin_win.wav",
+          "gain_db": -8
+        }
+      ]
+    },
+    "defaults": {
+      "eyebrow": "COST COMPARISON",
+      "oldPrice": "₹9,999/mo",
+      "newPrice": "₹0 FREE",
+      "note": "Local Offline Setup",
+      "bg": "#FFFFFF",
+      "accent": "#D4FF00"
+    }
+  },
+  "AI01_prompt_window": {
+    "id": "AI01_prompt_window",
+    "meta": {
+      "category": "dark_glass_ai",
+      "name": "AI Prompt Window",
+      "desc": "Modern AI prompt window with typing animation and clickable Generate button.",
+      "defaultSize": [
+        1080,
+        360
+      ],
+      "defaultY": 410,
+      "sfx": "keyboard_type.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "model": "CLAUDE + ANTIGRAVITY",
+      "prompt": "Is raw video ko viral reel bana do...",
+      "btnText": "GENERATE"
+    }
+  },
+  "AI02_model_switch_pill": {
+    "id": "AI02_model_switch_pill",
+    "meta": {
+      "category": "dark_glass_ai",
+      "name": "AI Model Switch",
+      "desc": "Floating toggle pill flipping ON mid-beat with crisp theme glow.",
+      "defaultSize": [
+        1080,
+        300
+      ],
+      "defaultY": 410,
+      "sfx": "click_mech.wav",
+      "sfxCues": [
+        {
+          "offset": 0,
+          "file": "swish_fast.wav",
+          "gain_db": -12
+        },
+        {
+          "offset": 0.75,
+          "file": "click_mech.wav",
+          "gain_db": -7
+        }
+      ]
+    },
+    "defaults": {
+      "theme": "mint_ugc",
+      "eyebrow": "AUTO MODE",
+      "title": "Claude + FFmpeg Engine",
+      "offText": "MANUAL",
+      "onText": "ACTIVE",
+      "switchAt": 0.75
+    }
+  },
+  "AI03_audio_eq_voice": {
+    "id": "AI03_audio_eq_voice",
+    "meta": {
+      "category": "dark_glass_ai",
+      "name": "Voice AI Equalizer",
+      "desc": "Studio speech enhancement card with 18 live dancing frequency bars.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 410,
+      "sfx": "ui_scifi_beep.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "title": "RNNoise Voice Polish",
+      "sub": "Studio Crisp • -14 LUFS",
+      "status": "DENOISING"
+    }
+  },
+  "AI04_pipeline_nodes": {
+    "id": "AI04_pipeline_nodes",
+    "meta": {
+      "category": "dark_glass_ai",
+      "name": "AI Workflow Nodes",
+      "desc": "3-step animated workflow node diagram with pulsing connection beam.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 410,
+      "sfx": "tech_data_stream.wav"
+    },
+    "defaults": {
+      "theme": "lavender_soft",
+      "eyebrow": "2-STAGE PIPELINE",
+      "nodes": [
+        "RAW VIDEO",
+        "AI CAPTIONS",
+        "FINAL REEL"
+      ]
+    }
+  },
+  "AI05_scan_hud_box": {
+    "id": "AI05_scan_hud_box",
+    "meta": {
+      "category": "dark_glass_ai",
+      "name": "Cyber Scan HUD",
+      "desc": "Corner-bracket HUD box with vertical laser scan sweep and metric readout.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 410,
+      "sfx": "laser_snap.wav"
+    },
+    "defaults": {
+      "theme": "finance_pro",
+      "tag": "FACE & FRAME CHECK",
+      "title": "IG 4:5 SAFE ZONE LOCKED",
+      "metric": "100%"
+    }
+  },
+  "AI06_tool_dock_bar": {
+    "id": "AI06_tool_dock_bar",
+    "meta": {
+      "category": "dark_glass_ai",
+      "name": "Tool Dock Bar",
+      "desc": "Frosted app dock highlighting creator tools sequentially in a wave.",
+      "defaultSize": [
+        1080,
+        290
+      ],
+      "defaultY": 410,
+      "sfx": "ui_chime_rise.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "label": "INSTALLED STACK",
+      "tools": [
+        "Claude",
+        "Gemini",
+        "FFmpeg",
+        "GSAP"
+      ]
+    }
+  },
+  "AI07_ai_thinking_card": {
+    "id": "AI07_ai_thinking_card",
+    "meta": {
+      "category": "dark_glass_ai",
+      "name": "AI Thinking To Done",
+      "desc": "Animated shimmer thinking state resolving cleanly into a verified done badge.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 410,
+      "sfx": "success_ding.wav",
+      "sfxCues": [
+        {
+          "offset": 0,
+          "file": "ui_scifi_beep.wav",
+          "gain_db": -12
+        },
+        {
+          "offset": 0.9,
+          "file": "success_ding.wav",
+          "gain_db": -8
+        }
+      ]
+    },
+    "defaults": {
+      "theme": "neon_cyber",
+      "thinkingText": "Analyzing speech + faces...",
+      "doneTitle": "Ready in 1.4 Seconds!",
+      "doneSub": "Zero manual keyframing needed",
+      "resolveAt": 0.9
+    }
+  },
+  "PE01_viral_tweet_highlight": {
+    "id": "PE01_viral_tweet_highlight",
+    "meta": {
+      "category": "paper_editorial",
+      "name": "Viral Tweet Highlighter",
+      "desc": "Clean white X/Article card with verified badge and animated neon-lime marker brush wipe.",
+      "defaultSize": [
+        1080,
+        380
+      ],
+      "defaultY": 405,
+      "sfx": "pop_crisp.wav"
+    },
+    "defaults": {
+      "author": "Tech Insider AI",
+      "handle": "@techinsider_in",
+      "prefix": "Creators jo AI workflows use karte hain wo ",
+      "highlight": "3X FASTER",
+      "suffix": " viral Reels nikalte hain!",
+      "accent": "#D4FF00"
+    }
+  },
+  "PE02_torn_ruled_note": {
+    "id": "PE02_torn_ruled_note",
+    "meta": {
+      "category": "paper_editorial",
+      "name": "Torn Ruled Note",
+      "desc": "Scrapbook cream ruled paper with masking tape, jagged edges, highlighter sweep and red ink stroke.",
+      "defaultSize": [
+        1080,
+        410
+      ],
+      "defaultY": 400,
+      "sfx": "paper_flick.wav"
+    },
+    "defaults": {
+      "eyebrow": "SECRET NOTE",
+      "badge": "PRO TIP",
+      "h1": "SIRF PROMPT NAHI,",
+      "h2": "REAL WORKFLOW!",
+      "sub": "56 reusable motion templates",
+      "accent": "#FFE548"
+    }
+  },
+  "PE03_sticky_postit_pop": {
+    "id": "PE03_sticky_postit_pop",
+    "meta": {
+      "category": "paper_editorial",
+      "name": "Sticky Post-It Note",
+      "desc": "Tilted yellow/lime post-it note with pushpin drop-in and handwritten Kalam typography.",
+      "defaultSize": [
+        1080,
+        360
+      ],
+      "defaultY": 405,
+      "sfx": "pop_dry.wav"
+    },
+    "defaults": {
+      "tag": "REMINDER",
+      "note": "Pehle Audio Clean Karo, Phir Captions!",
+      "author": "— Editor Rule #1",
+      "bg": "#FEF08A",
+      "pinColor": "#EF4444"
+    }
+  },
+  "PE04_polaroid_frame": {
+    "id": "PE04_polaroid_frame",
+    "meta": {
+      "category": "paper_editorial",
+      "name": "Polaroid Flash Cutout",
+      "desc": "Instant Polaroid frame with dark matte inner screen, Kalam caption and camera flash pulse.",
+      "defaultSize": [
+        1080,
+        410
+      ],
+      "defaultY": 400,
+      "sfx": "camera_shutter.wav"
+    },
+    "defaults": {
+      "headline": "DAY 01 -> DAY 30",
+      "stat": "+1.2M VIEWS",
+      "caption": "Sirf 1 consistent format...",
+      "accent": "#D4FF00"
+    }
+  },
+  "PE05_red_ink_stamp": {
+    "id": "PE05_red_ink_stamp",
+    "meta": {
+      "category": "paper_editorial",
+      "name": "Red Ink Stamp",
+      "desc": "Editorial kraft/cream card where a bold rotated ink stamp slams down mid-beat.",
+      "defaultSize": [
+        1080,
+        350
+      ],
+      "defaultY": 405,
+      "sfx": "sub_impact.wav",
+      "sfxCues": [
+        {
+          "offset": 0,
+          "file": "paper_flick.wav",
+          "gain_db": -11
+        },
+        {
+          "offset": 0.38,
+          "file": "sub_impact.wav",
+          "gain_db": -7
+        }
+      ]
+    },
+    "defaults": {
+      "title": "Copy-Paste AI Prompts",
+      "sub": "Bina customization ke quality gir jaati hai",
+      "stamp": "REJECTED",
+      "stampColor": "#DC2626",
+      "stampAt": 0.38
+    }
+  },
+  "PE06_news_clipping": {
+    "id": "PE06_news_clipping",
+    "meta": {
+      "category": "paper_editorial",
+      "name": "News Article Clipping",
+      "desc": "Editorial newspaper/magazine cutout with bold headline and animated underline.",
+      "defaultSize": [
+        1080,
+        360
+      ],
+      "defaultY": 405,
+      "sfx": "paper_flip.wav"
+    },
+    "defaults": {
+      "masthead": "THE AI CHRONICLE • 2026",
+      "headline": "Short-Form Creators Shift to Local Pipelines",
+      "stat": "ZERO WATERMARK • 4K READY",
+      "accent": "#D4FF00"
+    }
+  },
+  "PE07_blueprint_sketch": {
+    "id": "PE07_blueprint_sketch",
+    "meta": {
+      "category": "paper_editorial",
+      "name": "Blueprint Schematic",
+      "desc": "Technical blueprint grid card with dashed dimension lines and animated outline.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 405,
+      "sfx": "ui_tone.wav"
+    },
+    "defaults": {
+      "code": "FIG 2.4 // ARCHITECTURE",
+      "title": "1080x1920 SAFE LAYOUT",
+      "dim": "Y: 285px — 1635px",
+      "accent": "#D4FF00"
+    }
+  },
+  "DC01_split_flap_counter": {
+    "id": "DC01_split_flap_counter",
+    "meta": {
+      "category": "data_charts",
+      "name": "Split-Flap Counter",
+      "desc": "Mechanical flip-board tiles rolling numbers live with a tilted accent tape badge.",
+      "defaultSize": [
+        1080,
+        350
+      ],
+      "defaultY": 405,
+      "sfx": "click_mech.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "tape": "LIVE METRIC",
+      "label": "TOTAL REELS GENERATED",
+      "from": 0,
+      "to": 1480,
+      "suffix": "+",
+      "digits": 4
+    }
+  },
+  "DC02_bar_chart_rise": {
+    "id": "DC02_bar_chart_rise",
+    "meta": {
+      "category": "data_charts",
+      "name": "Bar Chart Rise",
+      "desc": "Analytics bar chart with 4 staggered rising bars and peak bar highlight.",
+      "defaultSize": [
+        1080,
+        390
+      ],
+      "defaultY": 400,
+      "sfx": "ui_chime_rise.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "title": "RETENTION BOOST",
+      "bars": [
+        {
+          "label": "RAW",
+          "val": 28
+        },
+        {
+          "label": "CUTS",
+          "val": 52
+        },
+        {
+          "label": "CAPTIONS",
+          "val": 74
+        },
+        {
+          "label": "MOTION",
+          "val": 96,
+          "peak": true
+        }
+      ]
+    }
+  },
+  "DC03_sparkline_growth": {
+    "id": "DC03_sparkline_growth",
+    "meta": {
+      "category": "data_charts",
+      "name": "Sparkline Growth Curve",
+      "desc": "Smooth SVG trend line drawing left-to-right with trailing glow dot and growth badge.",
+      "defaultSize": [
+        1080,
+        350
+      ],
+      "defaultY": 405,
+      "sfx": "riser_short_hit.wav"
+    },
+    "defaults": {
+      "theme": "finance_pro",
+      "label": "REACH MULTIPLIER",
+      "metric": "+340%",
+      "sub": "Hook + Stage 2 Graphics"
+    }
+  },
+  "DC04_donut_progress": {
+    "id": "DC04_donut_progress",
+    "meta": {
+      "category": "data_charts",
+      "name": "Donut Progress Gauge",
+      "desc": "Circular radial progress ring sweeping smoothly to target percent with giant readout.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 405,
+      "sfx": "achievement_bell.wav"
+    },
+    "defaults": {
+      "theme": "mint_ugc",
+      "percent": 96,
+      "title": "AUDIO + FACE SYNC",
+      "sub": "Whisper Word-Level Precision"
+    }
+  },
+  "DC05_before_after_toggle": {
+    "id": "DC05_before_after_toggle",
+    "meta": {
+      "category": "data_charts",
+      "name": "Before After Comparison",
+      "desc": "Split before-vs-after comparison card flipping cleanly to AFTER state.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 405,
+      "sfx": "swish_fast.wav"
+    },
+    "defaults": {
+      "theme": "sunset_pop",
+      "eyebrow": "PRO TRANSFORMATION",
+      "beforeLabel": "RAW FOOTAGE",
+      "beforeSub": "Boring • Dead Air",
+      "afterLabel": "FINAL REEL",
+      "afterSub": "Crisp • Studio Motion"
+    }
+  },
+  "DC06_checklist_ticks": {
+    "id": "DC06_checklist_ticks",
+    "meta": {
+      "category": "data_charts",
+      "name": "Animated Checklist",
+      "desc": "3-row sleek checklist where checkmarks tick off sequentially.",
+      "defaultSize": [
+        1080,
+        380
+      ],
+      "defaultY": 400,
+      "sfx": "success_ding.wav"
+    },
+    "defaults": {
+      "theme": "warm_editorial",
+      "title": "REEL CHECKLIST",
+      "items": [
+        "Silences Trimmed (0 Drift)",
+        "IG 4:5 Safe Framing",
+        "60+ Studio SFX Ready"
+      ]
+    }
+  },
+  "DC07_countdown_timer": {
+    "id": "DC07_countdown_timer",
+    "meta": {
+      "category": "data_charts",
+      "name": "Countdown Timer Bar",
+      "desc": "Digital countdown card with live ticking timer and shrinking progress bar.",
+      "defaultSize": [
+        1080,
+        290
+      ],
+      "defaultY": 405,
+      "sfx": "timer_beeps.wav"
+    },
+    "defaults": {
+      "theme": "neon_cyber",
+      "label": "RENDERING COMPLETE IN",
+      "startSec": 5,
+      "endSec": 0
+    }
+  },
+  "SC01_whatsapp_chat_duo": {
+    "id": "SC01_whatsapp_chat_duo",
+    "meta": {
+      "category": "social_chat",
+      "name": "WhatsApp Chat Duo",
+      "desc": "Two-message chat bubble exchange popping sequentially with animated read ticks.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 405,
+      "sfx": "notify_message.wav"
+    },
+    "defaults": {
+      "theme": "mint_ugc",
+      "inText": "Bhai, ye animation skill kaise banayi?",
+      "outText": "Sirf 1 command + 70 presets ready!",
+      "time": "11:42 PM"
+    }
+  },
+  "SC02_ig_dm_notification": {
+    "id": "SC02_ig_dm_notification",
+    "meta": {
+      "category": "social_chat",
+      "name": "IG DM Notification",
+      "desc": "iOS/Instagram push notification banner sliding in with unread badge.",
+      "defaultSize": [
+        1080,
+        260
+      ],
+      "defaultY": 315,
+      "sfx": "notify_double_ping.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "app": "INSTAGRAM DM",
+      "sender": "client_agency",
+      "message": "Link bhejo bhai, setup karwana hai!",
+      "time": "now"
+    }
+  },
+  "SC03_yt_subscribe_pill": {
+    "id": "SC03_yt_subscribe_pill",
+    "meta": {
+      "category": "social_chat",
+      "name": "Subscribe & Bell Click",
+      "desc": "Creator channel bar with animated pointer clicking SUBSCRIBE into SUBSCRIBED + bell ring.",
+      "defaultSize": [
+        1080,
+        290
+      ],
+      "defaultY": 1180,
+      "sfx": "click_mouse.wav",
+      "sfxCues": [
+        {
+          "offset": 0,
+          "file": "swish_fast.wav",
+          "gain_db": -12
+        },
+        {
+          "offset": 0.85,
+          "file": "click_mouse.wav",
+          "gain_db": -8
+        },
+        {
+          "offset": 0.98,
+          "file": "notify_bell_bright.wav",
+          "gain_db": -11
+        }
+      ]
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "channel": "akshayjoshi",
+      "subs": "120K+ Creators",
+      "beforeBtn": "SUBSCRIBE",
+      "afterBtn": "SUBSCRIBED"
+    }
+  },
+  "SC04_ig_comment_pop": {
+    "id": "SC04_ig_comment_pop",
+    "meta": {
+      "category": "social_chat",
+      "name": "IG Comment Card",
+      "desc": "Instagram comment popup with profile ring, comment text, and bouncing heart like.",
+      "defaultSize": [
+        1080,
+        310
+      ],
+      "defaultY": 410,
+      "sfx": "pop_crisp.wav"
+    },
+    "defaults": {
+      "theme": "sunset_pop",
+      "user": "@rahul_edits",
+      "comment": "Bhai ye preset pack link dedo pls!",
+      "likes": "2.4K"
+    }
+  },
+  "SC05_like_save_bar": {
+    "id": "SC05_like_save_bar",
+    "meta": {
+      "category": "social_chat",
+      "name": "Engagement Metric Bar",
+      "desc": "Floating social analytics pill with Likes, Comments, Shares, and Saves counting up live.",
+      "defaultSize": [
+        1080,
+        270
+      ],
+      "defaultY": 410,
+      "sfx": "coin_unlock.wav"
+    },
+    "defaults": {
+      "theme": "lavender_soft",
+      "likes": 48200,
+      "comments": 1940,
+      "shares": 12500,
+      "saves": 31800
+    }
+  },
+  "SC06_search_autocomplete": {
+    "id": "SC06_search_autocomplete",
+    "meta": {
+      "category": "social_chat",
+      "name": "Search Bar Autocomplete",
+      "desc": "Clean search bar typing a query live and revealing top 2 autocomplete pills.",
+      "defaultSize": [
+        1080,
+        380
+      ],
+      "defaultY": 400,
+      "sfx": "keyboard_typing.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "query": "best ai reel editing skill",
+      "suggestions": [
+        "creator_motion_70 (70 presets ready)",
+        "neon-reel-captions (word sync)"
+      ]
+    }
+  },
+  "SC07_story_poll_card": {
+    "id": "SC07_story_poll_card",
+    "meta": {
+      "category": "social_chat",
+      "name": "IG Story Poll Sticker",
+      "desc": "Interactive Story poll card with animated filling percentage bars.",
+      "defaultSize": [
+        1080,
+        360
+      ],
+      "defaultY": 405,
+      "sfx": "pop_bubble.wav"
+    },
+    "defaults": {
+      "theme": "sunset_pop",
+      "question": "YE SKILL CHAHIYE?",
+      "optA": "HAAN BHAI! 🔥",
+      "pctA": 92,
+      "optB": "ABHI NAHI",
+      "pctB": 8
+    }
+  },
+  "TC01_mac_terminal_cmd": {
+    "id": "TC01_mac_terminal_cmd",
+    "meta": {
+      "category": "terminal_code",
+      "name": "macOS Terminal CLI",
+      "desc": "Terminal window typing a CLI command with live success output lines.",
+      "defaultSize": [
+        1080,
+        370
+      ],
+      "defaultY": 405,
+      "sfx": "typewriter_typing.wav"
+    },
+    "defaults": {
+      "theme": "finance_pro",
+      "title": "zsh — render_motion.py",
+      "cmd": "python render_motion.py build beats.json",
+      "out1": "[OK] Loaded 70 animation presets",
+      "out2": "[DONE] Exported final_complete_reel.mp4"
+    }
+  },
+  "TC02_code_diff_card": {
+    "id": "TC02_code_diff_card",
+    "meta": {
+      "category": "terminal_code",
+      "name": "Code Diff Highlight",
+      "desc": "Git diff snippet showing old red line replaced by new highlighted line.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 405,
+      "sfx": "ui_tone.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "file": "pipeline_config.py",
+      "oldLine": "- render_manual_keyframes(slow=True)",
+      "newLine": "+ render_motion(theme='clean_apple', fps=30)"
+    }
+  },
+  "TC03_json_spec_card": {
+    "id": "TC03_json_spec_card",
+    "meta": {
+      "category": "terminal_code",
+      "name": "JSON Config Spotlight",
+      "desc": "Syntax-highlighted JSON card with spotlight bar stepping across keys.",
+      "defaultSize": [
+        1080,
+        360
+      ],
+      "defaultY": 405,
+      "sfx": "click_mech.wav"
+    },
+    "defaults": {
+      "theme": "lavender_soft",
+      "title": "SKILL_SPEC.JSON",
+      "lines": [
+        {
+          "k": "\"design\"",
+          "v": "\"ML01_apple_bento_stat\""
+        },
+        {
+          "k": "\"theme\"",
+          "v": "\"clean_apple\""
+        },
+        {
+          "k": "\"safe_zone\"",
+          "v": "\"IG_4_5_FEED\""
+        }
+      ]
+    }
+  },
+  "TC04_api_request_flow": {
+    "id": "TC04_api_request_flow",
+    "meta": {
+      "category": "terminal_code",
+      "name": "API Request Flow",
+      "desc": "Animated POST endpoint sending a flying signal dot into a 200 OK response pill.",
+      "defaultSize": [
+        1080,
+        290
+      ],
+      "defaultY": 410,
+      "sfx": "ping_notify.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "method": "POST",
+      "endpoint": "/v1/animate",
+      "status": "200 OK",
+      "latency": "42ms"
+    }
+  },
+  "TC05_keyboard_shortcut": {
+    "id": "TC05_keyboard_shortcut",
+    "meta": {
+      "category": "terminal_code",
+      "name": "3D Keycap Shortcut",
+      "desc": "Tactile 3D keyboard shortcut keys pressing down sequentially.",
+      "defaultSize": [
+        1080,
+        310
+      ],
+      "defaultY": 410,
+      "sfx": "click_mech.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "keys": [
+        "CTRL",
+        "SHIFT",
+        "AI"
+      ],
+      "caption": "INSTANT REEL WORKFLOW"
+    }
+  },
+  "TC06_error_to_fixed": {
+    "id": "TC06_error_to_fixed",
+    "meta": {
+      "category": "terminal_code",
+      "name": "Error To Fixed Flip",
+      "desc": "Red error alert card morphing cleanly into a verified FIXED state.",
+      "defaultSize": [
+        1080,
+        300
+      ],
+      "defaultY": 410,
+      "sfx": "success_chime.wav",
+      "sfxCues": [
+        {
+          "offset": 0,
+          "file": "error_short.wav",
+          "gain_db": -10
+        },
+        {
+          "offset": 0.85,
+          "file": "success_chime.wav",
+          "gain_db": -8
+        }
+      ]
+    },
+    "defaults": {
+      "theme": "mint_ugc",
+      "errTitle": "ERROR: A/V DRIFT DETECTED",
+      "errSub": "FFmpeg frame timing mismatch",
+      "okTitle": "FIXED: 0ms PERFECT SYNC",
+      "okSub": "Frame-locked 30 fps output",
+      "flipAt": 0.85
+    }
+  },
+  "TC07_file_tree_reveal": {
+    "id": "TC07_file_tree_reveal",
+    "meta": {
+      "category": "terminal_code",
+      "name": "Project Tree Reveal",
+      "desc": "Compact project directory tree expanding branch-by-branch with glowing active file.",
+      "defaultSize": [
+        1080,
+        370
+      ],
+      "defaultY": 405,
+      "sfx": "pop_dry.wav"
+    },
+    "defaults": {
+      "theme": "neon_cyber",
+      "rootName": ".agents/skills/creator_motion_70/",
+      "entries": [
+        {
+          "name": "├── SKILL.md",
+          "note": "Lean trigger"
+        },
+        {
+          "name": "├── scripts/render_motion.py",
+          "note": "70 presets",
+          "active": true
+        },
+        {
+          "name": "└── references/catalog.md",
+          "note": "On-demand docs"
+        }
+      ]
+    }
+  },
+  "KT01_kinetic_word_slam": {
+    "id": "KT01_kinetic_word_slam",
+    "meta": {
+      "category": "kinetic_text",
+      "name": "Kinetic Word Slam",
+      "desc": "Giant impact word slamming in with subtle overshoot and glowing underline bar.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 390,
+      "sfx": "impact_big.wav"
+    },
+    "defaults": {
+      "theme": "sunset_pop",
+      "eyebrow": "WATCH THIS TRICK",
+      "word": "GAME CHANGER!"
+    }
+  },
+  "KT02_highlighter_phrase": {
+    "id": "KT02_highlighter_phrase",
+    "meta": {
+      "category": "kinetic_text",
+      "name": "Highlighter Phrase",
+      "desc": "Bold headline block where a sweeping highlight brush reveals the punch words.",
+      "defaultSize": [
+        1080,
+        310
+      ],
+      "defaultY": 395,
+      "sfx": "swish_fast.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "lead": "AI VIDEO EDITING AB",
+      "punch": "10X FAST HO GAYI"
+    }
+  },
+  "KT03_masked_slide_up": {
+    "id": "KT03_masked_slide_up",
+    "meta": {
+      "category": "kinetic_text",
+      "name": "Masked Slide-Up Reveal",
+      "desc": "Editorial two-line typography gliding smoothly out of hidden horizontal masks.",
+      "defaultSize": [
+        1080,
+        300
+      ],
+      "defaultY": 390,
+      "sfx": "whoosh_cinematic.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "line1": "SMART CREATORS DON'T",
+      "line2": "EDIT MANUALLY"
+    }
+  },
+  "KT04_glitch_cyber_title": {
+    "id": "KT04_glitch_cyber_title",
+    "meta": {
+      "category": "kinetic_text",
+      "name": "Cyber Glitch Title",
+      "desc": "Chromatic RGB aberration glitch text snapping sharply into crisp focus.",
+      "defaultSize": [
+        1080,
+        300
+      ],
+      "defaultY": 395,
+      "sfx": "glitch_snap.wav"
+    },
+    "defaults": {
+      "theme": "neon_cyber",
+      "sub": "SYSTEM OVERRIDE // AI",
+      "title": "SECRET UNLOCKED"
+    }
+  },
+  "KT05_breaking_ticker": {
+    "id": "KT05_breaking_ticker",
+    "meta": {
+      "category": "kinetic_text",
+      "name": "Breaking News Ticker",
+      "desc": "Broadcast news ticker strip with flashing BREAKING badge and sliding headline.",
+      "defaultSize": [
+        1080,
+        230
+      ],
+      "defaultY": 1210,
+      "sfx": "ui_scifi_beep.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "tag": "BREAKING",
+      "headline": "AI AB KHUD REELS EDIT KAREGA — 100% LOCAL!"
+    }
+  },
+  "KT06_quote_callout": {
+    "id": "KT06_quote_callout",
+    "meta": {
+      "category": "kinetic_text",
+      "name": "Giant Quote Callout",
+      "desc": "Oversized quotation marks springing apart to frame a bold creator takeaway.",
+      "defaultSize": [
+        1080,
+        350
+      ],
+      "defaultY": 405,
+      "sfx": "pop_crisp.wav"
+    },
+    "defaults": {
+      "theme": "warm_editorial",
+      "quote": "Quality content + tight hooks = unstoppable growth.",
+      "author": "CREATOR RULE #1"
+    }
+  },
+  "KT07_split_word_reveal": {
+    "id": "KT07_split_word_reveal",
+    "meta": {
+      "category": "kinetic_text",
+      "name": "Split Word Collision",
+      "desc": "Two contrasting keywords sliding into alignment on either side of a glowing divider.",
+      "defaultSize": [
+        1080,
+        290
+      ],
+      "defaultY": 405,
+      "sfx": "swoosh_whip.wav"
+    },
+    "defaults": {
+      "theme": "finance_pro",
+      "left": "ZERO DRIFT",
+      "right": "100% SYNC",
+      "sub": "AUTO-EDITOR + WHISPER"
+    }
+  },
+  "BC01_creator_lower_third": {
+    "id": "BC01_creator_lower_third",
+    "meta": {
+      "category": "badges_cta",
+      "name": "Creator Lower Third",
+      "desc": "Sleek creator nameplate with animated vertical accent bar wiping open horizontally.",
+      "defaultSize": [
+        1080,
+        260
+      ],
+      "defaultY": 1180,
+      "sfx": "swish_fast.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "name": "akshayjoshi",
+      "role": "AI Video Workflows & Motion",
+      "badge": "VERIFIED"
+    }
+  },
+  "BC02_comment_cta_pill": {
+    "id": "BC02_comment_cta_pill",
+    "meta": {
+      "category": "badges_cta",
+      "name": "Comment Keyword CTA",
+      "desc": "High-visibility retention CTA pill prompting viewers to comment a trigger word.",
+      "defaultSize": [
+        1080,
+        270
+      ],
+      "defaultY": 1170,
+      "sfx": "notify_bell_bright.wav"
+    },
+    "defaults": {
+      "theme": "sunset_pop",
+      "prefix": "COMMENT",
+      "keyword": "\"SKILL\"",
+      "sub": "Direct DM mein pura setup bhej dunga!"
+    }
+  },
+  "BC03_chapter_marker_bar": {
+    "id": "BC03_chapter_marker_bar",
+    "meta": {
+      "category": "badges_cta",
+      "name": "Chapter Progress Pill",
+      "desc": "Compact chapter marker bar showing part number and live beat duration fill.",
+      "defaultSize": [
+        1080,
+        220
+      ],
+      "defaultY": 300,
+      "sfx": "pop_dry.wav"
+    },
+    "defaults": {
+      "theme": "lavender_soft",
+      "part": "PART 02 / 05",
+      "title": "Stage 2 Motion Graphics Engine"
+    }
+  },
+  "BC04_handdrawn_arrow_callout": {
+    "id": "BC04_handdrawn_arrow_callout",
+    "meta": {
+      "category": "badges_cta",
+      "name": "Hand-Drawn Arrow Callout",
+      "desc": "Self-drawing curved SVG arrow pointing to subject with handwritten Kalam label.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 360,
+      "sfx": "swish_fast.wav"
+    },
+    "defaults": {
+      "theme": "warm_editorial",
+      "label": "YAHAN DEKHO!",
+      "sub": "Zero overlap safe zone",
+      "direction": "down"
+    }
+  },
+  "BC05_rec_camera_hud": {
+    "id": "BC05_rec_camera_hud",
+    "meta": {
+      "category": "badges_cta",
+      "name": "Camera Viewfinder HUD",
+      "desc": "Full-frame IG 4:5 safe cinema camera viewfinder with blinking REC dot and ticking timecode.",
+      "defaultSize": [
+        1080,
+        1920
+      ],
+      "defaultY": 0,
+      "sfx": "camera_digital.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "recLabel": "REC",
+      "spec": "4K • 30FPS • BT.709"
+    }
+  },
+  "BC06_verified_trust_seal": {
+    "id": "BC06_verified_trust_seal",
+    "meta": {
+      "category": "badges_cta",
+      "name": "Verified Trust Seal",
+      "desc": "Rotating sunburst seal badge paired with bold trust callout card and light sheen.",
+      "defaultSize": [
+        1080,
+        300
+      ],
+      "defaultY": 405,
+      "sfx": "magic_sparkle.wav"
+    },
+    "defaults": {
+      "theme": "mint_ugc",
+      "badge": "100%",
+      "title": "TESTED & VERIFIED",
+      "sub": "Works offline on Windows + Mac"
+    }
+  },
+  "BC07_follow_end_card": {
+    "id": "BC07_follow_end_card",
+    "meta": {
+      "category": "badges_cta",
+      "name": "Follow End Card",
+      "desc": "Compact closing retention card with @handle pill and animated follow prompt.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 400,
+      "sfx": "ui_start.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "eyebrow": "PART 2 COMING SOON",
+      "title": "FOLLOW KARO FOR MORE!",
+      "handle": "@akshayjooshii"
+    }
+  },
+  "ML01_apple_bento_stat": {
+    "id": "ML01_apple_bento_stat",
+    "meta": {
+      "category": "minimal_apple",
+      "name": "Apple Bento Stat",
+      "desc": "Clean white Apple Keynote Bento card with electric blue metric and soft hairline tiles.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 405,
+      "sfx": "ui_tone.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "eyebrow": "PERFORMANCE",
+      "metric": "3.4x",
+      "title": "Faster Reel Production",
+      "sub": "Zero manual timeline dragging"
+    }
+  },
+  "ML02_notion_callout_box": {
+    "id": "ML02_notion_callout_box",
+    "meta": {
+      "category": "minimal_apple",
+      "name": "Notion Callout Card",
+      "desc": "Minimal Notion-style off-white callout card with lightbulb icon and clean left accent.",
+      "defaultSize": [
+        1080,
+        310
+      ],
+      "defaultY": 410,
+      "sfx": "pop_dry.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "label": "KEY TAKEAWAY",
+      "title": "Hamesha pehle audio clean karo, phir visual cards lagao.",
+      "accentBg": "#EFF6FF"
+    }
+  },
+  "ML03_ios_pill_toast": {
+    "id": "ML03_ios_pill_toast",
+    "meta": {
+      "category": "minimal_apple",
+      "name": "iOS Dynamic Pill Toast",
+      "desc": "Minimal Apple pill expanding smoothly from a small dot into a sleek status toast.",
+      "defaultSize": [
+        1080,
+        220
+      ],
+      "defaultY": 315,
+      "sfx": "ping_notify.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "title": "4K Color Profile Locked",
+      "badge": "REC.709"
+    }
+  },
+  "ML04_minimal_quote_serif": {
+    "id": "ML04_minimal_quote_serif",
+    "meta": {
+      "category": "minimal_apple",
+      "name": "Minimal Serif Quote",
+      "desc": "Clean white magazine editorial quote with RozhaOne serif typography and fine accent line.",
+      "defaultSize": [
+        1080,
+        350
+      ],
+      "defaultY": 405,
+      "sfx": "paper_flick.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "quote": "Simple design beats noisy clutter every time.",
+      "author": "EDITORIAL PRINCIPLE"
+    }
+  },
+  "ML05_clean_roadmap_steps": {
+    "id": "ML05_clean_roadmap_steps",
+    "meta": {
+      "category": "minimal_apple",
+      "name": "Minimal Step Timeline",
+      "desc": "Horizontal 3-step Apple/Linear progress stepper filling cleanly from left to right.",
+      "defaultSize": [
+        1080,
+        300
+      ],
+      "defaultY": 410,
+      "sfx": "ui_chime_rise.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "title": "WORKFLOW STAGES",
+      "steps": [
+        "Script",
+        "Captions",
+        "Motion"
+      ]
+    }
+  },
+  "ML06_spotlight_search_mac": {
+    "id": "ML06_spotlight_search_mac",
+    "meta": {
+      "category": "minimal_apple",
+      "name": "Mac Spotlight Bar",
+      "desc": "Crisp macOS Spotlight light search bar typing an action with Command shortcut pill.",
+      "defaultSize": [
+        1080,
+        250
+      ],
+      "defaultY": 405,
+      "sfx": "keyboard_type.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "query": "Apply Clean Apple Theme...",
+      "shortcut": "⌘ SPACE"
+    }
+  },
+  "ML07_glass_frost_badge": {
+    "id": "ML07_glass_frost_badge",
+    "meta": {
+      "category": "minimal_apple",
+      "name": "Soft Pastel Frost Card",
+      "desc": "Airy white frosted card with soft pastel gradient rim and smooth floating pulse.",
+      "defaultSize": [
+        1080,
+        310
+      ],
+      "defaultY": 405,
+      "sfx": "magic_sparkle.wav"
+    },
+    "defaults": {
+      "theme": "lavender_soft",
+      "tag": "PRO DESIGN",
+      "title": "Zero Neon. Ultra Clean.",
+      "sub": "Works great for lifestyle, tech & finance"
+    }
+  },
+  "CN01_luxury_gold_title": {
+    "id": "CN01_luxury_gold_title",
+    "meta": {
+      "category": "cinema_print",
+      "name": "Luxury Gold Title",
+      "desc": "Deep obsidian cinema card with champagne gold double-border and expanding serif title.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 405,
+      "sfx": "whoosh_cinematic.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "eyebrow": "CHAPTER ONE",
+      "title": "THE QUIET EDGE",
+      "sub": "Cinema Aesthetics • Zero Clutter"
+    }
+  },
+  "CN02_stock_ticker_card": {
+    "id": "CN02_stock_ticker_card",
+    "meta": {
+      "category": "cinema_print",
+      "name": "Finance Ticker Card",
+      "desc": "Wall Street navy finance card with green/red change badge and live candlestick bars.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 405,
+      "sfx": "coin_win.wav"
+    },
+    "defaults": {
+      "theme": "finance_pro",
+      "symbol": "CREATOR ROI",
+      "price": "₹1,45,000",
+      "change": "▲ +24.8%",
+      "up": true
+    }
+  },
+  "CN03_cinema_letterbox_quote": {
+    "id": "CN03_cinema_letterbox_quote",
+    "meta": {
+      "category": "cinema_print",
+      "name": "Cinema Noir Quote",
+      "desc": "Moody widescreen film quote card with warm amber spotlight glow and serif type.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 1140,
+      "sfx": "sub_impact.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "quote": "Raat bhar baith ke edit mat karo — system banao.",
+      "tag": "CINEMA CUT // 01"
+    }
+  },
+  "CN04_retro_receipt_slip": {
+    "id": "CN04_retro_receipt_slip",
+    "meta": {
+      "category": "cinema_print",
+      "name": "Thermal Paper Receipt",
+      "desc": "Printed thermal paper receipt with serrated edges, itemized lines, and bold total.",
+      "defaultSize": [
+        1080,
+        400
+      ],
+      "defaultY": 400,
+      "sfx": "paper_flip.wav"
+    },
+    "defaults": {
+      "theme": "warm_editorial",
+      "store": "AI STUDIO RECEIPT",
+      "items": [
+        {
+          "name": "SILENCE CUT + DENOISE",
+          "price": "₹0"
+        },
+        {
+          "name": "NEON CAPTIONS",
+          "price": "₹0"
+        },
+        {
+          "name": "70 MOTION PRESETS",
+          "price": "₹0"
+        }
+      ],
+      "total": "FREE / LOCAL"
+    }
+  },
+  "CN05_podcast_waveform_gold": {
+    "id": "CN05_podcast_waveform_gold",
+    "meta": {
+      "category": "cinema_print",
+      "name": "Podcast Gold Waveform",
+      "desc": "Warm luxury espresso-and-gold podcast quote card with live oscillating voice wave.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 1140,
+      "sfx": "ui_chime_rise.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "show": "CREATOR PODCAST • EP 14",
+      "quote": "Consistency beats viral luck."
+    }
+  },
+  "CN06_vintage_ticket_stub": {
+    "id": "CN06_vintage_ticket_stub",
+    "meta": {
+      "category": "cinema_print",
+      "name": "Vintage Ticket Stub",
+      "desc": "Perforated retro ticket pass with dashed tear seam and crisp admission tag.",
+      "defaultSize": [
+        1080,
+        310
+      ],
+      "defaultY": 405,
+      "sfx": "paper_flick.wav"
+    },
+    "defaults": {
+      "theme": "warm_editorial",
+      "pass": "ALL ACCESS PASS",
+      "title": "70+ MOTION TEMPLATES",
+      "serial": "NO. 0070"
+    }
+  },
+  "CN07_3d_clay_pill": {
+    "id": "CN07_3d_clay_pill",
+    "meta": {
+      "category": "cinema_print",
+      "name": "3D Pastel Clay Card",
+      "desc": "Puffy 3D claymorphic pastel card with soft inner highlights and friendly rounded typography.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 405,
+      "sfx": "pop_bubble.wav"
+    },
+    "defaults": {
+      "theme": "lavender_soft",
+      "badge": "SOFT CLAY UI",
+      "title": "Fun & Friendly Explainable Cards!",
+      "sub": "Perfect for EdTech, Lifestyle & Creators"
+    }
+  },
+  "SM01_voice_reactive_wave": {
+    "id": "SM01_voice_reactive_wave",
+    "meta": {
+      "category": "sound_motion",
+      "name": "Voice Reactive Spectrum",
+      "desc": "24-bar symmetric voice spectrum reacting live to actual video audio energy.",
+      "defaultSize": [
+        1080,
+        290
+      ],
+      "defaultY": 1160,
+      "sfx": "ui_start.wav"
+    },
+    "defaults": {
+      "theme": "clean_apple",
+      "label": "VOICE SYNC",
+      "title": "Live Audio-Reactive Wave"
+    }
+  },
+  "SM02_sfx_pop_sticker": {
+    "id": "SM02_sfx_pop_sticker",
+    "meta": {
+      "category": "sound_motion",
+      "name": "SFX Impact Burst",
+      "desc": "High-impact sound-paired word burst with expanding shockwave rings.",
+      "defaultSize": [
+        1080,
+        340
+      ],
+      "defaultY": 400,
+      "sfx": "impact_big.wav",
+      "sfxCues": [
+        {
+          "offset": 0,
+          "file": "punch_hit.wav",
+          "gain_db": -8
+        },
+        {
+          "offset": 0.12,
+          "file": "magic_sparkle.wav",
+          "gain_db": -11
+        }
+      ]
+    },
+    "defaults": {
+      "theme": "sunset_pop",
+      "word": "BOOM!",
+      "sub": "SOUND IMPACT SYNC"
+    }
+  },
+  "SM03_music_now_playing": {
+    "id": "SM03_music_now_playing",
+    "meta": {
+      "category": "sound_motion",
+      "name": "Now Playing Vinyl",
+      "desc": "Spinning vinyl disc & live reacting EQ bar showing background music or audio clip.",
+      "defaultSize": [
+        1080,
+        290
+      ],
+      "defaultY": 1170,
+      "sfx": "ui_chime_rise.wav"
+    },
+    "defaults": {
+      "theme": "luxury_noir",
+      "label": "NOW PLAYING",
+      "track": "Dark Tech Pulse — 120 BPM",
+      "artist": "Auto-Ducked Creator BGM"
+    }
+  },
+  "SM04_bass_drop_pulse_ring": {
+    "id": "SM04_bass_drop_pulse_ring",
+    "meta": {
+      "category": "sound_motion",
+      "name": "Bass Pulse Hook",
+      "desc": "Audio-reactive glowing rings pulsing around a central punch hook word.",
+      "defaultSize": [
+        1080,
+        320
+      ],
+      "defaultY": 395,
+      "sfx": "sub_impact.wav"
+    },
+    "defaults": {
+      "theme": "neon_cyber",
+      "eyebrow": "LISTEN CAREFULLY",
+      "word": "GAME OVER"
+    }
+  },
+  "SM05_typing_keystroke_sync": {
+    "id": "SM05_typing_keystroke_sync",
+    "meta": {
+      "category": "sound_motion",
+      "name": "Keystroke Rhythm Card",
+      "desc": "Clean typing card synced with mechanical keyboard typing sound cues.",
+      "defaultSize": [
+        1080,
+        300
+      ],
+      "defaultY": 405,
+      "sfx": "keyboard_typing.wav",
+      "sfxCues": [
+        {
+          "offset": 0,
+          "file": "pop_dry.wav",
+          "gain_db": -11
+        },
+        {
+          "offset": 0.15,
+          "file": "keyboard_typing.wav",
+          "gain_db": -9
+        }
+      ]
+    },
+    "defaults": {
+      "theme": "warm_editorial",
+      "tag": "TYPING PROMPT",
+      "text": "56 cards nahi, ab 77 sound-motion designs!",
+      "badge": "SYNCED"
+    }
+  },
+  "SM06_decibel_meter_bar": {
+    "id": "SM06_decibel_meter_bar",
+    "meta": {
+      "category": "sound_motion",
+      "name": "Studio dB VU Meter",
+      "desc": "16-segment studio LED audio level meter reacting live to speaker voice loudness.",
+      "defaultSize": [
+        1080,
+        270
+      ],
+      "defaultY": 1180,
+      "sfx": "ui_tone.wav"
+    },
+    "defaults": {
+      "theme": "finance_pro",
+      "label": "STUDIO AUDIO LEVEL",
+      "targetDb": "-14 LUFS"
+    }
+  },
+  "SM07_bgm_mood_banner": {
+    "id": "SM07_bgm_mood_banner",
+    "meta": {
+      "category": "sound_motion",
+      "name": "Sound On Hook Pill",
+      "desc": "Floating Sound On pill with animated speaker waves to hook silent-scrolling viewers.",
+      "defaultSize": [
+        1080,
+        230
+      ],
+      "defaultY": 315,
+      "sfx": "notify_bell_bright.wav"
+    },
+    "defaults": {
+      "theme": "mint_ugc",
+      "title": "SOUND ON FOR FULL VIBE",
+      "badge": "AUDIO SYNCED"
+    }
+  }
+}

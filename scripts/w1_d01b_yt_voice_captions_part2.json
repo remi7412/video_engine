@@ -1,0 +1,45 @@
+{
+    "hookTitle": "Part 2: Free Hinglish Voice & Auto-Captions in Python",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Part one mein humne architecture dekha tha. Aaj Part two mein dekhte hain ki bina paid tools ke Hinglish voiceover aur synced captions kaise bante hain. Python ke edge-tts library mein boundary equal WordBoundary set karne se har shabd ka exact start aur end frame mil jaata hai, jise Remotion automatically highlight karta hai. Part three ke liye follow karein.",
+    "slides": [
+        {
+            "mode": "code",
+            "badge": "Part 2 • Python edge-tts",
+            "logos": [
+                "python"
+            ],
+            "codeTitle": "voice_and_timestamps.py",
+            "codeSnippet": "comm = edge_tts.Communicate(\n  text, \"hi-IN-MadhurNeural\",\n  boundary=\"WordBoundary\"\n)\n# Captures exact ms per word!"
+        },
+        {
+            "mode": "workflow",
+            "badge": "Auto-Sync Pipeline",
+            "logos": [
+                "python",
+                "n8n"
+            ],
+            "nodes": [
+                {
+                    "title": "edge-tts Stream",
+                    "subtitle": "Generates voice.mp3",
+                    "logo": "python",
+                    "switchOn": true
+                },
+                {
+                    "title": "WordBoundary Events",
+                    "subtitle": "Maps ms -> 30fps Frames",
+                    "logo": "python",
+                    "switchOn": true
+                },
+                {
+                    "title": "Remotion Captions",
+                    "subtitle": "Auto-Highlights Active Line",
+                    "logo": "n8n",
+                    "switchOn": true
+                }
+            ]
+        }
+    ]
+}

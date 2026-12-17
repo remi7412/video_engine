@@ -1,0 +1,3 @@
+# Owufy Systems YouTube Shorts Engine — Milestone 1 Python Dependencies
+# Only direct runtime dependencies used by build_short.py are listed here.
+edge-tts>=7.4.2,<8.0.0

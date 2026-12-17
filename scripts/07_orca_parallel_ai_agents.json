@@ -1,0 +1,297 @@
+{
+  "template": "workflow_demo",
+  "hookTitle": "One Developer. Three AI Agents.",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "hi-IN-MadhurNeural",
+    "text": "Socho agar ek developer ek hi coding task ko teen AI agents ko de sake. Har agent apna separate solution banaye. Ek hi prompt, teen approaches, aur teen independent branches. Meet Orca. Orca ek open-source desktop IDE hai jo multiple AI coding agents ko ek jagah run karne mein help karta hai. Claude Code, Codex aur doosre supported agents ko separate Git worktrees mein chala sakte ho. Har worktree ka apna branch aur files hoti hain. Isliye agents ke changes ek doosre ke workspace ko directly interfere nahi karte. Ab teeno solutions ke code diffs compare karo. Review karo, best approach choose karo, aur phir ship karo. Lekin AI-generated code ko blindly trust mat karo. Human review aur testing zaroori hai. Follow Taskeen AIOps for practical AI systems."
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": [
+      "ORCA",
+      "AI AGENTS",
+      "GIT WORKTREE",
+      "PARALLEL",
+      "CLAUDE CODE",
+      "CODEX"
+    ]
+  },
+  "audioConfig": {
+    "voiceVolume": 1.0,
+    "bgMusicVolume": 0.08,
+    "bgMusicFadeInSeconds": 0.5,
+    "bgMusicFadeOutSeconds": 1.0,
+    "enableSfx": true
+  },
+  "scenes": [
+    {
+      "id": "01-hook",
+      "type": "diagram",
+      "role": "hook",
+      "badge": "1 • Parallel Coding Hook",
+      "logos": ["claude", "openai", "git"],
+      "transition": { "type": "cut", "durationFrames": 0 },
+      "narrationSegment": "Socho agar ek developer ek hi coding task ko teen AI agents ko de sake.",
+      "nodes": [
+        { "title": "Agent 01", "subtitle": "Claude Code", "logo": "claude", "switchOn": true },
+        { "title": "Agent 02", "subtitle": "Codex", "logo": "openai", "switchOn": true },
+        { "title": "Agent 03", "subtitle": "Parallel Agent", "logo": "github", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "parallel_hook",
+        "kicker": "Parallel AI Coding",
+        "promptText": "\"Build resilient rate-limiter + unit tests\"",
+        "headline": "ONE PROMPT. THREE AI AGENTS.",
+        "cards": [
+          {
+            "id": "hook-1",
+            "label": "AGENT 01",
+            "title": "Claude Code",
+            "statusText": "SPAWNING",
+            "accentColor": "#10B981",
+            "logo": "claude"
+          },
+          {
+            "id": "hook-2",
+            "label": "AGENT 02",
+            "title": "Codex",
+            "statusText": "SPAWNING",
+            "accentColor": "#22D3EE",
+            "logo": "openai"
+          },
+          {
+            "id": "hook-3",
+            "label": "AGENT 03",
+            "title": "Agent 03",
+            "statusText": "SPAWNING",
+            "accentColor": "#FACC15",
+            "logo": "github"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02-the-idea",
+      "type": "diagram",
+      "role": "context",
+      "badge": "2 • Parallel Approaches",
+      "logos": ["git", "typescript"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Har agent apna separate solution banaye. Ek hi prompt, teen approaches, aur teen independent branches.",
+      "nodes": [
+        { "title": "Agent 01", "subtitle": "Retry Queue", "logo": "claude", "switchOn": true },
+        { "title": "Agent 02", "subtitle": "Circuit Breaker", "logo": "openai", "switchOn": true },
+        { "title": "Agent 03", "subtitle": "Token Bucket", "logo": "github", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "branch_split",
+        "kicker": "The Parallel Idea",
+        "promptText": "1 Task -> 3 Approaches -> 3 Branches",
+        "subline": "Three independent solutions generated in parallel",
+        "cards": [
+          {
+            "id": "idea-1",
+            "label": "AGENT 01",
+            "title": "Approach A",
+            "subtitle": "Exponential backoff + retry queue",
+            "branch": "branch: feat/retry-queue",
+            "accentColor": "#10B981",
+            "logo": "claude"
+          },
+          {
+            "id": "idea-2",
+            "label": "AGENT 02",
+            "title": "Approach B",
+            "subtitle": "State-machine circuit breaker",
+            "branch": "branch: feat/circuit-breaker",
+            "accentColor": "#22D3EE",
+            "logo": "openai"
+          },
+          {
+            "id": "idea-3",
+            "label": "AGENT 03",
+            "title": "Approach C",
+            "subtitle": "In-memory token bucket limiter",
+            "branch": "branch: feat/token-bucket",
+            "accentColor": "#FACC15",
+            "logo": "github"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03-meet-orca",
+      "type": "diagram",
+      "role": "demonstration",
+      "badge": "3 • Meet Orca IDE",
+      "logos": ["claude", "openai", "github"],
+      "transition": { "type": "zoom", "durationFrames": 10 },
+      "narrationSegment": "Meet Orca. Orca ek open-source desktop IDE hai jo multiple AI coding agents ko ek jagah run karne mein help karta hai.",
+      "nodes": [
+        { "title": "Claude Code", "subtitle": "wt/claude-code", "logo": "claude", "switchOn": true },
+        { "title": "Codex", "subtitle": "wt/codex", "logo": "openai", "switchOn": true },
+        { "title": "Agent 03", "subtitle": "wt/agent-03", "logo": "github", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "orca_workspace",
+        "headline": "MEET ORCA",
+        "illustrationNotice": "EXPLANATORY ILLUSTRATION",
+        "cards": [
+          {
+            "id": "orca-1",
+            "label": "WORKTREE 01",
+            "title": "Claude Code",
+            "subtitle": "retry.ts • running",
+            "branch": "wt/claude-code",
+            "accentColor": "#10B981",
+            "logo": "claude"
+          },
+          {
+            "id": "orca-2",
+            "label": "WORKTREE 02",
+            "title": "Codex",
+            "subtitle": "breaker.ts • running",
+            "branch": "wt/codex",
+            "accentColor": "#22D3EE",
+            "logo": "openai"
+          },
+          {
+            "id": "orca-3",
+            "label": "WORKTREE 03",
+            "title": "Agent 03",
+            "subtitle": "bucket.ts • testing",
+            "branch": "wt/agent-03",
+            "accentColor": "#FACC15",
+            "logo": "github"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04-git-worktrees",
+      "type": "diagram",
+      "role": "explanation",
+      "badge": "4 • Isolated Git Worktrees",
+      "logos": ["git", "claude", "openai"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Claude Code, Codex aur doosre supported agents ko separate Git worktrees mein chala sakte ho. Har worktree ka apna branch aur files hoti hain. Isliye agents ke changes ek doosre ke workspace ko directly interfere nahi karte.",
+      "nodes": [
+        { "title": "Claude Code", "subtitle": "wt/claude-code", "logo": "claude", "switchOn": true },
+        { "title": "Codex", "subtitle": "wt/codex", "logo": "openai", "switchOn": true },
+        { "title": "Agent 03", "subtitle": "wt/agent-03", "logo": "github", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "git_worktrees",
+        "kicker": "Git Worktree Isolation",
+        "subline": "Separate branch & files per agent • No auto-merge",
+        "cards": [
+          {
+            "id": "wt-1",
+            "label": "CLAUDE CODE",
+            "title": "Claude Code",
+            "subtitle": "src/middleware/retry.ts • retry.test.ts",
+            "branch": "wt/claude-code",
+            "diffSummary": "+42 / -8",
+            "accentColor": "#10B981",
+            "logo": "claude"
+          },
+          {
+            "id": "wt-2",
+            "label": "CODEX",
+            "title": "Codex",
+            "subtitle": "src/limiter/circuit.ts • circuit.test.ts",
+            "branch": "wt/codex",
+            "diffSummary": "+31 / -4",
+            "accentColor": "#22D3EE",
+            "logo": "openai"
+          },
+          {
+            "id": "wt-3",
+            "label": "AGENT 03",
+            "title": "Agent 03",
+            "subtitle": "src/cache/bucket.ts • bucket.test.ts",
+            "branch": "wt/agent-03",
+            "diffSummary": "+27 / -6",
+            "accentColor": "#FACC15",
+            "logo": "github"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05-review-choose",
+      "type": "diagram",
+      "role": "result",
+      "badge": "5 • Compare Diffs",
+      "logos": ["github", "git"],
+      "transition": { "type": "crossfade", "durationFrames": 10 },
+      "narrationSegment": "Ab teeno solutions ke code diffs compare karo. Review karo, best approach choose karo, aur phir ship karo.",
+      "nodes": [
+        { "title": "Compare Diffs", "subtitle": "3 isolated branches", "logo": "git", "switchOn": true },
+        { "title": "Review & Choose", "subtitle": "Best approach wins", "logo": "claude", "switchOn": true },
+        { "title": "Ship Safely", "subtitle": "Human approved", "logo": "github", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "diff_review",
+        "kicker": "Diff Comparison & Selection",
+        "keywords": ["COMPARE", "REVIEW", "CHOOSE", "SHIP"],
+        "cards": [
+          {
+            "id": "diff-1",
+            "label": "AGENT 01",
+            "title": "Claude Code",
+            "diffSummary": "+42 / -8 • clean tests",
+            "codeSnippet": "+ export async function retryWithJitter(fn, max = 3) {\n+   return withTimeout(fn(), 2500);\n+ }",
+            "accentColor": "#10B981",
+            "selected": true
+          },
+          {
+            "id": "diff-2",
+            "label": "AGENT 02",
+            "title": "Codex",
+            "diffSummary": "+31 / -4 • missing edge test",
+            "codeSnippet": "- if (err.status === 429) return null;\n+ if (breaker.isOpen()) throw new LimitError();",
+            "accentColor": "#22D3EE",
+            "selected": false
+          },
+          {
+            "id": "diff-3",
+            "label": "AGENT 03",
+            "title": "Agent 03",
+            "diffSummary": "+27 / -6 • single-node only",
+            "codeSnippet": "+ const tokens = Math.min(cap, stored + refill);\n- delete cache[key];",
+            "accentColor": "#FACC15",
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "06-final-message",
+      "type": "text",
+      "role": "cta",
+      "badge": "6 • Human Review First",
+      "title": "AI Code Needs Human Review.",
+      "subtitle": "Review diffs & run tests before shipping",
+      "bulletPoints": [
+        "Compare diffs across isolated worktrees",
+        "Follow @taskeen_aiops for practical AI systems"
+      ],
+      "logos": ["github", "git"],
+      "transition": { "type": "fade", "durationFrames": 10 },
+      "narrationSegment": "Lekin AI-generated code ko blindly trust mat karo. Human review aur testing zaroori hai. Follow Taskeen AIOps for practical AI systems.",
+      "explainer": {
+        "preset": "human_review_outro",
+        "kicker": "Final Production Gate",
+        "warningText": "AI CODE NEEDS HUMAN REVIEW.",
+        "ctaText": "FOLLOW FOR PRACTICAL AI SYSTEMS."
+      }
+    }
+  ]
+}

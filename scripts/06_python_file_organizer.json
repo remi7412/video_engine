@@ -1,0 +1,82 @@
+{
+  "template": "workflow_demo",
+  "hookTitle": "Organize Files Automatically with Python",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "hi-IN-MadhurNeural",
+    "text": "Aapke computer mein files har jagah scattered hain? Documents, images aur videos ko manually organize karna time-consuming hai. Chaliye Python se ek simple File Organizer banate hain. Sabse pehle, hum pathlib aur shutil use karenge. Python file extensions check karega aur supported files ko unke category folders mein move karega. Ab script run karte hain. Dekhiye! Documents, images, videos aur audio files automatically organize ho gayi hain. Duplicate filenames skip hote hain, aur unsupported files untouched rehti hain. Bas ek simple Python script, aur file management ho gaya easy. Follow Taskeen AIOps for practical automation tutorials!"
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": [
+      "Python",
+      "File Organizer",
+      "pathlib",
+      "shutil",
+      "automatically"
+    ]
+  },
+  "audioConfig": {
+    "voiceVolume": 1.0,
+    "enableSfx": false
+  },
+  "scenes": [
+    {
+      "id": "organizer-intro",
+      "type": "screen_recording",
+      "badge": "THE PROBLEM",
+      "title": "Too Many Files?",
+      "src": "D:\\Taskeen-AIOps\\Recordings\\01-file-organizer-creation.mp4",
+      "narrationSegment": "Aapke computer mein files har jagah scattered hain? Documents, images aur videos ko manually organize karna time-consuming hai.",
+      "effects": {
+        "fitMode": "reframe",
+        "zoomStart": 1.0,
+        "zoomEnd": 1.04
+      }
+    },
+    {
+      "id": "organizer-build",
+      "type": "screen_recording",
+      "badge": "BUILD WITH PYTHON",
+      "title": "Create the File Organizer",
+      "src": "D:\\Taskeen-AIOps\\Recordings\\01-file-organizer-creation.mp4",
+      "narrationSegment": "Chaliye Python se ek simple File Organizer banate hain. Sabse pehle, hum pathlib aur shutil use karenge. Python file extensions check karega aur supported files ko unke category folders mein move karega.",
+      "effects": {
+        "fitMode": "reframe",
+        "zoomStart": 1.0,
+        "zoomEnd": 1.08
+      }
+    },
+    {
+      "id": "organizer-test",
+      "type": "screen_recording",
+      "badge": "LIVE TEST",
+      "title": "Run the Python Script",
+      "src": "D:\\Taskeen-AIOps\\Recordings\\02-file-organizer-test.mp4.mp4",
+      "narrationSegment": "Ab script run karte hain. Dekhiye! Documents, images, videos aur audio files automatically organize ho gayi hain.",
+      "effects": {
+        "fitMode": "reframe",
+        "zoomStart": 1.0,
+        "zoomEnd": 1.06
+      }
+    },
+    {
+      "id": "organizer-result",
+      "type": "screen_recording",
+      "badge": "THE RESULT",
+      "title": "Files Organized Automatically",
+      "src": "D:\\Taskeen-AIOps\\Recordings\\02-file-organizer-test.mp4.mp4",
+      "narrationSegment": "Duplicate filenames skip hote hain, aur unsupported files untouched rehti hain. Bas ek simple Python script, aur file management ho gaya easy. Follow Taskeen AIOps for practical automation tutorials!",
+      "effects": {
+        "fitMode": "reframe",
+        "zoomStart": 1.0,
+        "zoomEnd": 1.04
+      }
+    }
+  ]
+}

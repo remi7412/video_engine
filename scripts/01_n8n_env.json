@@ -1,0 +1,18 @@
+{
+    "hookTitle": "Stop Hardcoding API Keys in n8n Workflows",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "narration": "Never paste raw API keys inside your automation nodes. If you export or share that workflow JSON, your secret key is leaked immediately. Instead, save your keys inside the built-in Credentials vault or call them safely using environment variables. One small habit keeps your production bots completely secure.",
+    "slides": [
+        {
+            "badge": "Mistake • Security Risk",
+            "codeTitle": "leaked_workflow.json",
+            "codeSnippet": "{\n  \"headers\": {\n    \"Authorization\": \"Bearer sk-live-98a7f...\"\n  }\n}"
+        },
+        {
+            "badge": "Fix • Production Safe",
+            "codeTitle": "secure_node.js",
+            "codeSnippet": "// Store in Credentials Vault\n// Or use environment variables:\n\n{{ $env.GROQ_API_KEY }}"
+        }
+    ]
+}

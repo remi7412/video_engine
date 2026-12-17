@@ -1,0 +1,22 @@
+{
+  "template": "ai_explainer",
+  "hookTitle": "Missing Asset Graceful Handling Test",
+  "narration": {
+    "mode": "human",
+    "audioFile": "fixtures/assets/human_voice.mp3",
+    "trimStartSeconds": 0.0,
+    "trimEndSeconds": 2.0,
+    "transcript": "Testing graceful missing asset placeholder."
+  },
+  "scenes": [
+    {
+      "id": "missing-img",
+      "type": "ai_image",
+      "badge": "Missing Asset Test",
+      "title": "Should Render Placeholder",
+      "src": "fixtures/assets/does_not_exist.png",
+      "durationSeconds": 2.0,
+      "transition": { "type": "fade", "durationFrames": 6 }
+    }
+  ]
+}

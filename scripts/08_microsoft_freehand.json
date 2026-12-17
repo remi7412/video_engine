@@ -1,0 +1,192 @@
+{
+  "template": "ai_explainer",
+  "hookTitle": "Microsoft FreeHand: One Tool AI Agent?",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "hi-IN-MadhurNeural",
+    "text": "Zyada rules AI ko slow karte hain. Heavy prompts, rigid workflows, aur darjanon tools frontier models ko restrict karte hain. Socho agar sab hata kar agent ko sirf ek tool dein? Yahi hai Microsoft ka experimental FreeHand harness. Teen parts: ek Bash tool, editable context file, aur tokens, time, cost ka meter. Agent khud shell scripts likhta hai, strategy chunta hai, aur meter dekh kar apna context manage karta hai. Tested frontier models aur benchmarks mein, FreeHand ne first-party harnesses ko beat kiya aur estimated cost bhi kam rahi. Lekin dhyan rahe: weaker models structured harnesses mein better chalte hain. Built-in sandbox nahi hai, aur native Windows nahi, WSL2 chahiye. Lesson simple hai: strong models ko freedom aur isolation dono chahiye. Follow Taskeen AIOps for practical AI systems."
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": [
+      "FREEHAND",
+      "BASH",
+      "MICROSOFT",
+      "CONTEXT",
+      "METER",
+      "SANDBOX",
+      "WSL2",
+      "ISOLATION",
+      "EXPERIMENTAL",
+      "FRONTIER"
+    ]
+  },
+  "audioConfig": {
+    "voiceVolume": 1.0,
+    "bgMusicVolume": 0.08,
+    "bgMusicFadeInSeconds": 0.5,
+    "bgMusicFadeOutSeconds": 1.0,
+    "enableSfx": true
+  },
+  "scenes": [
+    {
+      "id": "01-problem-overload",
+      "type": "diagram",
+      "role": "problem",
+      "badge": "1 • Harness Overload",
+      "logos": ["claude", "openai", "gemini"],
+      "transition": { "type": "cut", "durationFrames": 0 },
+      "narrationSegment": "Zyada rules AI ko slow karte hain. Heavy prompts, rigid workflows, aur darjanon tools frontier models ko restrict karte hain.",
+      "nodes": [
+        { "title": "Heavy Prompts", "subtitle": "Large static rule sets", "logo": "claude", "switchOn": true },
+        { "title": "Rigid Workflows", "subtitle": "Fixed execution paths", "logo": "openai", "switchOn": true },
+        { "title": "Dozens of Tools", "subtitle": "Schema & context bloat", "logo": "gemini", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "freehand_problem_overload",
+        "kicker": "Agent Harness Overload",
+        "headline": "FRONTIER MODEL TRAPPED IN SCAFFOLDING"
+      }
+    },
+    {
+      "id": "02-single-tool-hook",
+      "type": "diagram",
+      "role": "hook",
+      "badge": "2 • One Tool Only",
+      "logos": ["bash"],
+      "transition": { "type": "zoom", "durationFrames": 10 },
+      "narrationSegment": "Socho agar sab hata kar agent ko sirf ek tool dein?",
+      "nodes": [
+        { "title": "One Bash Tool", "subtitle": "Drop preset tool wrappers", "logo": "bash", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "freehand_single_tool_hook",
+        "kicker": "Strip Away The Maze",
+        "headline": "REMOVE ALMOST EVERYTHING -> LEAVE ONE TOOL"
+      }
+    },
+    {
+      "id": "03-freehand-architecture",
+      "type": "diagram",
+      "role": "context",
+      "badge": "3 • Microsoft FreeHand",
+      "logos": ["microsoft", "bash", "github"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Yahi hai Microsoft ka experimental FreeHand harness. Teen parts: ek Bash tool, editable context file, aur tokens, time, cost ka meter.",
+      "nodes": [
+        { "title": "One Bash Tool", "subtitle": "Single shell interface", "logo": "bash", "switchOn": true },
+        { "title": "Editable Context File", "subtitle": "Model-managed transcript", "logo": "github", "switchOn": true },
+        { "title": "Live Usage Meter", "subtitle": "Tokens, time & cost", "logo": "microsoft", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "freehand_three_components",
+        "headline": "MICROSOFT FREEHAND",
+        "illustrationNotice": "EXPERIMENTAL • CONCEPTUAL",
+        "cards": [
+          {
+            "id": "fh-tool",
+            "label": "01 • TOOL",
+            "title": "One Bash Tool",
+            "subtitle": "Single shell for commands, scripts & timeouts",
+            "accentColor": "#22D3EE",
+            "logo": "bash"
+          },
+          {
+            "id": "fh-context",
+            "label": "02 • MEMORY",
+            "title": "Editable Context File",
+            "subtitle": "Model edits & prunes its own transcript",
+            "accentColor": "#A78BFA",
+            "logo": "github"
+          },
+          {
+            "id": "fh-meter",
+            "label": "03 • TELEMETRY",
+            "title": "Usage Meter",
+            "subtitle": "Live tokens, elapsed time & cost per turn",
+            "accentColor": "#34D399",
+            "logo": "microsoft"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04-self-managed-loop",
+      "type": "diagram",
+      "role": "demonstration",
+      "badge": "4 • Self-Managed Loop",
+      "logos": ["bash", "linux"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Agent khud shell scripts likhta hai, strategy chunta hai, aur meter dekh kar apna context manage karta hai.",
+      "nodes": [
+        { "title": "Custom Shell Scripts", "subtitle": "Agent chooses strategy", "logo": "bash", "switchOn": true },
+        { "title": "Context Pruning", "subtitle": "Edits transcript.json", "logo": "linux", "switchOn": true },
+        { "title": "Meter Feedback", "subtitle": "Monitors tokens & cost", "logo": "microsoft", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "freehand_self_managed_loop",
+        "kicker": "Self-Directed Execution"
+      }
+    },
+    {
+      "id": "05-benchmark-results",
+      "type": "diagram",
+      "role": "result",
+      "badge": "5 • Reported Benchmarks",
+      "logos": ["microsoft", "claude", "openai"],
+      "transition": { "type": "crossfade", "durationFrames": 10 },
+      "narrationSegment": "Tested frontier models aur benchmarks mein, FreeHand ne first-party harnesses ko beat kiya aur estimated cost bhi kam rahi.",
+      "nodes": [
+        { "title": "Tested Frontier Models", "subtitle": "Higher avg score in paper", "logo": "microsoft", "switchOn": true },
+        { "title": "Estimated API Cost", "subtitle": "Reported reduction in evals", "logo": "openai", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "freehand_benchmark_qualified",
+        "kicker": "Reported Benchmarks"
+      }
+    },
+    {
+      "id": "06-limitations-security",
+      "type": "diagram",
+      "role": "explanation",
+      "badge": "6 • Limits & Sandbox Risk",
+      "logos": ["docker", "windows", "linux"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Lekin dhyan rahe: weaker models structured harnesses mein better chalte hain. Built-in sandbox nahi hai, aur native Windows nahi, WSL2 chahiye.",
+      "nodes": [
+        { "title": "No Built-in Sandbox", "subtitle": "Use Docker or VM isolation", "logo": "docker", "switchOn": false },
+        { "title": "Weaker Models", "subtitle": "Prefer structured harnesses", "logo": "openai", "switchOn": true },
+        { "title": "No Native Windows Yet", "subtitle": "Run under WSL2 / Linux", "logo": "windows", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "freehand_limitations_security",
+        "kicker": "Limitations & Risks"
+      }
+    },
+    {
+      "id": "07-lesson-cta",
+      "type": "text",
+      "role": "cta",
+      "badge": "7 • Freedom + Isolation",
+      "title": "Freedom + Isolation = Reliable Agents",
+      "subtitle": "Follow @taskeen_aiops for practical AI systems",
+      "bulletPoints": [
+        "Minimal harness for strong frontier models",
+        "Strict Docker, VM, or WSL2 isolation before running"
+      ],
+      "logos": ["microsoft", "docker"],
+      "transition": { "type": "fade", "durationFrames": 10 },
+      "narrationSegment": "Lesson simple hai: strong models ko freedom aur isolation dono chahiye. Follow Taskeen AIOps for practical AI systems.",
+      "explainer": {
+        "preset": "freehand_lesson_cta",
+        "kicker": "Core Architecture Lesson",
+        "ctaText": "FOLLOW FOR PRACTICAL AI SYSTEMS"
+      }
+    }
+  ]
+}

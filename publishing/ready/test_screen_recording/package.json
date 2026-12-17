@@ -1,0 +1,21 @@
+{
+  "videoId": "test_screen_recording",
+  "packagedAt": "2026-12-08T23:16:56.162425+00:00",
+  "manualUploadOnly": true,
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "finalMp4": "publishing/ready/test_screen_recording/test_screen_recording.mp4",
+  "suggestedTitle": "Automate Lead Triage with n8n + Screen Demo",
+  "description": "Automate Lead Triage with n8n + Screen Demo\n\nTaskeen AIOps (@taskeen_aiops) — BUILD AI SYSTEMS THAT WORK\n\n#Shorts #TaskeenAIOps #AI #AIAutomation #n8n",
+  "hashtags": [
+    "#Shorts",
+    "#TaskeenAIOps",
+    "#AI",
+    "#AIAutomation",
+    "#n8n"
+  ],
+  "thumbnail": null,
+  "suggestedPublishDate": "2026-12-11T14:00:00Z",
+  "contentCategory": "workflow_demo",
+  "durationSeconds": 5.0
+}

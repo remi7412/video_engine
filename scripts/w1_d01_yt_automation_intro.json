@@ -1,0 +1,18 @@
+{
+    "hookTitle": "Part 1: Automate YouTube Shorts Without Editing (Free)",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Bina Premiere Pro aur bina kisi heavy laptop ke, aap apna poora YouTube Shorts channel code se automate kar sakte hain. Ye jo video aap abhi dekh rahe hain, iski script Gemini ne likhi hai, Hinglish voiceover Python edge-tts se bana hai, aur screen animation React Remotion ne render kiya hai. Agle saath dinon mein hum ye poora system scratch se banayenge, bilkul free. Part two ke liye follow karein.",
+    "slides": [
+        {
+            "badge": "Day 1/7 • Architecture",
+            "codeTitle": "pipeline_overview.txt",
+            "codeSnippet": "1. Script   -> Gemini (Free)\n2. Voice    -> Python edge-tts\n3. Captions -> WordBoundary Sync\n4. Render   -> Remotion (React)"
+        },
+        {
+            "badge": "Zero Cost • Zero GPU",
+            "codeTitle": "build_short.py",
+            "codeSnippet": "$ python build_short.py\n\n[OK] Hinglish audio generated\n[OK] 1080x1920 MP4 rendered!"
+        }
+    ]
+}

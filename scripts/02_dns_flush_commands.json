@@ -1,0 +1,18 @@
+{
+    "hookTitle": "Internet Connected But Websites Won't Load?",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "narration": "When Wi-Fi says connected but websites refuse to open, stale DNS records are usually the culprit. Open Command Prompt as administrator, clear the local DNS resolver cache, and renew your IP lease. These two commands fix ninety percent of local network glitches in five seconds.",
+    "slides": [
+        {
+            "badge": "Step 1 • Clear Stale Cache",
+            "codeTitle": "cmd.exe (Admin)",
+            "codeSnippet": "C:\\> ipconfig /flushdns\n\nSuccessfully flushed the DNS\nResolver Cache."
+        },
+        {
+            "badge": "Step 2 • Renew IP Lease",
+            "codeTitle": "cmd.exe (Admin)",
+            "codeSnippet": "C:\\> ipconfig /release\nC:\\> ipconfig /renew"
+        }
+    ]
+}

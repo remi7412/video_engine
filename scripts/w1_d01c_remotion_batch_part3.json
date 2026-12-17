@@ -1,0 +1,47 @@
+{
+    "hookTitle": "Part 3: Render 7 YouTube Shorts in One Command",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Part one aur two mein humne script aur Hinglish voiceover auto-sync kiya tha. Aaj Part three mein Python aur Remotion ko jodkar poora batch engine banate hain. Ek command chalate hi Remotion headless mode mein saari JSON scripts ko 1080p vertical MP4 mein render kar deta hai, bina kisi video editor ke. Poora code GitHub par mil jayega.",
+    "slides": [
+        {
+            "mode": "code",
+            "badge": "Part 3 • Headless Render",
+            "logos": [
+                "python",
+                "github"
+            ],
+            "codeTitle": "batch_render.py",
+            "codeSnippet": "npx remotion render TechShort \\\n  out/video.mp4 \\\n  --props=props.json \\\n  --concurrency=2"
+        },
+        {
+            "mode": "workflow",
+            "badge": "Complete Free Engine",
+            "logos": [
+                "googlegemini",
+                "python",
+                "github"
+            ],
+            "nodes": [
+                {
+                    "title": "Gemini JSON Scripts",
+                    "subtitle": "scripts/*.json",
+                    "logo": "googlegemini",
+                    "switchOn": true
+                },
+                {
+                    "title": "Python + edge-tts",
+                    "subtitle": "Audio & Frame Sync",
+                    "logo": "python",
+                    "switchOn": true
+                },
+                {
+                    "title": "Remotion Batch Out",
+                    "subtitle": "7 Ready MP4s in out/",
+                    "logo": "github",
+                    "switchOn": true
+                }
+            ]
+        }
+    ]
+}

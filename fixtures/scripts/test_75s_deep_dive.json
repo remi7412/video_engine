@@ -1,0 +1,178 @@
+{
+  "template": "ai_explainer",
+  "hookTitle": "How AI Agents Work: Input to Action",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "duration": {
+    "mode": "deep_dive",
+    "targetDurationSeconds": 75,
+    "minimumDurationSeconds": 60,
+    "maximumDurationSeconds": 90
+  },
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "en-US-AndrewMultilingualNeural"
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": ["agent", "agents", "json", "python", "loop", "webhook", "ai"]
+  },
+  "audioConfig": {
+    "voiceVolume": 1.0,
+    "bgMusicVolume": 0.08,
+    "bgMusicFadeInSeconds": 0.5,
+    "bgMusicFadeOutSeconds": 1.0,
+    "enableSfx": true
+  },
+  "scenes": [
+    {
+      "id": "01-hook",
+      "type": "text",
+      "role": "hook",
+      "badge": "1 • Agent Anatomy",
+      "title": "AI Agents Are Loops, Not Magic",
+      "subtitle": "From raw user prompt to deterministic tool execution",
+      "bulletPoints": [
+        "1. Structure input and schemas",
+        "2. Run model + tool loop cleanly"
+      ],
+      "logos": ["openai", "python"],
+      "transition": { "type": "fade", "durationFrames": 8 },
+      "narrationSegment": "Most tutorials make AI agents look like magic chat boxes, yet real production agents run an engineered loop from raw user input to verified automated action."
+    },
+    {
+      "id": "02-context",
+      "type": "ai_image",
+      "role": "context",
+      "badge": "2 • Input & Context",
+      "title": "Prompt Assembly Layer",
+      "logos": ["python"],
+      "src": "fixtures/assets/ai_concept.jpg",
+      "illustrative": true,
+      "assetLabel": "Illustrative Concept",
+      "transition": { "type": "crossfade", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "contain",
+        "kenBurns": true,
+        "zoomStart": 0.98,
+        "zoomEnd": 1.03,
+        "overlayText": "Input -> Memory -> Tool Schemas",
+        "overlaySubtext": "Structured context precedes model reasoning"
+      },
+      "narrationSegment": "First, an orchestration layer receives your request, loads recent conversation state, attaches strict tool schemas, and builds a structured prompt rather than sending a plain string."
+    },
+    {
+      "id": "03-reasoning",
+      "type": "ai_image",
+      "role": "explanation",
+      "badge": "3 • Decision Step",
+      "title": "Structured Tool Selection",
+      "logos": ["openai", "n8n"],
+      "src": "fixtures/assets/ai_arch_diagram.png",
+      "illustrative": true,
+      "assetLabel": "Illustrative Diagram",
+      "transition": { "type": "slide", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "contain",
+        "kenBurns": true,
+        "zoomStart": 1.03,
+        "zoomEnd": 0.98,
+        "overlayText": "Direct Reply vs JSON Tool Call",
+        "overlaySubtext": "Model selects tool and validated arguments"
+      },
+      "narrationSegment": "Next, the language model reasons over that context and decides whether to answer directly or emit a structured JSON tool call with validated function arguments."
+    },
+    {
+      "id": "04-demonstration",
+      "type": "code",
+      "role": "demonstration",
+      "badge": "4 • Tool Execution",
+      "logos": ["python"],
+      "codeTitle": "agent_dispatcher.py",
+      "codeSnippet": "call = llm.next_action(state)\nif call.is_tool:\n  obs = run_tool(call.name, call.args)\n  state.append_observation(obs)",
+      "transition": { "type": "fade", "durationFrames": 8 },
+      "narrationSegment": "Your runtime executes that Python function safely against real APIs or databases, catches timeouts or bad schemas, and feeds the exact observation back into the model."
+    },
+    {
+      "id": "05-loop-trace",
+      "type": "screen_recording",
+      "role": "explanation",
+      "badge": "5 • Think-Act-Observe",
+      "title": "Agent Loop Trace (Placeholder)",
+      "logos": ["n8n", "python"],
+      "src": "fixtures/assets/screen_demo_16x9.mp4",
+      "illustrative": true,
+      "assetLabel": "Illustrative Placeholder",
+      "trimStartSeconds": 0.0,
+      "trimEndSeconds": 5.0,
+      "transition": { "type": "slide", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "reframe",
+        "zoomStart": 1.0,
+        "zoomEnd": 1.04,
+        "highlightBox": {
+          "x": 18,
+          "y": 24,
+          "width": 58,
+          "height": 40,
+          "label": "Iteration Guard Active"
+        },
+        "cursor": {
+          "fromX": 20,
+          "fromY": 76,
+          "toX": 52,
+          "toY": 44,
+          "clickFrameOffset": 45
+        }
+      },
+      "narrationSegment": "That think, act, and observe cycle repeats step by step until every subtask finishes, or a step limit pauses execution before costs or errors spiral."
+    },
+    {
+      "id": "06-result",
+      "type": "diagram",
+      "role": "result",
+      "badge": "6 • Verified Handoff",
+      "logos": ["n8n", "python", "github"],
+      "transition": { "type": "zoom", "durationFrames": 8 },
+      "nodes": [
+        {
+          "title": "Validated Input",
+          "subtitle": "State + Schemas Loaded",
+          "logo": "python",
+          "switchOn": true
+        },
+        {
+          "title": "Think-Act Loop",
+          "subtitle": "Bounded Tool Execution",
+          "logo": "n8n",
+          "switchOn": true
+        },
+        {
+          "title": "Audit & Webhook",
+          "subtitle": "Logged Final Action",
+          "logo": "github",
+          "switchOn": true
+        }
+      ],
+      "narrationSegment": "When every check passes, the agent formats a deterministic final output, writes an audit log for your team, and triggers downstream webhooks reliably."
+    },
+    {
+      "id": "07-cta",
+      "type": "text",
+      "role": "cta",
+      "badge": "7 • Build Real Systems",
+      "title": "Ship Agents That Recover",
+      "subtitle": "Separate model reasoning from deterministic tool execution",
+      "bulletPoints": [
+        "Validate schemas & cap iterations",
+        "Follow @taskeen_aiops for weekly systems"
+      ],
+      "logos": ["python", "n8n"],
+      "transition": { "type": "fade", "durationFrames": 8 },
+      "narrationSegment": "That separation between reasoning and execution is what separates toy demos from systems that ship. Follow Taskeen AIOps for practical AI engineering breakdowns every week."
+    }
+  ]
+}

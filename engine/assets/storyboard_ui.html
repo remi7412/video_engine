@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taskeen AIOps — Storyboard Review</title>
+  <style>
+    :root {
+      --bg-canvas: #070b14;
+      --bg-surface: #0e1525;
+      --bg-elevated: #141e33;
+      --bg-hover: #1a2742;
+      --border: #23314d;
+      --border-strong: #34486e;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --rose: #f43f5e;
+      --rose-soft: rgba(244, 63, 94, 0.15);
+      --radius: 12px;
+      --radius-sm: 8px;
+      --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top right, #111c36 0%, var(--bg-canvas) 45%);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      min-height: 100vh;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, textarea, input {
+      font-family: inherit;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(7, 11, 20, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+    }
+
+    .topbar-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .title-block {
+      min-width: 0;
+    }
+
+    .video-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .meta-subline {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .mono-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .decision-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+    }
+
+    .decision-awaiting_review {
+      background: var(--amber-soft);
+      color: #fbbf24;
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .decision-revision_requested {
+      background: var(--rose-soft);
+      color: #fb7185;
+      border-color: rgba(244, 63, 94, 0.35);
+    }
+
+    .decision-approved {
+      background: var(--green-soft);
+      color: #34d399;
+      border-color: rgba(16, 185, 129, 0.4);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 15px;
+      min-height: 40px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--bg-hover);
+      border-color: #4b6599;
+    }
+
+    .btn:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+      border-color: rgba(56, 189, 248, 0.6);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
+    }
+
+    .btn-accept {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(16, 185, 129, 0.45);
+      color: #34d399;
+    }
+
+    .btn-accept:hover:not(:disabled),
+    .btn-accept.active {
+      background: #10b981;
+      border-color: #10b981;
+      color: #041b11;
+    }
+
+    .btn-changes {
+      background: rgba(244, 63, 94, 0.14);
+      border-color: rgba(244, 63, 94, 0.45);
+      color: #fb7185;
+    }
+
+    .btn-changes:hover:not(:disabled),
+    .btn-changes.active {
+      background: #f43f5e;
+      border-color: #f43f5e;
+      color: #ffffff;
+    }
+
+    .page-shell {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 20px 24px 40px;
+    }
+
+    .banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+      font-size: 13px;
+      border: 1px solid var(--border);
+    }
+
+    .banner.visible {
+      display: flex;
+    }
+
+    .banner-warn {
+      background: var(--amber-soft);
+      border-color: rgba(245, 158, 11, 0.4);
+      color: #fde68a;
+    }
+
+    .banner-error {
+      background: var(--rose-soft);
+      border-color: rgba(244, 63, 94, 0.45);
+      color: #fecdd3;
+    }
+
+    .banner-success {
+      background: var(--green-soft);
+      border-color: rgba(16, 185, 129, 0.45);
+      color: #a7f3d0;
+    }
+
+    .progress-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(120px, 1fr)) 2fr;
+      gap: 12px;
+      margin-bottom: 20px;
+      align-items: stretch;
+    }
+
+    .stat-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-value {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .stat-value.green { color: #34d399; }
+    .stat-value.rose { color: #fb7185; }
+    .stat-value.amber { color: #fbbf24; }
+
+    .progress-bar-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .progress-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-secondary);
+      gap: 8px;
+    }
+
+    .track {
+      height: 8px;
+      width: 100%;
+      background: #1b253b;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .track-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--green) 100%);
+      transition: width 0.25s ease;
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(360px, 440px);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+      gap: 14px;
+    }
+
+    .scene-card {
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: left;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
+    }
+
+    .scene-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-hover);
+      transform: translateY(-1px);
+    }
+
+    .scene-card.selected {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.22);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #050810;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .thumb-fallback {
+      padding: 12px;
+      text-align: center;
+      font-size: 12px;
+      color: #fb7185;
+    }
+
+    .scene-num-pill {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(7, 11, 20, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .scene-dur-pill {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: rgba(7, 11, 20, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 36px;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .verdict-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .verdict-pending {
+      background: var(--amber-soft);
+      color: #fbbf24;
+    }
+
+    .verdict-accepted {
+      background: var(--green-soft);
+      color: #34d399;
+    }
+
+    .verdict-changes_requested {
+      background: var(--rose-soft);
+      color: #fb7185;
+    }
+
+    .frame-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .inspector {
+      position: sticky;
+      top: 86px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .inspector-preview-stage {
+      background: #04070e;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .inspector-preview-frame {
+      width: 100%;
+      max-width: 260px;
+      aspect-ratio: 9 / 16;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: #020409;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .inspector-preview-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .detail-heading {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .detail-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .tech-cell {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+    }
+
+    .tech-cell-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .tech-cell-val {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-primary);
+      margin-top: 2px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .copy-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .copy-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .copy-text {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-primary);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .comment-input {
+      width: 100%;
+      min-height: 78px;
+      resize: vertical;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: #0a101e;
+      color: var(--text-primary);
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+
+    .comment-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .review-btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .save-status {
+      font-size: 12px;
+      color: var(--text-secondary);
+      min-height: 18px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 15, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 480px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .modal-title {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .modal-summary {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      margin: 14px 0;
+      font-size: 13px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .topbar {
+        padding: 12px 16px;
+      }
+      .page-shell {
+        padding: 14px 16px 32px;
+      }
+      .progress-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .progress-bar-card {
+        grid-column: 1 / -1;
+      }
+      .workspace {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .panel {
+        min-width: 0;
+      }
+      .inspector {
+        position: static;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .brand-group {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        width: 100%;
+      }
+      .title-block {
+        width: 100%;
+      }
+      .video-title {
+        white-space: normal;
+        font-size: 16px;
+      }
+      .mono-pill {
+        max-width: 100%;
+        word-break: break-all;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .review-btn-row {
+        grid-template-columns: 1fr;
+      }
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <span class="brand-mark">Taskeen AIOps • Storyboard</span>
+        <div class="title-block">
+          <h1 class="video-title" id="videoTitle">Loading storyboard…</h1>
+          <div class="meta-subline">
+            <span class="mono-pill" id="jobIdPill">—</span>
+            <span id="headerSceneCount">0 scenes</span>
+            <span id="headerProgressText">0 / 0 accepted</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="decision-badge decision-awaiting_review" id="overallDecisionBadge">Awaiting Review</span>
+        <button class="btn btn-primary" id="approveStoryboardBtn" type="button" disabled>
+          Approve Storyboard
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="banner banner-warn" id="noticeBanner" role="status">
+      <span id="noticeText"></span>
+    </div>
+    <div class="banner banner-error" id="errorBanner" role="alert">
+      <span id="errorText"></span>
+    </div>
+    <div class="banner banner-success" id="approvedBanner" role="status">
+      <span id="approvedText"></span>
+    </div>
+
+    <section class="progress-strip" aria-label="Review Progress">
+      <div class="stat-card">
+        <span class="stat-label">Total Scenes</span>
+        <span class="stat-value" id="statTotal">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Accepted</span>
+        <span class="stat-value green" id="statAccepted">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Changes Requested</span>
+        <span class="stat-value rose" id="statChanges">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Awaiting Review</span>
+        <span class="stat-value amber" id="statAwaiting">0</span>
+      </div>
+      <div class="progress-bar-card">
+        <div class="progress-row">
+          <span id="progressSummaryLabel">Accept every scene to unlock pre-render approval</span>
+          <span class="mono-pill" id="manifestHashBadge">manifest: —</span>
+        </div>
+        <div class="track">
+          <div class="track-fill" id="progressTrackFill"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Scene Previews (9:16)</h2>
+          <span class="frame-tag" id="galleryHint">Select a scene to inspect &amp; review</span>
+        </div>
+        <div class="gallery-grid" id="sceneGallery"></div>
+      </div>
+
+      <aside class="panel inspector" aria-label="Scene Details and Review Controls">
+        <div class="nav-row">
+          <button class="btn" id="prevSceneBtn" type="button">← Prev</button>
+          <span class="frame-tag" id="inspectorCounter">Scene — / —</span>
+          <button class="btn" id="nextSceneBtn" type="button">Next →</button>
+        </div>
+
+        <div class="inspector-preview-stage">
+          <div class="inspector-preview-frame" id="inspectorPreviewBox"></div>
+        </div>
+
+        <div class="detail-heading">
+          <div>
+            <h2 class="detail-title" id="detailTitle">Select a scene</h2>
+            <div class="frame-tag" id="detailSceneId">—</div>
+          </div>
+          <span class="verdict-pill verdict-pending" id="detailVerdictPill">Pending</span>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-cell">
+            <div class="tech-cell-label">Frame Range</div>
+            <div class="tech-cell-val" id="detailFrameRange">—</div>
+          </div>
+          <div class="tech-cell">
+            <div class="tech-cell-label">Preview Frame</div>
+            <div class="tech-cell-val" id="detailSelectedFrame">—</div>
+          </div>
+          <div class="tech-cell">
+            <div class="tech-cell-label">Duration</div>
+            <div class="tech-cell-val" id="detailDuration">—</div>
+          </div>
+          <div class="tech-cell">
+            <div class="tech-cell-label">Scene Type</div>
+            <div class="tech-cell-val" id="detailSceneType">—</div>
+          </div>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">Narration</div>
+          <p class="copy-text" id="detailNarration">—</p>
+        </div>
+
+        <div class="copy-box">
+          <div class="copy-label">Synced Captions</div>
+          <p class="copy-text" id="detailCaptions">—</p>
+        </div>
+
+        <div>
+          <div class="copy-label">Reviewer Feedback / Comment</div>
+          <textarea
+            class="comment-input"
+            id="sceneCommentInput"
+            placeholder="Optional notes for this scene (saved with your decision)…"
+          ></textarea>
+        </div>
+
+        <div class="review-btn-row">
+          <button class="btn btn-accept" id="acceptSceneBtn" type="button">Accept Scene</button>
+          <button class="btn btn-changes" id="requestChangesBtn" type="button">Request Changes</button>
+        </div>
+
+        <div class="nav-row">
+          <button class="btn" id="saveCommentBtn" type="button">Save Comment Only</button>
+          <span class="save-status" id="saveStatusText"></span>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="approveModal" role="dialog" aria-modal="true" aria-labelledby="approveModalTitle">
+    <div class="modal-card">
+      <h3 class="modal-title" id="approveModalTitle">Approve Storyboard?</h3>
+      <p style="margin: 0; font-size: 13px; color: var(--text-secondary);">
+        This records pre-render storyboard approval in <code>storyboard_review.json</code>. It does
+        <strong>not</strong> start a full Remotion MP4 render or publish anything.
+      </p>
+      <div class="modal-summary" id="approveModalSummary"></div>
+      <div class="modal-actions">
+        <button class="btn" id="cancelApproveBtn" type="button">Cancel</button>
+        <button class="btn btn-primary" id="confirmApproveBtn" type="button">Confirm Approval</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const BOOT_CONFIG = __STORYBOARD_BOOT_CONFIG__;
+      const params = new URLSearchParams(window.location.search);
+      const activeJobId = params.get("job") || BOOT_CONFIG.defaultJobId || "";
+      const csrfToken = BOOT_CONFIG.csrfToken || "";
+
+      const state = {
+        data: null,
+        selectedIndex: 0,
+        busy: false,
+      };
+
+      const el = {
+        videoTitle: document.getElementById("videoTitle"),
+        jobIdPill: document.getElementById("jobIdPill"),
+        headerSceneCount: document.getElementById("headerSceneCount"),
+        headerProgressText: document.getElementById("headerProgressText"),
+        overallDecisionBadge: document.getElementById("overallDecisionBadge"),
+        approveStoryboardBtn: document.getElementById("approveStoryboardBtn"),
+        noticeBanner: document.getElementById("noticeBanner"),
+        noticeText: document.getElementById("noticeText"),
+        errorBanner: document.getElementById("errorBanner"),
+        errorText: document.getElementById("errorText"),
+        approvedBanner: document.getElementById("approvedBanner"),
+        approvedText: document.getElementById("approvedText"),
+        statTotal: document.getElementById("statTotal"),
+        statAccepted: document.getElementById("statAccepted"),
+        statChanges: document.getElementById("statChanges"),
+        statAwaiting: document.getElementById("statAwaiting"),
+        progressSummaryLabel: document.getElementById("progressSummaryLabel"),
+        manifestHashBadge: document.getElementById("manifestHashBadge"),
+        progressTrackFill: document.getElementById("progressTrackFill"),
+        sceneGallery: document.getElementById("sceneGallery"),
+        prevSceneBtn: document.getElementById("prevSceneBtn"),
+        nextSceneBtn: document.getElementById("nextSceneBtn"),
+        inspectorCounter: document.getElementById("inspectorCounter"),
+        inspectorPreviewBox: document.getElementById("inspectorPreviewBox"),
+        detailTitle: document.getElementById("detailTitle"),
+        detailSceneId: document.getElementById("detailSceneId"),
+        detailVerdictPill: document.getElementById("detailVerdictPill"),
+        detailFrameRange: document.getElementById("detailFrameRange"),
+        detailSelectedFrame: document.getElementById("detailSelectedFrame"),
+        detailDuration: document.getElementById("detailDuration"),
+        detailSceneType: document.getElementById("detailSceneType"),
+        detailNarration: document.getElementById("detailNarration"),
+        detailCaptions: document.getElementById("detailCaptions"),
+        sceneCommentInput: document.getElementById("sceneCommentInput"),
+        acceptSceneBtn: document.getElementById("acceptSceneBtn"),
+        requestChangesBtn: document.getElementById("requestChangesBtn"),
+        saveCommentBtn: document.getElementById("saveCommentBtn"),
+        saveStatusText: document.getElementById("saveStatusText"),
+        approveModal: document.getElementById("approveModal"),
+        approveModalSummary: document.getElementById("approveModalSummary"),
+        cancelApproveBtn: document.getElementById("cancelApproveBtn"),
+        confirmApproveBtn: document.getElementById("confirmApproveBtn"),
+      };
+
+      const VERDICT_LABELS = {
+        pending: "Pending",
+        accepted: "Accepted",
+        changes_requested: "Changes Requested",
+      };
+
+      const DECISION_LABELS = {
+        awaiting_review: "Awaiting Review",
+        revision_requested: "Revision Requested",
+        approved: "Storyboard Approved",
+      };
+
+      function showError(msg) {
+        if (!msg) {
+          el.errorBanner.classList.remove("visible");
+          el.errorText.textContent = "";
+          return;
+        }
+        el.errorText.textContent = msg;
+        el.errorBanner.classList.add("visible");
+      }
+
+      function showNotice(msg) {
+        if (!msg) {
+          el.noticeBanner.classList.remove("visible");
+          el.noticeText.textContent = "";
+          return;
+        }
+        el.noticeText.textContent = msg;
+        el.noticeBanner.classList.add("visible");
+      }
+
+      function createPreviewImg(scene) {
+        if (!scene.previewValid) {
+          const fallback = document.createElement("div");
+          fallback.className = "thumb-fallback";
+          fallback.textContent = scene.previewError || "Preview image unavailable";
+          return fallback;
+        }
+        const img = document.createElement("img");
+        img.src = scene.previewUrl;
+        img.alt = "Scene " + (scene.sceneIndex + 1) + ": " + scene.title;
+        img.loading = "lazy";
+        img.addEventListener("error", function () {
+          const fb = document.createElement("div");
+          fb.className = "thumb-fallback";
+          fb.textContent = "Failed to load preview image";
+          img.replaceWith(fb);
+        });
+        return img;
+      }
+
+      function renderHeaderAndProgress() {
+        const d = state.data;
+        if (!d) return;
+        const p = d.progress;
+        const decision = d.review.decision || "awaiting_review";
+
+        el.videoTitle.textContent = d.job.hookTitle || d.job.videoId;
+        el.jobIdPill.textContent = d.job.videoId;
+        el.headerSceneCount.textContent = p.totalScenes + " scenes";
+        el.headerProgressText.textContent = p.accepted + " / " + p.totalScenes + " accepted";
+
+        el.overallDecisionBadge.className = "decision-badge decision-" + decision;
+        el.overallDecisionBadge.textContent = DECISION_LABELS[decision] || decision;
+
+        el.statTotal.textContent = String(p.totalScenes);
+        el.statAccepted.textContent = String(p.accepted);
+        el.statChanges.textContent = String(p.changesRequested);
+        el.statAwaiting.textContent = String(p.awaitingReview);
+
+        const pct = p.totalScenes > 0 ? Math.round((p.accepted / p.totalScenes) * 100) : 0;
+        el.progressTrackFill.style.width = pct + "%";
+        el.manifestHashBadge.textContent =
+          "round " + d.review.reviewRound + " • " + d.manifest.previewManifestHash.slice(0, 12);
+
+        if (decision === "approved" && d.review.approval) {
+          el.approvedText.textContent =
+            "Storyboard approved by " +
+            d.review.approval.approvedBy +
+            " at " +
+            d.review.approval.approvedAt +
+            " (manifest " +
+            d.review.approval.approvedManifestHash.slice(0, 12) +
+            ").";
+          el.approvedBanner.classList.add("visible");
+          el.progressSummaryLabel.textContent = "All scenes accepted and storyboard approved";
+        } else {
+          el.approvedBanner.classList.remove("visible");
+          el.progressSummaryLabel.textContent = d.canApprove
+            ? "All scenes accepted — ready to approve storyboard"
+            : (d.approveBlockedReason || "Accept every scene to unlock approval");
+        }
+
+        el.approveStoryboardBtn.disabled = !d.canApprove || state.busy;
+        el.approveStoryboardBtn.title = d.canApprove
+          ? "Approve storyboard for this manifest"
+          : (d.approveBlockedReason || "Cannot approve yet");
+      }
+
+      function renderGallery() {
+        const d = state.data;
+        if (!d) return;
+        el.sceneGallery.textContent = "";
+
+        d.scenes.forEach(function (scene, idx) {
+          const card = document.createElement("button");
+          card.type = "button";
+          card.className = "scene-card" + (idx === state.selectedIndex ? " selected" : "");
+          card.dataset.sceneId = scene.sceneId;
+
+          const thumbWrap = document.createElement("div");
+          thumbWrap.className = "thumb-wrap";
+          thumbWrap.appendChild(createPreviewImg(scene));
+
+          const numPill = document.createElement("span");
+          numPill.className = "scene-num-pill";
+          numPill.textContent = String(scene.sceneIndex + 1).padStart(2, "0");
+          thumbWrap.appendChild(numPill);
+
+          const durPill = document.createElement("span");
+          durPill.className = "scene-dur-pill";
+          durPill.textContent = scene.durationSeconds.toFixed(1) + "s";
+          thumbWrap.appendChild(durPill);
+
+          const body = document.createElement("div");
+          body.className = "card-body";
+
+          const titleEl = document.createElement("div");
+          titleEl.className = "card-title";
+          titleEl.textContent = scene.title;
+
+          const footer = document.createElement("div");
+          footer.className = "card-footer";
+
+          const badge = document.createElement("span");
+          badge.className = "verdict-pill verdict-" + scene.verdict;
+          badge.textContent = VERDICT_LABELS[scene.verdict] || scene.verdict;
+
+          const frameTag = document.createElement("span");
+          frameTag.className = "frame-tag";
+          frameTag.textContent = "f" + scene.selectedFrame;
+
+          footer.appendChild(badge);
+          footer.appendChild(frameTag);
+          body.appendChild(titleEl);
+          body.appendChild(footer);
+
+          card.appendChild(thumbWrap);
+          card.appendChild(body);
+          card.addEventListener("click", function () {
+            state.selectedIndex = idx;
+            renderGallery();
+            renderInspector();
+          });
+          el.sceneGallery.appendChild(card);
+        });
+      }
+
+      function renderInspector() {
+        const d = state.data;
+        if (!d || !d.scenes.length) return;
+        if (state.selectedIndex < 0 || state.selectedIndex >= d.scenes.length) {
+          state.selectedIndex = 0;
+        }
+        const scene = d.scenes[state.selectedIndex];
+
+        el.inspectorCounter.textContent =
+          "Scene " + (state.selectedIndex + 1) + " / " + d.scenes.length;
+        el.prevSceneBtn.disabled = state.selectedIndex === 0;
+        el.nextSceneBtn.disabled = state.selectedIndex === d.scenes.length - 1;
+
+        el.inspectorPreviewBox.textContent = "";
+        el.inspectorPreviewBox.appendChild(createPreviewImg(scene));
+
+        el.detailTitle.textContent = scene.title;
+        el.detailSceneId.textContent = scene.sceneId;
+        el.detailVerdictPill.className = "verdict-pill verdict-" + scene.verdict;
+        el.detailVerdictPill.textContent = VERDICT_LABELS[scene.verdict] || scene.verdict;
+
+        el.detailFrameRange.textContent = scene.startFrame + " – " + scene.endFrame;
+        el.detailSelectedFrame.textContent = "Frame " + scene.selectedFrame;
+        el.detailDuration.textContent = scene.durationSeconds.toFixed(2) + "s";
+        el.detailSceneType.textContent = scene.sceneType || "scene";
+
+        el.detailNarration.textContent = scene.narration || "No narration text recorded for this scene.";
+        el.detailCaptions.textContent =
+          scene.captionText || "No caption words intersect this scene range.";
+        el.sceneCommentInput.value = scene.comment || "";
+
+        el.acceptSceneBtn.classList.toggle("active", scene.verdict === "accepted");
+        el.requestChangesBtn.classList.toggle("active", scene.verdict === "changes_requested");
+      }
+
+      async function loadJob() {
+        if (!activeJobId) {
+          showError("No job ID specified. Pass ?job=<job_id> in the URL.");
+          return;
+        }
+        try {
+          const resp = await fetch("/api/jobs/" + encodeURIComponent(activeJobId), {
+            cache: "no-store",
+          });
+          const payload = await resp.json();
+          if (!resp.ok) {
+            showError(payload.error || "Failed to load storyboard job.");
+            return;
+          }
+          state.data = payload;
+          showError("");
+
+          if (payload.invalidatedReason === "manifest_hash_changed") {
+            showNotice("Preview manifest changed since the previous review; scenes were reset for re-review.");
+          } else if (!payload.previewIntegrity.valid) {
+            showNotice(payload.approveBlockedReason || "Some preview images are missing or invalid.");
+          } else {
+            showNotice("");
+          }
+
+          renderHeaderAndProgress();
+          renderGallery();
+          renderInspector();
+        } catch (err) {
+          showError("Network error while loading storyboard: " + err.message);
+        }
+      }
+
+      async function submitSceneReview(verdictOverride) {
+        if (!state.data || state.busy) return;
+        const scene = state.data.scenes[state.selectedIndex];
+        const verdict = verdictOverride || scene.verdict;
+        const comment = el.sceneCommentInput.value;
+
+        state.busy = true;
+        el.saveStatusText.textContent = "Saving…";
+        try {
+          const resp = await fetch(
+            "/api/jobs/" +
+              encodeURIComponent(activeJobId) +
+              "/scenes/" +
+              encodeURIComponent(scene.sceneId) +
+              "/review",
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "X-Storyboard-CSRF": csrfToken,
+              },
+              body: JSON.stringify({ verdict: verdict, comment: comment }),
+            }
+          );
+          const payload = await resp.json();
+          if (!resp.ok) {
+            showError(payload.error || "Failed to save scene feedback.");
+            el.saveStatusText.textContent = "Save failed";
+            return;
+          }
+          showError("");
+          state.data.review = payload.review;
+          state.data.progress = payload.progress;
+          state.data.canApprove = payload.canApprove;
+          state.data.approveBlockedReason = payload.approveBlockedReason;
+
+          const updatedScene = payload.review.scenes.find(function (s) {
+            return s.sceneId === scene.sceneId;
+          });
+          if (updatedScene) {
+            scene.verdict = updatedScene.verdict;
+            scene.comment = updatedScene.comment;
+            scene.updatedAt = updatedScene.updatedAt;
+          }
+          el.saveStatusText.textContent = "Saved";
+          renderHeaderAndProgress();
+          renderGallery();
+          renderInspector();
+        } catch (err) {
+          showError("Error saving feedback: " + err.message);
+          el.saveStatusText.textContent = "Save failed";
+        } finally {
+          state.busy = false;
+          el.approveStoryboardBtn.disabled = !state.data || !state.data.canApprove;
+        }
+      }
+
+      function openApproveDialog() {
+        if (!state.data || !state.data.canApprove) return;
+        const d = state.data;
+        el.approveModalSummary.textContent = "";
+
+        const rows = [
+          ["Video Title", d.job.hookTitle],
+          ["Job ID", d.job.videoId],
+          ["Accepted Scenes", d.progress.accepted + " / " + d.progress.totalScenes],
+          ["Manifest Hash", d.manifest.previewManifestHash],
+        ];
+        rows.forEach(function (pair) {
+          const line = document.createElement("div");
+          const strong = document.createElement("strong");
+          strong.textContent = pair[0] + ": ";
+          const val = document.createElement("span");
+          val.textContent = pair[1];
+          val.style.wordBreak = "break-all";
+          line.appendChild(strong);
+          line.appendChild(val);
+          el.approveModalSummary.appendChild(line);
+        });
+        el.approveModal.classList.add("open");
+      }
+
+      async function confirmApprove() {
+        if (!state.data || state.busy) return;
+        state.busy = true;
+        el.confirmApproveBtn.disabled = true;
+        try {
+          const resp = await fetch(
+            "/api/jobs/" + encodeURIComponent(activeJobId) + "/approve",
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "X-Storyboard-CSRF": csrfToken,
+              },
+              body: JSON.stringify({
+                approvedBy: "local user",
+                manifestHash: state.data.manifest.previewManifestHash,
+              }),
+            }
+          );
+          const payload = await resp.json();
+          if (!resp.ok) {
+            el.approveModal.classList.remove("open");
+            showError(payload.error || "Approval blocked.");
+            await loadJob();
+            return;
+          }
+          state.data.review = payload.review;
+          state.data.progress = payload.progress;
+          state.data.canApprove = payload.canApprove;
+          state.data.approveBlockedReason = payload.approveBlockedReason;
+          el.approveModal.classList.remove("open");
+          showError("");
+          renderHeaderAndProgress();
+        } catch (err) {
+          el.approveModal.classList.remove("open");
+          showError("Approval request failed: " + err.message);
+        } finally {
+          state.busy = false;
+          el.confirmApproveBtn.disabled = false;
+        }
+      }
+
+      el.prevSceneBtn.addEventListener("click", function () {
+        if (state.selectedIndex > 0) {
+          state.selectedIndex -= 1;
+          renderGallery();
+          renderInspector();
+        }
+      });
+
+      el.nextSceneBtn.addEventListener("click", function () {
+        if (state.data && state.selectedIndex < state.data.scenes.length - 1) {
+          state.selectedIndex += 1;
+          renderGallery();
+          renderInspector();
+        }
+      });
+
+      el.acceptSceneBtn.addEventListener("click", function () {
+        submitSceneReview("accepted");
+      });
+
+      el.requestChangesBtn.addEventListener("click", function () {
+        submitSceneReview("changes_requested");
+      });
+
+      el.saveCommentBtn.addEventListener("click", function () {
+        submitSceneReview(null);
+      });
+
+      el.approveStoryboardBtn.addEventListener("click", openApproveDialog);
+      el.cancelApproveBtn.addEventListener("click", function () {
+        el.approveModal.classList.remove("open");
+      });
+      el.confirmApproveBtn.addEventListener("click", confirmApprove);
+      el.approveModal.addEventListener("click", function (ev) {
+        if (ev.target === el.approveModal) {
+          el.approveModal.classList.remove("open");
+        }
+      });
+
+      loadJob();
+    })();
+  </script>
+</body>
+</html>

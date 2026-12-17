@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  font-family: 'PopBold', 'Outfit', 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+#stage {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.mono {
+  font-family: 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace;
+}
+.kalam {
+  font-family: 'Kalam', cursive, sans-serif;
+}
+.anton {
+  font-family: 'Anton', 'Archivo', sans-serif;
+}
+.archivo {
+  font-family: 'Archivo', 'PopBlack', sans-serif;
+}
+.pop-black {
+  font-family: 'PopBlack', 'Archivo', sans-serif;
+}
+.pop-bold {
+  font-family: 'PopBold', 'Montserrat', sans-serif;
+}
+.pop-med {
+  font-family: 'PopMed', 'Montserrat', sans-serif;
+}
+.outfit {
+  font-family: 'Outfit', 'PopBold', sans-serif;
+}
+.rozha {
+  font-family: 'Rozha', Georgia, serif;
+}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+
+<script src="./core.js"></script>
+<script src="./packs/01_neo_brutalist.js"></script>
+<script src="./packs/02_dark_glass_ai.js"></script>
+<script src="./packs/03_paper_editorial.js"></script>
+<script src="./packs/04_data_charts.js"></script>
+<script src="./packs/05_social_chat.js"></script>
+<script src="./packs/06_terminal_code.js"></script>
+<script src="./packs/07_kinetic_text.js"></script>
+<script src="./packs/08_badges_cta.js"></script>
+<script src="./packs/09_minimal_apple.js"></script>
+<script src="./packs/10_cinema_print.js"></script>
+<script src="./packs/11_sound_motion.js"></script>
+
+<script>
+window.__loadedVendor = false;
+
+window.initEnvironment = async function (fontMap, gsapUri) {
+  if (gsapUri && !window.gsap) {
+    await new Promise((resolve) => {
+      const s = document.createElement('script');
+      s.src = gsapUri;
+      s.onload = resolve;
+      s.onerror = resolve;
+      document.head.appendChild(s);
+    });
+  }
+  if (fontMap && !window.__fontsLoaded) {
+    const promises = [];
+    for (const [family, uri] of Object.entries(fontMap)) {
+      if (!uri) continue;
+      const ff = new FontFace(family, `url("${uri}")`);
+      promises.push(
+        ff.load().then((loaded) => {
+          document.fonts.add(loaded);
+        }).catch(() => {})
+      );
+    }
+    await Promise.all(promises);
+    await document.fonts.ready;
+    window.__fontsLoaded = true;
+  }
+  return Object.keys(window.DESIGNS).length;
+};
+
+window.__activeController = null;
+
+window.mountBeat = function (designId, customProps) {
+  const def = window.DESIGNS[designId];
+  if (!def) throw new Error("Unknown designId: " + designId);
+  const stage = document.getElementById("stage");
+  stage.innerHTML = "";
+  const props = Object.assign({}, def.defaults || {}, customProps || {});
+  const ctrl = def.render(stage, props, window.EngineCore);
+  window.__activeController = ctrl;
+};
+
+window.renderAt = function (t, dur, audioLevel) {
+  const ctrl = window.__activeController;
+  if (!ctrl) return;
+  const lvl = (typeof audioLevel === "number" && !Number.isNaN(audioLevel))
+    ? Math.max(0, Math.min(1, audioLevel))
+    : (0.42 + 0.34 * Math.abs(Math.sin(t * 4.7)) + 0.16 * Math.abs(Math.cos(t * 9.3)));
+  if (typeof ctrl === "function") {
+    ctrl(t, dur, lvl);
+  } else if (ctrl && typeof ctrl.seek === "function") {
+    ctrl.seek(t, dur, lvl);
+  }
+};
+
+window.getRegistryManifest = function () {
+  const out = {};
+  for (const [id, def] of Object.entries(window.DESIGNS)) {
+    out[id] = {
+      id,
+      meta: def.meta || {},
+      defaults: def.defaults || {}
+    };
+  }
+  return out;
+};
+</script>
+</body>
+</html>

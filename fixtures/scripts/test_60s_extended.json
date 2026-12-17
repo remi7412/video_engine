@@ -1,0 +1,157 @@
+{
+  "template": "workflow_demo",
+  "hookTitle": "Build a Self-Healing n8n AI Agent",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "duration": {
+    "mode": "extended",
+    "targetDurationSeconds": 56,
+    "minimumDurationSeconds": 45,
+    "maximumDurationSeconds": 60
+  },
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "en-US-AndrewMultilingualNeural"
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": ["n8n", "agent", "fallback", "webhook", "python", "uptime"]
+  },
+  "audioConfig": {
+    "voiceVolume": 1.0,
+    "bgMusicVolume": 0.08,
+    "bgMusicFadeInSeconds": 0.5,
+    "bgMusicFadeOutSeconds": 1.0,
+    "enableSfx": true
+  },
+  "scenes": [
+    {
+      "id": "01-hook",
+      "type": "text",
+      "role": "hook",
+      "badge": "1 • The Production Trap",
+      "title": "Why Most n8n AI Agents Fail Silently",
+      "subtitle": "Single-API bots break the moment a provider rate-limits you",
+      "bulletPoints": [
+        "HTTP 429 stalls your webhook",
+        "Unchecked JSON breaks downstream nodes"
+      ],
+      "logos": ["n8n", "python"],
+      "transition": { "type": "fade", "durationFrames": 8 },
+      "narrationSegment": "Most n8n AI agents look great in a tutorial, until your very first traffic spike hits a rate limit and crashes the whole workflow."
+    },
+    {
+      "id": "02-problem",
+      "type": "code",
+      "role": "problem",
+      "badge": "2 • Fragile Pattern",
+      "logos": ["python"],
+      "codeTitle": "fragile_call.py",
+      "codeSnippet": "res = primary_llm.chat(payload)\n# Crashes immediately on 429 or timeout!\nreturn res.json()",
+      "transition": { "type": "slide", "durationFrames": 8 },
+      "narrationSegment": "When you wire one model endpoint straight into production with no fallback or schema check, a single timeout drops customer requests."
+    },
+    {
+      "id": "03-context",
+      "type": "ai_image",
+      "role": "context",
+      "badge": "3 • Resilient Architecture",
+      "title": "Three-Layer Guardrail",
+      "logos": ["n8n", "openai"],
+      "src": "fixtures/assets/ai_arch_diagram.png",
+      "illustrative": true,
+      "assetLabel": "Illustrative Diagram",
+      "transition": { "type": "crossfade", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "contain",
+        "kenBurns": true,
+        "zoomStart": 0.98,
+        "zoomEnd": 1.03,
+        "overlayText": "Validate -> Primary -> Backup Router",
+        "overlaySubtext": "Zero dropped webhook payloads"
+      },
+      "narrationSegment": "Instead, structure your automation into three clean stages: validate incoming payloads, run your primary model, and route failures to a backup."
+    },
+    {
+      "id": "04-demo",
+      "type": "screen_recording",
+      "role": "demonstration",
+      "badge": "4 • Workflow Trace Pattern",
+      "title": "Fallback Branch Trace",
+      "logos": ["n8n", "aws"],
+      "src": "fixtures/assets/screen_demo_16x9.mp4",
+      "illustrative": true,
+      "assetLabel": "Illustrative Placeholder",
+      "trimStartSeconds": 0.0,
+      "trimEndSeconds": 4.5,
+      "transition": { "type": "slide", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "reframe",
+        "zoomStart": 1.0,
+        "zoomEnd": 1.04,
+        "highlightBox": {
+          "x": 20,
+          "y": 25,
+          "width": 55,
+          "height": 38,
+          "label": "Fallback Branch Active"
+        },
+        "cursor": {
+          "fromX": 18,
+          "fromY": 78,
+          "toX": 48,
+          "toY": 44,
+          "clickFrameOffset": 40
+        }
+      },
+      "narrationSegment": "Inside this fallback branch layout, when the primary node throws an error, the workflow switches cleanly to the backup route without losing state."
+    },
+    {
+      "id": "05-explanation",
+      "type": "diagram",
+      "role": "explanation",
+      "badge": "5 • Self-Healing Flow",
+      "logos": ["n8n", "python", "github"],
+      "transition": { "type": "zoom", "durationFrames": 8 },
+      "nodes": [
+        {
+          "title": "Webhook Guardrail",
+          "subtitle": "Schema + Auth Check",
+          "logo": "n8n",
+          "switchOn": true
+        },
+        {
+          "title": "Primary + Backup LLM",
+          "subtitle": "Automatic Retry & Route",
+          "logo": "python",
+          "switchOn": true
+        },
+        {
+          "title": "Verified Response",
+          "subtitle": "200 OK Logged",
+          "logo": "github",
+          "switchOn": true
+        }
+      ],
+      "narrationSegment": "Every node verifies the payload, logs the recovery event, and returns a clean response to your user."
+    },
+    {
+      "id": "06-cta",
+      "type": "text",
+      "role": "cta",
+      "badge": "6 • Production Pattern",
+      "title": "Ship Fault-Tolerant AI Agents",
+      "subtitle": "Keep primary failures isolated from downstream users",
+      "bulletPoints": [
+        "Validate schemas + route automatic fallbacks",
+        "Follow @taskeen_aiops for weekly systems"
+      ],
+      "logos": ["python", "n8n"],
+      "transition": { "type": "fade", "durationFrames": 8 },
+      "narrationSegment": "Follow Taskeen AIOps for practical AI workflows you can ship this week."
+    }
+  ]
+}

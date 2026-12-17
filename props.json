@@ -1,0 +1,345 @@
+{
+  "hookTitle": "Part 3: Render 7 YouTube Shorts in One Command",
+  "channelHandle": "@taskeen_aiops",
+  "audioFileName": "voice.mp3",
+  "slides": [
+    {
+      "startFrame": 0,
+      "endFrame": 427,
+      "mode": "code",
+      "badge": "Part 3 \u2022 Headless Render",
+      "logos": [
+        "python",
+        "github"
+      ],
+      "codeTitle": "batch_render.py",
+      "codeSnippet": "npx remotion render TechShort \\\n  out/video.mp4 \\\n  --props=props.json \\\n  --concurrency=2",
+      "nodes": []
+    },
+    {
+      "startFrame": 428,
+      "endFrame": 857,
+      "mode": "workflow",
+      "badge": "Complete Free Engine",
+      "logos": [
+        "googlegemini",
+        "python",
+        "github"
+      ],
+      "codeTitle": "",
+      "codeSnippet": "",
+      "nodes": [
+        {
+          "title": "Gemini JSON Scripts",
+          "subtitle": "scripts/*.json",
+          "logo": "googlegemini",
+          "switchOn": true
+        },
+        {
+          "title": "Python + edge-tts",
+          "subtitle": "Audio & Frame Sync",
+          "logo": "python",
+          "switchOn": true
+        },
+        {
+          "title": "Remotion Batch Out",
+          "subtitle": "7 Ready MP4s in out/",
+          "logo": "github",
+          "switchOn": true
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "word": "Part",
+      "startFrame": 3,
+      "endFrame": 13
+    },
+    {
+      "word": "one",
+      "startFrame": 15,
+      "endFrame": 24
+    },
+    {
+      "word": "aur",
+      "startFrame": 26,
+      "endFrame": 34
+    },
+    {
+      "word": "two",
+      "startFrame": 34,
+      "endFrame": 39
+    },
+    {
+      "word": "mein",
+      "startFrame": 40,
+      "endFrame": 47
+    },
+    {
+      "word": "humne",
+      "startFrame": 47,
+      "endFrame": 58
+    },
+    {
+      "word": "script",
+      "startFrame": 58,
+      "endFrame": 71
+    },
+    {
+      "word": "aur",
+      "startFrame": 75,
+      "endFrame": 81
+    },
+    {
+      "word": "Hinglish",
+      "startFrame": 81,
+      "endFrame": 100
+    },
+    {
+      "word": "voiceover",
+      "startFrame": 101,
+      "endFrame": 123
+    },
+    {
+      "word": "auto-sync",
+      "startFrame": 125,
+      "endFrame": 143
+    },
+    {
+      "word": "kiya",
+      "startFrame": 143,
+      "endFrame": 153
+    },
+    {
+      "word": "tha",
+      "startFrame": 153,
+      "endFrame": 163
+    },
+    {
+      "word": "Aaj",
+      "startFrame": 193,
+      "endFrame": 200
+    },
+    {
+      "word": "Part",
+      "startFrame": 201,
+      "endFrame": 212
+    },
+    {
+      "word": "three",
+      "startFrame": 214,
+      "endFrame": 223
+    },
+    {
+      "word": "mein",
+      "startFrame": 224,
+      "endFrame": 228
+    },
+    {
+      "word": "Python",
+      "startFrame": 229,
+      "endFrame": 248
+    },
+    {
+      "word": "aur",
+      "startFrame": 250,
+      "endFrame": 256
+    },
+    {
+      "word": "Remotion",
+      "startFrame": 256,
+      "endFrame": 273
+    },
+    {
+      "word": "ko",
+      "startFrame": 273,
+      "endFrame": 279
+    },
+    {
+      "word": "jodkar",
+      "startFrame": 279,
+      "endFrame": 295
+    },
+    {
+      "word": "poora",
+      "startFrame": 296,
+      "endFrame": 307
+    },
+    {
+      "word": "batch",
+      "startFrame": 307,
+      "endFrame": 318
+    },
+    {
+      "word": "engine",
+      "startFrame": 320,
+      "endFrame": 331
+    },
+    {
+      "word": "banate",
+      "startFrame": 331,
+      "endFrame": 344
+    },
+    {
+      "word": "hain",
+      "startFrame": 344,
+      "endFrame": 353
+    },
+    {
+      "word": "Ek",
+      "startFrame": 393,
+      "endFrame": 399
+    },
+    {
+      "word": "command",
+      "startFrame": 400,
+      "endFrame": 416
+    },
+    {
+      "word": "chalate",
+      "startFrame": 416,
+      "endFrame": 429
+    },
+    {
+      "word": "hi",
+      "startFrame": 429,
+      "endFrame": 437
+    },
+    {
+      "word": "Remotion",
+      "startFrame": 437,
+      "endFrame": 456
+    },
+    {
+      "word": "headless",
+      "startFrame": 456,
+      "endFrame": 472
+    },
+    {
+      "word": "mode",
+      "startFrame": 472,
+      "endFrame": 482
+    },
+    {
+      "word": "mein",
+      "startFrame": 482,
+      "endFrame": 488
+    },
+    {
+      "word": "saari",
+      "startFrame": 488,
+      "endFrame": 500
+    },
+    {
+      "word": "JSON",
+      "startFrame": 500,
+      "endFrame": 512
+    },
+    {
+      "word": "scripts",
+      "startFrame": 512,
+      "endFrame": 526
+    },
+    {
+      "word": "ko",
+      "startFrame": 527,
+      "endFrame": 532
+    },
+    {
+      "word": "1080p",
+      "startFrame": 532,
+      "endFrame": 582
+    },
+    {
+      "word": "vertical",
+      "startFrame": 583,
+      "endFrame": 600
+    },
+    {
+      "word": "MP4",
+      "startFrame": 602,
+      "endFrame": 624
+    },
+    {
+      "word": "mein",
+      "startFrame": 624,
+      "endFrame": 630
+    },
+    {
+      "word": "render",
+      "startFrame": 630,
+      "endFrame": 641
+    },
+    {
+      "word": "kar",
+      "startFrame": 641,
+      "endFrame": 647
+    },
+    {
+      "word": "deta",
+      "startFrame": 647,
+      "endFrame": 658
+    },
+    {
+      "word": "hai",
+      "startFrame": 658,
+      "endFrame": 666
+    },
+    {
+      "word": "bina",
+      "startFrame": 673,
+      "endFrame": 683
+    },
+    {
+      "word": "kisi",
+      "startFrame": 683,
+      "endFrame": 694
+    },
+    {
+      "word": "video",
+      "startFrame": 694,
+      "endFrame": 709
+    },
+    {
+      "word": "editor",
+      "startFrame": 711,
+      "endFrame": 726
+    },
+    {
+      "word": "ke",
+      "startFrame": 726,
+      "endFrame": 735
+    },
+    {
+      "word": "Poora",
+      "startFrame": 764,
+      "endFrame": 772
+    },
+    {
+      "word": "code",
+      "startFrame": 772,
+      "endFrame": 783
+    },
+    {
+      "word": "GitHub",
+      "startFrame": 783,
+      "endFrame": 796
+    },
+    {
+      "word": "par",
+      "startFrame": 796,
+      "endFrame": 805
+    },
+    {
+      "word": "mil",
+      "startFrame": 805,
+      "endFrame": 812
+    },
+    {
+      "word": "jayega",
+      "startFrame": 812,
+      "endFrame": 827
+    }
+  ]
+}

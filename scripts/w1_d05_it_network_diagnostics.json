@@ -1,0 +1,18 @@
+{
+    "hookTitle": "3 Commands Every IT Engineer Must Know",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Jab office ya server mein internet slow ho ya website open na ho, toh random restart karne se pehle ye teen commands chalayein. Ping se connection check karein, nslookup se DNS verify karein, aur tracert se dekhein ki packet kis router par atak raha hai.",
+    "slides": [
+        {
+            "mode": "code",
+            "badge": "Day 5/5 • IT Troubleshooting",
+            "logos": [
+                "linux",
+                "google"
+            ],
+            "codeTitle": "network_debug.cmd",
+            "codeSnippet": "# 1. Check packet loss:\nping 8.8.8.8 -t\n\n# 2. Verify DNS resolution:\nnslookup google.com\n\n# 3. Trace routing hops:\ntracert 8.8.8.8"
+        }
+    ]
+}

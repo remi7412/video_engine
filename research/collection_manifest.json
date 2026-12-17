@@ -1,0 +1,626 @@
+{
+  "phase": "1A",
+  "collection_timestamp_utc": "2026-12-15T23:30:44.320342+00:00",
+  "python_version": "3.15.2",
+  "yt_dlp_version": "2026.12.12",
+  "channels": [
+    {
+      "slug": "ai_learners",
+      "requested_url": "https://www.youtube.com/@AILearnersbyabhijeet",
+      "videos_listing_url": "https://www.youtube.com/@AILearnersbyabhijeet/videos",
+      "resolved_channel": "AI Learners India",
+      "resolved_channel_id": "UCjECA8ZHP52yFjKyRW4-8Hw",
+      "resolved_uploader": "AI Learners India",
+      "total_entries_listed": 247,
+      "eligible_longform_count": 235,
+      "channel_entries_jsonl": "D:\\youtube-shorts-engine\\research\\raw\\ai_learners\\channel_entries.jsonl",
+      "channel_entries_sha256": "ea760313478fb930a59604eb941a17539761ea97219d117d2e7a1f8208ec3c2f",
+      "discovery_returncode": 0,
+      "discovery_stderr": "",
+      "top_candidates": [
+        {
+          "id": "9LcouXH_O6g",
+          "title": "Create Your FIRST AI Agent Today !",
+          "url": "https://www.youtube.com/watch?v=9LcouXH_O6g",
+          "duration": 1408,
+          "view_count": 1300000
+        },
+        {
+          "id": "dhhVxJ_qUPc",
+          "title": "Day 1  of Learning AI Agents in Hindi  AI AGENTS Are Changing The Game !",
+          "url": "https://www.youtube.com/watch?v=dhhVxJ_qUPc",
+          "duration": 631,
+          "view_count": 813000
+        },
+        {
+          "id": "8FvuPHXPdcY",
+          "title": "This YouTube Ai Agent Posts Viral Video on YouTube on Auto Mode - Detailed Video Hindi Video",
+          "url": "https://www.youtube.com/watch?v=8FvuPHXPdcY",
+          "duration": 2386,
+          "view_count": 317000
+        }
+      ],
+      "selected_videos": [
+        {
+          "video_id": "9LcouXH_O6g",
+          "url": "https://www.youtube.com/watch?v=9LcouXH_O6g",
+          "title": "Create Your FIRST AI Agent Today !",
+          "duration_seconds": 1407,
+          "view_count": 1382690,
+          "upload_date": "20250325",
+          "uploader": "AI Learners India",
+          "channel": "AI Learners India",
+          "channel_id": "UCjECA8ZHP52yFjKyRW4-8Hw",
+          "thumbnail_url": "https://i.ytimg.com/vi/9LcouXH_O6g/maxresdefault.jpg",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "9LcouXH_O6g.webp"
+          ],
+          "transcript_status": "Automatic",
+          "subtitle_files": [
+            "9LcouXH_O6g.hi.vtt"
+          ],
+          "transcripts_extracted": [
+            {
+              "subtitle_file": "9LcouXH_O6g.hi.vtt",
+              "plain_text_file": "9LcouXH_O6g.hi.txt",
+              "timestamped_file": "9LcouXH_O6g.hi.timestamped.txt"
+            }
+          ],
+          "unavailable_reason": null,
+          "files": [
+            {
+              "filename": "9LcouXH_O6g.hi.timestamped.txt",
+              "size_bytes": 83355,
+              "sha256": "f699f18ce0aca35a8045c80c9968b0f407c66a024daa965b5701fc9abe631cfe"
+            },
+            {
+              "filename": "9LcouXH_O6g.hi.txt",
+              "size_bytes": 62907,
+              "sha256": "0bc9dc278efa66de2c93a25450635599a75f0b9b447c8176ebfe4c90d76e45c4"
+            },
+            {
+              "filename": "9LcouXH_O6g.hi.vtt",
+              "size_bytes": 355278,
+              "sha256": "8d32849ee0c48c74d8076c9dd065c2be5b86ae4e37c9e2c7b4a141579648f867"
+            },
+            {
+              "filename": "9LcouXH_O6g.info.json",
+              "size_bytes": 592277,
+              "sha256": "ce86be89e5b34731edb8681d9c8ac84ddbd89ce507e2404d30e7c6a3def8c1c6"
+            },
+            {
+              "filename": "9LcouXH_O6g.webp",
+              "size_bytes": 104004,
+              "sha256": "58cfd4761cb68bae5a69a928d74f71dc0d038d52c264e33541ec1f7b1272c14b"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        },
+        {
+          "video_id": "dhhVxJ_qUPc",
+          "url": "https://www.youtube.com/watch?v=dhhVxJ_qUPc",
+          "title": "Day 1  of Learning AI Agents in Hindi  AI AGENTS Are Changing The Game !",
+          "duration_seconds": 630,
+          "view_count": 813151,
+          "upload_date": "20250330",
+          "uploader": "AI Learners India",
+          "channel": "AI Learners India",
+          "channel_id": "UCjECA8ZHP52yFjKyRW4-8Hw",
+          "thumbnail_url": "https://i.ytimg.com/vi/dhhVxJ_qUPc/maxresdefault.jpg",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "dhhVxJ_qUPc.webp"
+          ],
+          "transcript_status": "Automatic",
+          "subtitle_files": [
+            "dhhVxJ_qUPc.hi.vtt"
+          ],
+          "transcripts_extracted": [
+            {
+              "subtitle_file": "dhhVxJ_qUPc.hi.vtt",
+              "plain_text_file": "dhhVxJ_qUPc.hi.txt",
+              "timestamped_file": "dhhVxJ_qUPc.hi.timestamped.txt"
+            }
+          ],
+          "unavailable_reason": null,
+          "files": [
+            {
+              "filename": "dhhVxJ_qUPc.hi.timestamped.txt",
+              "size_bytes": 38608,
+              "sha256": "5fa76dc0100dc242f3a1db41891b4164dac0f264334a21ad0e3f0c5f06861b78"
+            },
+            {
+              "filename": "dhhVxJ_qUPc.hi.txt",
+              "size_bytes": 29168,
+              "sha256": "8d0eaa667ab066d3ac85d274d6b45db2e56f63a5e3e0446ba8a15f7fdb36c21e"
+            },
+            {
+              "filename": "dhhVxJ_qUPc.hi.vtt",
+              "size_bytes": 161908,
+              "sha256": "f81989a030c95afb8fab377f3b69d55251f16a893868ae4b73db80d0b0f4a128"
+            },
+            {
+              "filename": "dhhVxJ_qUPc.info.json",
+              "size_bytes": 608587,
+              "sha256": "50d41fe09dfdc9bb7e99bb9aac4856e270f01ffdf9ad1c71cee2d8f5dca91fe6"
+            },
+            {
+              "filename": "dhhVxJ_qUPc.webp",
+              "size_bytes": 74956,
+              "sha256": "5e0f0fe91244ec01688f1b2893549aed8b3a1d1a6dc7f94474babb6f8c8fb6cb"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        },
+        {
+          "video_id": "8FvuPHXPdcY",
+          "url": "https://www.youtube.com/watch?v=8FvuPHXPdcY",
+          "title": "This YouTube Ai Agent Posts Viral Video on YouTube on Auto Mode - Detailed Video Hindi Video",
+          "duration_seconds": 2385,
+          "view_count": 317229,
+          "upload_date": "20251102",
+          "uploader": "AI Learners India",
+          "channel": "AI Learners India",
+          "channel_id": "UCjECA8ZHP52yFjKyRW4-8Hw",
+          "thumbnail_url": "https://i.ytimg.com/vi/8FvuPHXPdcY/maxresdefault.jpg",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "8FvuPHXPdcY.webp"
+          ],
+          "transcript_status": "Automatic",
+          "subtitle_files": [
+            "8FvuPHXPdcY.hi.vtt"
+          ],
+          "transcripts_extracted": [
+            {
+              "subtitle_file": "8FvuPHXPdcY.hi.vtt",
+              "plain_text_file": "8FvuPHXPdcY.hi.txt",
+              "timestamped_file": "8FvuPHXPdcY.hi.timestamped.txt"
+            }
+          ],
+          "unavailable_reason": null,
+          "files": [
+            {
+              "filename": "8FvuPHXPdcY.hi.timestamped.txt",
+              "size_bytes": 143073,
+              "sha256": "2d256befdfdc3710d25cc77b03cdf82f2685f6bae8b3bb6117fc196ac0a7755d"
+            },
+            {
+              "filename": "8FvuPHXPdcY.hi.txt",
+              "size_bytes": 108097,
+              "sha256": "4a067655f3400cf12dd2890269e5a2e753ff484b70d75ec239c3b93c7a60a4ba"
+            },
+            {
+              "filename": "8FvuPHXPdcY.hi.vtt",
+              "size_bytes": 613224,
+              "sha256": "e8e7e1e151803dcfbe8ec1c0b85bed067bf537374570f2f95da54959ad27aaaa"
+            },
+            {
+              "filename": "8FvuPHXPdcY.info.json",
+              "size_bytes": 619225,
+              "sha256": "5451b0734f1dd3ee5224dc3a8c485a01503a31d3d3acfc7f83069c597eadfc5f"
+            },
+            {
+              "filename": "8FvuPHXPdcY.webp",
+              "size_bytes": 132672,
+              "sha256": "5b08fd2359d62f7d4e0fdb19981672a13c6025225b1c764bb4249f84114c5c61"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ishan_sharma",
+      "requested_url": "https://www.youtube.com/@ishansharma7390",
+      "videos_listing_url": "https://www.youtube.com/@ishansharma7390/videos",
+      "resolved_channel": "Ishan Sharma",
+      "resolved_channel_id": "UCY6N8zZhs2V7gNTUxPuKWoQ",
+      "resolved_uploader": "Ishan Sharma",
+      "total_entries_listed": 1042,
+      "eligible_longform_count": 1028,
+      "channel_entries_jsonl": "D:\\youtube-shorts-engine\\research\\raw\\ishan_sharma\\channel_entries.jsonl",
+      "channel_entries_sha256": "f16ff0ab44422f82e6b909c672a676b93900f8b12459ed8a2325150bf34326e5",
+      "discovery_returncode": 0,
+      "discovery_stderr": "",
+      "top_candidates": [
+        {
+          "id": "FjEJ0yahkGw",
+          "title": "Make Your FIRST ₹10,000 Freelancing in 30 DAYS as Student 🔥| Ishan Sharma",
+          "url": "https://www.youtube.com/watch?v=FjEJ0yahkGw",
+          "duration": 721,
+          "view_count": 2900000
+        },
+        {
+          "id": "J0jE0OsF1zo",
+          "title": "Learn Canva in 25 Minutes! How to Use Canva for Beginners [Full Canva Tutorial 2022]",
+          "url": "https://www.youtube.com/watch?v=J0jE0OsF1zo",
+          "duration": 1551,
+          "view_count": 2900000
+        },
+        {
+          "id": "ojD4QsLz0hM",
+          "title": "How My 12 Year Old Sister Earned Rs. 1500 Freelancing on fiverr",
+          "url": "https://www.youtube.com/watch?v=ojD4QsLz0hM",
+          "duration": 311,
+          "view_count": 1600000
+        }
+      ],
+      "selected_videos": [
+        {
+          "video_id": "FjEJ0yahkGw",
+          "url": "https://www.youtube.com/watch?v=FjEJ0yahkGw",
+          "title": "Make Your FIRST ₹10,000 Freelancing in 30 DAYS as Student 🔥| Ishan Sharma",
+          "duration_seconds": 720,
+          "view_count": 2993126,
+          "upload_date": "20231023",
+          "uploader": "Ishan Sharma",
+          "channel": "Ishan Sharma",
+          "channel_id": "UCY6N8zZhs2V7gNTUxPuKWoQ",
+          "thumbnail_url": "https://i.ytimg.com/vi_webp/FjEJ0yahkGw/maxresdefault.webp",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "FjEJ0yahkGw.webp"
+          ],
+          "transcript_status": "Automatic",
+          "subtitle_files": [
+            "FjEJ0yahkGw.en.vtt"
+          ],
+          "transcripts_extracted": [
+            {
+              "subtitle_file": "FjEJ0yahkGw.en.vtt",
+              "plain_text_file": "FjEJ0yahkGw.en.txt",
+              "timestamped_file": "FjEJ0yahkGw.en.timestamped.txt"
+            }
+          ],
+          "unavailable_reason": null,
+          "files": [
+            {
+              "filename": "FjEJ0yahkGw.en.timestamped.txt",
+              "size_bytes": 22228,
+              "sha256": "0063687a6ed5e3f6e084835d9c193678987b3cfbbc0ace73f62484cef69c7dbc"
+            },
+            {
+              "filename": "FjEJ0yahkGw.en.txt",
+              "size_bytes": 12212,
+              "sha256": "f2db89c150ef42a9318fa9d6489f3c544c55db53e19d70c70c243af2763acd35"
+            },
+            {
+              "filename": "FjEJ0yahkGw.en.vtt",
+              "size_bytes": 111666,
+              "sha256": "2567e559f3c2a0e5a14c545a3e6f248516130d83a88ae5ae47852c5c6765ca33"
+            },
+            {
+              "filename": "FjEJ0yahkGw.info.json",
+              "size_bytes": 735154,
+              "sha256": "051d3a1c9cdd1d16250390ff6cbe58ddfea9bbba06e258ef9d7e35d44df4487b"
+            },
+            {
+              "filename": "FjEJ0yahkGw.webp",
+              "size_bytes": 146786,
+              "sha256": "5a0d308bec0cd7bee2c640a5012db4ad5266607bc92eadf9cea782a48e1ede56"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        },
+        {
+          "video_id": "J0jE0OsF1zo",
+          "url": "https://www.youtube.com/watch?v=J0jE0OsF1zo",
+          "title": "Learn Canva in 25 Minutes! How to Use Canva for Beginners [Full Canva Tutorial 2022]",
+          "duration_seconds": 1550,
+          "view_count": 2932444,
+          "upload_date": "20221010",
+          "uploader": "Ishan Sharma",
+          "channel": "Ishan Sharma",
+          "channel_id": "UCY6N8zZhs2V7gNTUxPuKWoQ",
+          "thumbnail_url": "https://i.ytimg.com/vi_webp/J0jE0OsF1zo/maxresdefault.webp",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "J0jE0OsF1zo.webp"
+          ],
+          "transcript_status": "Automatic",
+          "subtitle_files": [
+            "J0jE0OsF1zo.en.vtt"
+          ],
+          "transcripts_extracted": [
+            {
+              "subtitle_file": "J0jE0OsF1zo.en.vtt",
+              "plain_text_file": "J0jE0OsF1zo.en.txt",
+              "timestamped_file": "J0jE0OsF1zo.en.timestamped.txt"
+            }
+          ],
+          "unavailable_reason": null,
+          "files": [
+            {
+              "filename": "J0jE0OsF1zo.en.timestamped.txt",
+              "size_bytes": 45349,
+              "sha256": "b9389a06d56fed794198ffe07b10c58b3384cfa291533de02751f01b8b16d647"
+            },
+            {
+              "filename": "J0jE0OsF1zo.en.txt",
+              "size_bytes": 24549,
+              "sha256": "51f56675abe73948f2500a65ee29e6bfa6cab9ea398a0a016429f5847530bc75"
+            },
+            {
+              "filename": "J0jE0OsF1zo.en.vtt",
+              "size_bytes": 232877,
+              "sha256": "74c846554268780eb8e1b48b5e2b2bed8de4b9b67bfd6a7c87679491e1ea155b"
+            },
+            {
+              "filename": "J0jE0OsF1zo.info.json",
+              "size_bytes": 789636,
+              "sha256": "2e6ff9614c9766ef3c774709138b1fced1b7db3d81e7abb595d4a361e3d56785"
+            },
+            {
+              "filename": "J0jE0OsF1zo.webp",
+              "size_bytes": 209832,
+              "sha256": "71d1aec8b086850ae773e6fe04b695108e212b50573b3175b57985eeb2d7d0c4"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        },
+        {
+          "video_id": "ojD4QsLz0hM",
+          "url": "https://www.youtube.com/watch?v=ojD4QsLz0hM",
+          "title": "How My 12 Year Old Sister Earned Rs. 1500 Freelancing on fiverr",
+          "duration_seconds": 311,
+          "view_count": 1613632,
+          "upload_date": "20200803",
+          "uploader": "Ishan Sharma",
+          "channel": "Ishan Sharma",
+          "channel_id": "UCY6N8zZhs2V7gNTUxPuKWoQ",
+          "thumbnail_url": "https://i.ytimg.com/vi_webp/ojD4QsLz0hM/maxresdefault.webp",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "ojD4QsLz0hM.webp"
+          ],
+          "transcript_status": "Manual",
+          "subtitle_files": [
+            "ojD4QsLz0hM.en.vtt"
+          ],
+          "transcripts_extracted": [
+            {
+              "subtitle_file": "ojD4QsLz0hM.en.vtt",
+              "plain_text_file": "ojD4QsLz0hM.en.txt",
+              "timestamped_file": "ojD4QsLz0hM.en.timestamped.txt"
+            }
+          ],
+          "unavailable_reason": null,
+          "files": [
+            {
+              "filename": "ojD4QsLz0hM.en.timestamped.txt",
+              "size_bytes": 7470,
+              "sha256": "2c9b5dba481b032ac030aa1c8ef203e1c64afd4ba0475458f65e71405a1106ba"
+            },
+            {
+              "filename": "ojD4QsLz0hM.en.txt",
+              "size_bytes": 4590,
+              "sha256": "1a31ef53137cd88b088e19951ab28cfc4afb00672b1b72a9e5a9426ab609df7d"
+            },
+            {
+              "filename": "ojD4QsLz0hM.en.vtt",
+              "size_bytes": 7333,
+              "sha256": "f5c356cbc12d5fb60bc85c0f7088295ff386c972a0bf6e746a92027e5d6a4a17"
+            },
+            {
+              "filename": "ojD4QsLz0hM.info.json",
+              "size_bytes": 764473,
+              "sha256": "20b25db63a07777f82248e7962ba2bc56b8fe47333a488c5d52cd1a5b34d38e0"
+            },
+            {
+              "filename": "ojD4QsLz0hM.webp",
+              "size_bytes": 93074,
+              "sha256": "8457476ac37990d861d07b0da8cd610ae8959eb81bbdeca3e22e24e80c350fe4"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "vaibhav_sisinty",
+      "requested_url": "https://www.youtube.com/@vaibhavsisinty",
+      "videos_listing_url": "https://www.youtube.com/@vaibhavsisinty/videos",
+      "resolved_channel": "Vaibhav Sisinty",
+      "resolved_channel_id": "UClXAalunTPaX1YV185DWUeg",
+      "resolved_uploader": "Vaibhav Sisinty",
+      "total_entries_listed": 179,
+      "eligible_longform_count": 179,
+      "channel_entries_jsonl": "D:\\youtube-shorts-engine\\research\\raw\\vaibhav_sisinty\\channel_entries.jsonl",
+      "channel_entries_sha256": "a87ba93dcbf2c1533bd64fdf245db713a4e55c5ac498d3cf99dfed59d3c67bf8",
+      "discovery_returncode": 0,
+      "discovery_stderr": "",
+      "top_candidates": [
+        {
+          "id": "uVVri3khsco",
+          "title": "Ankur@warikoo Untold Podcast: From Employee to Founder to Creator",
+          "url": "https://www.youtube.com/watch?v=uVVri3khsco",
+          "duration": 5219,
+          "view_count": 883000
+        },
+        {
+          "id": "YYAMwM-F30o",
+          "title": "China Just Dropped A Free AI That Beats Claude Fable 5 (Here's How To Use It +21 AI Updates)",
+          "url": "https://www.youtube.com/watch?v=YYAMwM-F30o",
+          "duration": 1373,
+          "view_count": 776000
+        },
+        {
+          "id": "lOIiZD4iuto",
+          "title": "Google Antigravity Just Became a Whole New App (20 New Features You Need to See)",
+          "url": "https://www.youtube.com/watch?v=lOIiZD4iuto",
+          "duration": 1668,
+          "view_count": 687000
+        }
+      ],
+      "selected_videos": [
+        {
+          "video_id": "uVVri3khsco",
+          "url": "https://www.youtube.com/watch?v=uVVri3khsco",
+          "title": "Ankur@warikoo Untold Podcast: From Employee to Founder to Creator",
+          "duration_seconds": 5218,
+          "view_count": 883407,
+          "upload_date": "20231007",
+          "uploader": "Vaibhav Sisinty",
+          "channel": "Vaibhav Sisinty",
+          "channel_id": "UClXAalunTPaX1YV185DWUeg",
+          "thumbnail_url": "https://i.ytimg.com/vi/uVVri3khsco/maxresdefault.jpg",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "uVVri3khsco.webp"
+          ],
+          "transcript_status": "Automatic",
+          "subtitle_files": [
+            "uVVri3khsco.en.vtt"
+          ],
+          "transcripts_extracted": [
+            {
+              "subtitle_file": "uVVri3khsco.en.vtt",
+              "plain_text_file": "uVVri3khsco.en.txt",
+              "timestamped_file": "uVVri3khsco.en.timestamped.txt"
+            }
+          ],
+          "unavailable_reason": null,
+          "files": [
+            {
+              "filename": "uVVri3khsco.en.timestamped.txt",
+              "size_bytes": 145219,
+              "sha256": "f1d60481dfeab2b412cfae4312259abe43d68566e8973084f9817f61f8dd092a"
+            },
+            {
+              "filename": "uVVri3khsco.en.txt",
+              "size_bytes": 78467,
+              "sha256": "6e2c2e5c9df239c0db4506469be5bc8efda5b4984799b74ace86efd23fd90e4c"
+            },
+            {
+              "filename": "uVVri3khsco.en.vtt",
+              "size_bytes": 736039,
+              "sha256": "e4bf365ff4fa9c7ee00cc4daaef9d825cbb5628cad287c8932fda50d9dbc9e82"
+            },
+            {
+              "filename": "uVVri3khsco.info.json",
+              "size_bytes": 819954,
+              "sha256": "e311b016034d48bd40a4b3d510b4626b3ae7238d2b2c8abe885dc57ca0f3c908"
+            },
+            {
+              "filename": "uVVri3khsco.webp",
+              "size_bytes": 119452,
+              "sha256": "e629e23f7639db89de5089ee2684ddf81ffc61a1c40b9a4827bfe3575848772f"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        },
+        {
+          "video_id": "YYAMwM-F30o",
+          "url": "https://www.youtube.com/watch?v=YYAMwM-F30o",
+          "title": "China Just Dropped A Free AI That Beats Claude Fable 5 (Here's How To Use It +21 AI Updates)",
+          "duration_seconds": 1372,
+          "view_count": 776640,
+          "upload_date": "20260830",
+          "uploader": "Vaibhav Sisinty",
+          "channel": "Vaibhav Sisinty",
+          "channel_id": "UClXAalunTPaX1YV185DWUeg",
+          "thumbnail_url": "https://i.ytimg.com/vi_webp/YYAMwM-F30o/maxresdefault.webp",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "YYAMwM-F30o.webp"
+          ],
+          "transcript_status": "Unavailable",
+          "subtitle_files": [],
+          "transcripts_extracted": [],
+          "unavailable_reason": "No en/hi subtitles returned by yt-dlp",
+          "files": [
+            {
+              "filename": "YYAMwM-F30o.info.json",
+              "size_bytes": 10437274,
+              "sha256": "6dfb63fae7611af49ab475be74fd642ad67ec2fb739995cfc226e803e2ad650e"
+            },
+            {
+              "filename": "YYAMwM-F30o.webp",
+              "size_bytes": 111968,
+              "sha256": "a62ae69d3c8d978a44a79af3140b0d372e4b304ecd9be6ba4acf94ff6a3feaf8"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        },
+        {
+          "video_id": "lOIiZD4iuto",
+          "url": "https://www.youtube.com/watch?v=lOIiZD4iuto",
+          "title": "Google Antigravity Just Became a Whole New App (20 New Features You Need to See)",
+          "duration_seconds": 1667,
+          "view_count": 687444,
+          "upload_date": "20261204",
+          "uploader": "Vaibhav Sisinty",
+          "channel": "Vaibhav Sisinty",
+          "channel_id": "UClXAalunTPaX1YV185DWUeg",
+          "thumbnail_url": "https://i.ytimg.com/vi/lOIiZD4iuto/maxresdefault.jpg",
+          "thumbnail_available": true,
+          "thumbnail_files": [
+            "lOIiZD4iuto.webp"
+          ],
+          "transcript_status": "Unavailable",
+          "subtitle_files": [],
+          "transcripts_extracted": [],
+          "unavailable_reason": "No en/hi subtitles returned by yt-dlp",
+          "files": [
+            {
+              "filename": "lOIiZD4iuto.info.json",
+              "size_bytes": 10405503,
+              "sha256": "681bd8732a78e4b3025b06fffd60205ad2504be7ef0d0f9511b69ab535d5860e"
+            },
+            {
+              "filename": "lOIiZD4iuto.webp",
+              "size_bytes": 101694,
+              "sha256": "c890c9475dd7984d0952618f721df0de8da9157e6d54e742572a2bd085dffe1b"
+            }
+          ],
+          "errors": {
+            "meta_stderr": "",
+            "auto_sub_stderr": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nawaz_shaikh",
+      "requested_url": "https://www.youtube.com/@thenawazshaikhceo",
+      "videos_listing_url": "https://www.youtube.com/@thenawazshaikhceo/videos",
+      "resolved_channel": null,
+      "resolved_channel_id": null,
+      "resolved_uploader": null,
+      "total_entries_listed": 0,
+      "eligible_longform_count": 0,
+      "channel_entries_jsonl": "D:\\youtube-shorts-engine\\research\\raw\\nawaz_shaikh\\channel_entries.jsonl",
+      "channel_entries_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "discovery_returncode": 1,
+      "discovery_stderr": "ERROR: [youtube:tab] @thenawazshaikhceo: This channel does not have a videos tab",
+      "top_candidates": [],
+      "selected_videos": []
+    }
+  ]
+}

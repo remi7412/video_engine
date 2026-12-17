@@ -1,0 +1,18 @@
+{
+    "hookTitle": "Fix 'Port Already in Use' in 3 Seconds",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "narration": "Trying to start your FastAPI or Node server and hitting address already in use? Instead of restarting your whole machine, find the exact process ID listening on that port with ss or lsof, then terminate only that stuck process. Clean, fast, and zero wasted time.",
+    "slides": [
+        {
+            "badge": "Step 1 • Find the Process ID",
+            "codeTitle": "ubuntu_wsl.sh",
+            "codeSnippet": "$ sudo lsof -i :8000\n\nCOMMAND   PID   USER\npython3  4812   ubuntu"
+        },
+        {
+            "badge": "Step 2 • Terminate Stuck PID",
+            "codeTitle": "ubuntu_wsl.sh",
+            "codeSnippet": "$ kill -9 4812\n\n# Port 8000 is now free!"
+        }
+    ]
+}

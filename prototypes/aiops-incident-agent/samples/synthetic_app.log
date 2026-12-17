@@ -1,0 +1,8 @@
+2026-12-16T02:00:01Z INFO [api-gateway] Health check passed (latency=12ms)
+2026-12-16T02:00:15Z INFO [auth-service] Token validation succeeded for synthetic-user-01
+2026-12-16T02:01:02Z ERROR [order-service] Database connection pool exhausted (active=50/50)
+2026-12-16T02:01:05Z ERROR [order-service] Query timeout after 5000ms on orders_table
+2026-12-16T02:01:09Z CRITICAL [api-gateway] Upstream order-service returned 503 Service Unavailable
+2026-12-16T02:05:30Z WARN [billing-worker] Elevated response latency observed (820ms vs 120ms baseline)
+THIS_IS_A_MALFORMED_LOG_LINE_WITHOUT_TIMESTAMP
+2026-12-16T02:06:00Z INFO [api-gateway] Health check passed (latency=14ms)

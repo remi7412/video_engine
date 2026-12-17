@@ -1,0 +1,69 @@
+{
+  "template": "ai_explainer",
+  "hookTitle": "How LLM Tool Calling Works Under the Hood",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "text": "An LLM does not run APIs directly. Instead, it outputs structured JSON tool arguments, and your Python runtime executes the real function safely."
+  },
+  "captionConfig": {
+    "mode": "sentence",
+    "position": "bottom",
+    "emphasisKeywords": ["LLM", "JSON", "Python"]
+  },
+  "scenes": [
+    {
+      "id": "img-png",
+      "type": "ai_image",
+      "badge": "Template B • Architecture",
+      "title": "Tool Schema Contract",
+      "logos": ["openai", "python"],
+      "src": "fixtures/assets/ai_arch_diagram.png",
+      "transition": { "type": "fade", "durationFrames": 10 },
+      "effects": {
+        "kenBurns": true,
+        "zoomStart": 1.0,
+        "zoomEnd": 1.1,
+        "panX": 0.4,
+        "overlayText": "1. Model Emits Structured JSON",
+        "overlaySubtext": "Validated against strict schema"
+      },
+      "narrationSegment": "An LLM does not run APIs directly."
+    },
+    {
+      "id": "img-jpg",
+      "type": "ai_image",
+      "badge": "Runtime Execution",
+      "title": "Tool Router",
+      "src": "fixtures/assets/ai_concept.jpg",
+      "transition": { "type": "crossfade", "durationFrames": 10 },
+      "effects": {
+        "kenBurns": true,
+        "zoomStart": 1.08,
+        "zoomEnd": 1.0,
+        "panY": -0.3,
+        "overlayText": "2. Runtime Executes Tool",
+        "overlaySubtext": "Zero raw credential exposure"
+      },
+      "narrationSegment": "Instead, it outputs structured JSON tool arguments,"
+    },
+    {
+      "id": "img-webp",
+      "type": "image",
+      "badge": "Verified Response",
+      "title": "Loop Completes",
+      "src": "fixtures/assets/ai_flow.webp",
+      "transition": { "type": "zoom", "durationFrames": 10 },
+      "effects": {
+        "kenBurns": true,
+        "overlayText": "3. Result Returned to Agent",
+        "overlaySubtext": "Deterministic production workflow"
+      },
+      "narrationSegment": "and your Python runtime executes the real function safely."
+    }
+  ]
+}

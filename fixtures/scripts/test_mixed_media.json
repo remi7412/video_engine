@@ -1,0 +1,90 @@
+{
+  "template": "code_tutorial",
+  "hookTitle": "Build Resilient Python + n8n AI Agents",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "text": "Start with a clear trigger, inspect the live run, and wrap your Python model call with automatic fallback so production agents stay online."
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": ["Python", "n8n", "fallback", "agents"]
+  },
+  "scenes": [
+    {
+      "id": "intro-text",
+      "type": "text",
+      "badge": "Template C • Mixed Production",
+      "title": "3 Layers of a Production Agent",
+      "subtitle": "Reliable AI systems combine triggers, visuals & guardrails",
+      "bulletPoints": [
+        "1. n8n Webhook Entry",
+        "2. Visual Schema Validation",
+        "3. Python Fallback Handler"
+      ],
+      "transition": { "type": "fade", "durationFrames": 8 },
+      "narrationSegment": "Start with a clear trigger,"
+    },
+    {
+      "id": "demo-screen",
+      "type": "screen_recording",
+      "badge": "Live Execution",
+      "title": "n8n Run Inspector",
+      "logos": ["n8n", "aws"],
+      "src": "fixtures/assets/screen_demo_16x9.mp4",
+      "trimStartSeconds": 1.0,
+      "trimEndSeconds": 3.5,
+      "transition": { "type": "slide", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "reframe",
+        "zoomStart": 1.0,
+        "zoomEnd": 1.08,
+        "highlightBox": {
+          "x": 25,
+          "y": 30,
+          "width": 50,
+          "height": 35,
+          "label": "Payload Validated"
+        }
+      },
+      "narrationSegment": "inspect the live run,"
+    },
+    {
+      "id": "diagram-flow",
+      "type": "diagram",
+      "badge": "System Flow",
+      "logos": ["n8n", "python"],
+      "transition": { "type": "zoom", "durationFrames": 8 },
+      "nodes": [
+        {
+          "title": "Webhook Trigger",
+          "subtitle": "POST /agent-task",
+          "logo": "n8n",
+          "switchOn": true
+        },
+        {
+          "title": "Python Fallback Router",
+          "subtitle": "Primary -> Backup LLM",
+          "logo": "python",
+          "switchOn": true
+        }
+      ],
+      "narrationSegment": "and wrap your Python model call"
+    },
+    {
+      "id": "code-guard",
+      "type": "code",
+      "badge": "Production Guardrail",
+      "logos": ["python"],
+      "codeTitle": "agent_retry.py",
+      "codeSnippet": "try:\n  return primary_llm(prompt)\nexcept RateLimitError:\n  return backup_llm(prompt)",
+      "transition": { "type": "cut" },
+      "narrationSegment": "with automatic fallback so production agents stay online."
+    }
+  ]
+}

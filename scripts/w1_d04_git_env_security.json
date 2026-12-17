@@ -1,0 +1,40 @@
+{
+    "hookTitle": "Never Leak API Keys on GitHub!",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Agar aap apni API keys seedha code mein likh kar GitHub par push karte hain, toh bots seconds mein aapka account hack kar lenge. Hamesha apni secrets ko dot env file mein rakhein aur dot gitignore mein add karein, taaki aapka code public ho par keys bilkul safe rahein.",
+    "slides": [
+        {
+            "mode": "code",
+            "badge": "Day 4/5 • Git Security",
+            "logos": [
+                "github",
+                "python",
+                "linux"
+            ],
+            "codeTitle": ".gitignore & .env",
+            "codeSnippet": "# 1. Store secret in .env:\nGEMINI_API_KEY=AIzaSyYourSecretKey\n\n# 2. Block it in .gitignore:\n.env\n__pycache__/"
+        },
+        {
+            "mode": "workflow",
+            "badge": "Safe Git Push Flow",
+            "logos": [
+                "github"
+            ],
+            "nodes": [
+                {
+                    "title": ".env Secret Vault",
+                    "subtitle": "Blocked by .gitignore",
+                    "logo": "linux",
+                    "switchOn": true
+                },
+                {
+                    "title": "GitHub Repository",
+                    "subtitle": "Clean Public Code",
+                    "logo": "github",
+                    "switchOn": true
+                }
+            ]
+        }
+    ]
+}

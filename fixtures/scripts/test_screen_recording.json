@@ -1,0 +1,78 @@
+{
+  "template": "workflow_demo",
+  "hookTitle": "Automate Lead Triage with n8n + Screen Demo",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "narration": {
+    "mode": "human",
+    "audioFile": "fixtures/assets/human_voice.wav",
+    "trimStartSeconds": 0.5,
+    "trimEndSeconds": 4.5,
+    "transcript": "Watch how this n8n webhook triggers our Python AI agent and routes qualified leads automatically."
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": ["n8n", "webhook", "python", "agent"]
+  },
+  "audioConfig": {
+    "voiceVolume": 1.0,
+    "bgMusicVolume": 0.06,
+    "bgMusicFadeInSeconds": 0.4,
+    "bgMusicFadeOutSeconds": 0.6,
+    "enableSfx": true
+  },
+  "scenes": [
+    {
+      "id": "rec-reframe-1",
+      "type": "screen_recording",
+      "badge": "Template A • Live Workflow",
+      "title": "n8n Webhook Node",
+      "logos": ["n8n", "python"],
+      "src": "fixtures/assets/screen_demo_16x9.mp4",
+      "trimStartSeconds": 0.5,
+      "trimEndSeconds": 3.0,
+      "durationSeconds": 2.5,
+      "transition": { "type": "fade", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "reframe",
+        "panX": 0.15,
+        "zoomStart": 1.0,
+        "zoomEnd": 1.12,
+        "highlightBox": {
+          "x": 18,
+          "y": 24,
+          "width": 52,
+          "height": 36,
+          "label": "POST /lead-triage",
+          "color": "#10B981"
+        },
+        "cursor": {
+          "fromX": 20,
+          "fromY": 75,
+          "toX": 46,
+          "toY": 42,
+          "clickFrameOffset": 36
+        }
+      }
+    },
+    {
+      "id": "rec-mov-2",
+      "type": "screen_recording",
+      "badge": "MOV Clip • Agent Output",
+      "title": "Execution Log",
+      "logos": ["aws", "openai"],
+      "src": "fixtures/assets/screen_demo_clip.mov",
+      "trimStartSeconds": 0.0,
+      "trimEndSeconds": 2.0,
+      "durationSeconds": 2.0,
+      "transition": { "type": "slide", "durationFrames": 8 },
+      "effects": {
+        "fitMode": "contain",
+        "overlayText": "200 OK • Routed to CRM",
+        "overlaySubtext": "Latency: 410ms | Zero manual steps"
+      }
+    }
+  ]
+}

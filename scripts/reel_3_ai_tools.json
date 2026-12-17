@@ -1,0 +1,46 @@
+{
+  "hookTitle": "3 Free AI Tools Jo Har Developer Ko Use Karne Chahiye",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "template": "ai_explainer",
+  "styleMode": "reelShowcase",
+  "captionStyle": "pill",
+  "bgMusic": "bg_music.mp3",
+  "voice": "hi-IN-MadhurNeural",
+  "narration": "Abhi bhi sirf ek chatbot use kar rahe ho? Yeh teen free AI tools aapka kaam double fast kar denge. Pehla, Perplexity, jo live web sources aur citations ke saath turant research deta hai. Doosra, v0 by Vercel, jisse ek prompt mein clean React UI banta hai. Teesra, Ollama, jisse laptop par zero cost mein local LLMs chalte hain. Follow Taskeen AIOps.",
+  "slides": [
+    {
+      "badge": "Hook • Save 10+ Hours/Week",
+      "title": "3 Free AI Tools",
+      "subtitle": "Research • UI Generation • Local LLMs",
+      "logos": ["openai", "vercel", "ollama"],
+      "bgGradient": "linear-gradient(145deg, #090D16 0%, #312E81 55%, #4C1D95 100%)",
+      "durationSeconds": 6
+    },
+    {
+      "badge": "Tool 01 • Live Research",
+      "title": "Perplexity AI",
+      "subtitle": "Real-time web search with verified citations in seconds",
+      "logos": ["perplexity"],
+      "bgGradient": "linear-gradient(145deg, #061826 0%, #0F4C5C 55%, #0891B2 100%)",
+      "durationSeconds": 8
+    },
+    {
+      "badge": "Tool 02 • Instant UI",
+      "title": "v0 by Vercel",
+      "subtitle": "Prompt se seedha production-ready React + Tailwind components",
+      "logos": ["vercel"],
+      "bgGradient": "linear-gradient(145deg, #0F172A 0%, #1E293B 55%, #334155 100%)",
+      "durationSeconds": 8
+    },
+    {
+      "badge": "Tool 03 • Local LLMs",
+      "title": "Ollama",
+      "subtitle": "Apne laptop par zero API cost mein private models chalao",
+      "logos": ["ollama", "python"],
+      "bgGradient": "linear-gradient(145deg, #022C22 0%, #065F46 55%, #0D9488 100%)",
+      "durationSeconds": 8
+    }
+  ]
+}

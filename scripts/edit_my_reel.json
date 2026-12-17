@@ -1,0 +1,58 @@
+{
+    "hookTitle": "3 Free AI Websites You Need Today",
+    "channelHandle": "@taskeen_aiops",
+    "styleMode": "reelShowcase",
+    "captionStyle": "dynamic-row",
+    "captionY": "64%",
+    "captionBackdrop": true,
+    "baseVideo": "input_reel.mp4",
+    "keepBaseAudio": false,
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Aaj dekhte hain teen free AI websites jo aapka ghanton ka kaam seconds mein khatam kar dengi. Pehli website se aap instant workflows bana sakte hain, doosri se free voiceover aur auto-captions milte hain, aur teesri se bina code likhe full-stack apps deploy hoti hain. Save karein aur follow karein.",
+    "bgMusic": "bg_music.mp3",
+    "bgMusicVolume": 0.12,
+    "slides": [
+        {
+            "badge": "HOOK • 3 FREE AI TOOLS",
+            "motion": "zoom-in",
+            "durationSeconds": 7
+        },
+        {
+            "badge": "TOOL 01 • AUTOMATION",
+            "motion": "punch",
+            "durationSeconds": 8
+        },
+        {
+            "badge": "TOOL 02 • VOICE & CAPTIONS",
+            "motion": "zoom-out",
+            "durationSeconds": 8
+        },
+        {
+            "badge": "TOOL 03 • DEPLOY APPS",
+            "motion": "zoom-in",
+            "durationSeconds": 9
+        }
+    ],
+    "sfxEvents": [
+        {
+            "atSecond": 0.2,
+            "file": "whoosh.mp3",
+            "volume": 0.35
+        },
+        {
+            "atSecond": 7.0,
+            "file": "sfx/pop.wav",
+            "volume": 0.30
+        },
+        {
+            "atSecond": 15.0,
+            "file": "whoosh.mp3",
+            "volume": 0.35
+        },
+        {
+            "atSecond": 23.0,
+            "file": "sfx/pop.wav",
+            "volume": 0.30
+        }
+    ]
+}

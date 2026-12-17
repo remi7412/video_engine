@@ -1,0 +1,44 @@
+{
+  "hookTitle": "December Classroom Chaos? 3 Free Fixes",
+  "channelHandle": "",
+  "styleMode": "reelShowcase",
+  "captionStyle": "dynamic-row",
+  "captionPositionMode": "dynamic",
+  "captionY": "62%",
+  "captionBackdrop": true,
+  "baseVideo": "input_reel.mp4",
+  "baseVideoScale": 1.12,
+  "baseVideoOffsetY": 35,
+  "keepBaseAudio": true,
+  "narration": "Kindergarten, first grade, second grade, third grade teachers, I created three websites for us to use in December for classroom management. First up, we have Christmas brain breaks, so it'll take you right to YouTube with no ads, and I put timestamps so you know how long the brain breaks are. Next up, we have our Christmas countdown where you can click on any of these Christmas balls and you will get a little elf surprise at the end. And last, here is our countdown to winter break where you open up a door and you have a little surprise for each of your students. These are on my website freeteachersites.com.",
+  "bgMusic": "clean_ugc_uplift_110bpm.wav",
+  "bgMusicVolume": 0.10,
+  "slides": [
+    {
+      "badge": "PROBLEM • DECEMBER CLASSROOM CHAOS",
+      "motion": "zoom-in",
+      "durationSeconds": 6
+    },
+    {
+      "badge": "FIX 01 • AD-FREE BRAIN BREAKS",
+      "motion": "punch",
+      "durationSeconds": 8
+    },
+    {
+      "badge": "FIX 02 • CHRISTMAS COUNTDOWN",
+      "motion": "zoom-out",
+      "durationSeconds": 9
+    },
+    {
+      "badge": "FIX 03 • WINTER BREAK COUNTDOWN",
+      "motion": "zoom-in",
+      "durationSeconds": 9
+    }
+  ],
+  "sfxEvents": [
+    { "atSecond": 0.15, "file": "sfx/swoosh_whip.wav", "volume": 0.30 },
+    { "atSecond": 6.0, "file": "sfx/pop_crisp.wav", "volume": 0.25 },
+    { "atSecond": 14.0, "file": "sfx/magic_sparkle.wav", "volume": 0.28 },
+    { "atSecond": 23.0, "file": "sfx/success_ding.wav", "volume": 0.28 }
+  ]
+}

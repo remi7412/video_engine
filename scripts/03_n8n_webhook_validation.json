@@ -1,0 +1,18 @@
+{
+    "hookTitle": "Stop Bad Data From Breaking Your n8n Flows",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "narration": "Never send raw webhook payloads straight into your database or AI nodes. If an external app sends an empty email or missing field, your entire automation fails halfway through. Always put an IF node right after your trigger to validate required fields and reject bad requests early.",
+    "slides": [
+        {
+            "badge": "Mistake • Unchecked Payload",
+            "codeTitle": "webhook_input.json",
+            "codeSnippet": "{\n  \"name\": \"Ali\",\n  \"email\": null  // Breaks downstream nodes\n}"
+        },
+        {
+            "badge": "Fix • Guardrail IF Node",
+            "codeTitle": "n8n_if_condition.js",
+            "codeSnippet": "{{ $json.body.email !== undefined \n   && $json.body.email.includes('@') }}"
+        }
+    ]
+}

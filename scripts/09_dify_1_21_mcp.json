@@ -1,0 +1,188 @@
+{
+  "template": "ai_explainer",
+  "hookTitle": "Dify 1.21.0: Control Workflows via MCP",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "channelTagline": "BUILD AI SYSTEMS THAT WORK",
+  "narration": {
+    "mode": "ai",
+    "provider": "edge_tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "text": "Turn your AI assistant into a Dify automation control centre. Until now, terminal coding agents and backend Dify workflows lived apart, forcing teams into fragile glue scripts. Dify 1.21.0 adds built-in MCP server support, letting compatible clients like Claude Code, Codex, and WorkBuddy connect without custom wrappers. Not every client supports MCP automatically, but compatible ones discover workspace apps to trigger Workflows, Chatflows, and Agents directly. They can pass local project files into Dify runs and retrieve generated outputs back into your workspace. Long-running jobs never have to block. Clients monitor live execution status to poll progress, finish cleanly, or cancel anytime. MCP does not grant unlimited access. Dify enforces strict authentication and per-run tool call limits inside Agent nodes to bound loops. Clean automation control with explicit boundaries. Follow Taskeen AIOps for practical AI systems that work."
+  },
+  "captionConfig": {
+    "mode": "word",
+    "position": "bottom",
+    "emphasisKeywords": [
+      "DIFY",
+      "MCP",
+      "WORKFLOWS",
+      "CHATFLOWS",
+      "AGENTS",
+      "CLAUDE CODE",
+      "CODEX",
+      "WORKBUDDY",
+      "POLL",
+      "CANCEL",
+      "AUTHENTICATION",
+      "LIMITS"
+    ]
+  },
+  "bgMusic": "dark_tech_pulse_120bpm.wav",
+  "audioConfig": {
+    "voiceVolume": 1.0,
+    "bgMusicVolume": 0.08,
+    "bgMusicFadeInSeconds": 0.5,
+    "bgMusicFadeOutSeconds": 1.0,
+    "enableSfx": true
+  },
+  "sfxEvents": [
+    { "atSecond": 0.2, "file": "sfx/swoosh_whip.wav", "volume": 0.18 },
+    { "atSecond": 13.5, "file": "sfx/pop_crisp.wav", "volume": 0.15 },
+    { "atSecond": 34.0, "file": "sfx/ui_tone.wav", "volume": 0.15 },
+    { "atSecond": 52.5, "file": "sfx/success_ding.wav", "volume": 0.16 }
+  ],
+  "scenes": [
+    {
+      "id": "01-hook",
+      "type": "diagram",
+      "role": "hook",
+      "badge": "1 • AI Control Hub",
+      "logos": ["claude", "openai"],
+      "transition": { "type": "cut", "durationFrames": 0 },
+      "narrationSegment": "Turn your AI assistant into a Dify automation control centre.",
+      "nodes": [
+        { "title": "Compatible Agent", "subtitle": "MCP Control Hub", "logo": "claude", "switchOn": true },
+        { "title": "Dify 1.21.0", "subtitle": "Workflow Engine", "logo": "docker", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "dify_mcp_hook",
+        "kicker": "Dify 1.21.0 • Built-In MCP",
+        "headline": "DIRECT DIFY WORKFLOW CONTROL."
+      }
+    },
+    {
+      "id": "02-disconnected-problem",
+      "type": "diagram",
+      "role": "problem",
+      "badge": "2 • Separate Silos",
+      "logos": ["bash", "docker"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Until now, terminal coding agents and backend Dify workflows lived apart, forcing teams into fragile glue scripts.",
+      "nodes": [
+        { "title": "Terminal Agents", "subtitle": "Local workspace only", "logo": "bash", "switchOn": true },
+        { "title": "Dify Backend", "subtitle": "Custom glue scripts required", "logo": "docker", "switchOn": false }
+      ],
+      "explainer": {
+        "preset": "dify_mcp_problem",
+        "kicker": "Before Built-In MCP"
+      }
+    },
+    {
+      "id": "03-mcp-bridge",
+      "type": "diagram",
+      "role": "context",
+      "badge": "3 • MCP Server Bridge",
+      "logos": ["claude", "openai", "github"],
+      "transition": { "type": "zoom", "durationFrames": 10 },
+      "narrationSegment": "Dify 1.21.0 adds built-in MCP server support, letting compatible clients like Claude Code, Codex, and WorkBuddy connect without custom wrappers.",
+      "nodes": [
+        { "title": "Claude Code", "subtitle": "Compatible MCP client", "logo": "claude", "switchOn": true },
+        { "title": "Codex & WorkBuddy", "subtitle": "Connect to Dify MCP", "logo": "openai", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "dify_mcp_bridge",
+        "kicker": "Dify 1.21.0 MCP Bridge"
+      }
+    },
+    {
+      "id": "04-execution-modes",
+      "type": "diagram",
+      "role": "demonstration",
+      "badge": "4 • Run Dify Apps",
+      "logos": ["claude", "openai", "docker"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Not every client supports MCP automatically, but compatible ones discover workspace apps to trigger Workflows, Chatflows, and Agents directly.",
+      "nodes": [
+        { "title": "Workflows", "subtitle": "Structured pipelines", "logo": "docker", "switchOn": true },
+        { "title": "Chatflows", "subtitle": "Conversational apps", "logo": "claude", "switchOn": true },
+        { "title": "Agents", "subtitle": "Bounded tool loops", "logo": "openai", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "dify_mcp_execution",
+        "kicker": "Workflows • Chatflows • Agents"
+      }
+    },
+    {
+      "id": "05-file-exchange",
+      "type": "diagram",
+      "role": "demonstration",
+      "badge": "5 • File Handoff",
+      "logos": ["bash", "docker"],
+      "transition": { "type": "crossfade", "durationFrames": 10 },
+      "narrationSegment": "They can pass local project files into Dify runs and retrieve generated outputs back into your workspace.",
+      "nodes": [
+        { "title": "Local Input File", "subtitle": "Passed into Dify run", "logo": "bash", "switchOn": true },
+        { "title": "Generated Output", "subtitle": "Retrieved back locally", "logo": "docker", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "dify_mcp_files",
+        "kicker": "Local Input -> Output Retrieval"
+      }
+    },
+    {
+      "id": "06-async-lifecycle",
+      "type": "diagram",
+      "role": "explanation",
+      "badge": "6 • Async Task Control",
+      "logos": ["claude", "docker"],
+      "transition": { "type": "slide", "durationFrames": 10 },
+      "narrationSegment": "Long-running jobs never have to block. Clients monitor live execution status to poll progress, finish cleanly, or cancel anytime.",
+      "nodes": [
+        { "title": "Running & Polling", "subtitle": "Non-blocking progress", "logo": "claude", "switchOn": true },
+        { "title": "Complete or Cancel", "subtitle": "Safe execution control", "logo": "docker", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "dify_mcp_async_jobs",
+        "kicker": "Running • Polling • Cancel"
+      }
+    },
+    {
+      "id": "07-guardrails",
+      "type": "diagram",
+      "role": "explanation",
+      "badge": "7 • Guardrails & Caps",
+      "logos": ["docker", "github"],
+      "transition": { "type": "crossfade", "durationFrames": 10 },
+      "narrationSegment": "MCP does not grant unlimited access. Dify enforces strict authentication and per-run tool call limits inside Agent nodes to bound loops.",
+      "nodes": [
+        { "title": "Fail-Closed Auth", "subtitle": "Valid credentials required", "logo": "github", "switchOn": true },
+        { "title": "Per-Run Tool Caps", "subtitle": "Prevent Agent loop runaway", "logo": "docker", "switchOn": true }
+      ],
+      "explainer": {
+        "preset": "dify_mcp_guardrails",
+        "kicker": "Authentication & Tool Call Limits"
+      }
+    },
+    {
+      "id": "08-outro",
+      "type": "text",
+      "role": "cta",
+      "badge": "8 • Taskeen AIOps",
+      "title": "Compatible Control. Bounded Runs.",
+      "subtitle": "Built-in MCP automation with explicit safety limits",
+      "bulletPoints": [
+        "Built-in MCP for Claude Code, Codex & WorkBuddy",
+        "Follow @taskeen_aiops for practical AI systems"
+      ],
+      "logos": ["claude", "openai", "docker"],
+      "transition": { "type": "fade", "durationFrames": 10 },
+      "narrationSegment": "Clean automation control with explicit boundaries. Follow Taskeen AIOps for practical AI systems that work.",
+      "explainer": {
+        "preset": "dify_mcp_outro",
+        "kicker": "Taskeen AIOps • Production Control",
+        "ctaText": "Follow @taskeen_aiops for practical AI systems"
+      }
+    }
+  ]
+}

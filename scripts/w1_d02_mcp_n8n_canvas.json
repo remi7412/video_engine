@@ -1,0 +1,38 @@
+{
+    "hookTitle": "How MCP Connects AI to n8n, GitHub & AWS",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Pehle AI models sirf text jawab dete the. Lekin MCP aur n8n workflow automation ke saath, aapka AI agent seedha GitHub aur AWS se connect hokar real tasks execute karta hai. Har node mein toggle switch on karte hi tools automatically trigger hote hain.",
+    "slides": [
+        {
+            "mode": "workflow",
+            "badge": "n8n + MCP Canvas",
+            "logos": [
+                "n8n",
+                "github",
+                "aws",
+                "google"
+            ],
+            "nodes": [
+                {
+                    "title": "Webhook Trigger",
+                    "subtitle": "POST /agent-task",
+                    "logo": "n8n",
+                    "switchOn": true
+                },
+                {
+                    "title": "MCP Tool Router",
+                    "subtitle": "AI Context Switch",
+                    "logo": "google",
+                    "switchOn": true
+                },
+                {
+                    "title": "GitHub & AWS Action",
+                    "subtitle": "Deploy & Commit",
+                    "logo": "github",
+                    "switchOn": true
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,418 @@
+{
+  "source": "Mixkit (Royalty-Free)",
+  "total_sfx": 66,
+  "categories": {
+    "UI_Alerts": [
+      {
+        "file": "achievement_bell.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 1.8,
+        "description": "Bright achievement ding-ding"
+      },
+      {
+        "file": "click_mech.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.2,
+        "description": "Mechanical switch/tile click"
+      },
+      {
+        "file": "click_mouse.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 1.1,
+        "description": "Mouse click"
+      },
+      {
+        "file": "notify_bell_bright.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 1.48,
+        "description": "Bright glass-bell alert ding"
+      },
+      {
+        "file": "notify_double_ping.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.85,
+        "description": "Crisp double alert ping"
+      },
+      {
+        "file": "notify_message.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 2.03,
+        "description": "Deep chime message alert"
+      },
+      {
+        "file": "ping_notify.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.46,
+        "description": "Notification ping"
+      },
+      {
+        "file": "pop_bubble.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 1.01,
+        "description": "UI bubble pop"
+      },
+      {
+        "file": "pop_crisp.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.37,
+        "description": "Crisp card/pill pop"
+      },
+      {
+        "file": "pop_dry.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.22,
+        "description": "Ultra-tight dry pop"
+      },
+      {
+        "file": "ui_chime_rise.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 1.44,
+        "description": "Ascending marimba UI chime"
+      },
+      {
+        "file": "ui_scifi_beep.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.96,
+        "description": "Subtle cyber tech UI beep"
+      },
+      {
+        "file": "ui_start.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.97,
+        "description": "Crisp double-tone UI start chime"
+      },
+      {
+        "file": "ui_tone.wav",
+        "category": "UI_Alerts",
+        "duration_sec": 0.58,
+        "description": "Single glass UI ping"
+      }
+    ],
+    "Comedy_Reactions": [
+      {
+        "file": "applause_cheer.wav",
+        "category": "Comedy_Reactions",
+        "duration_sec": 4.5,
+        "description": "Crowd cheer and applause"
+      },
+      {
+        "file": "cartoon_laugh.wav",
+        "category": "Comedy_Reactions",
+        "duration_sec": 1.5,
+        "description": "Playful cartoon mischievous laugh"
+      },
+      {
+        "file": "game_level_up.wav",
+        "category": "Comedy_Reactions",
+        "duration_sec": 1.79,
+        "description": "Ascending retro game level-up"
+      },
+      {
+        "file": "sad_fail_horn.wav",
+        "category": "Comedy_Reactions",
+        "duration_sec": 2.31,
+        "description": "Classic wah-wah-waaah fail horn"
+      }
+    ],
+    "Camera_Foley": [
+      {
+        "file": "camera_digital.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 0.59,
+        "description": "Digital autofocus and shutter click"
+      },
+      {
+        "file": "camera_shutter.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 0.35,
+        "description": "DSLR shutter click"
+      },
+      {
+        "file": "camera_slr.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 0.41,
+        "description": "Crisp SLR camera shutter click"
+      },
+      {
+        "file": "keyboard_type.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 0.5,
+        "description": "Single crisp keystroke tap"
+      },
+      {
+        "file": "keyboard_typing.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 3.5,
+        "description": "Fast mechanical keyboard typing"
+      },
+      {
+        "file": "paper_crumple.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 2.43,
+        "description": "Realistic paper crumple"
+      },
+      {
+        "file": "paper_flick.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 0.15,
+        "description": "Tight crisp paper flick"
+      },
+      {
+        "file": "paper_flip.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 2.5,
+        "description": "Fast book page flips"
+      },
+      {
+        "file": "typewriter_typing.wav",
+        "category": "Camera_Foley",
+        "duration_sec": 3.0,
+        "description": "Classic typewriter keystrokes"
+      }
+    ],
+    "Coins_Magic": [
+      {
+        "file": "cash_payout.wav",
+        "category": "Coins_Magic",
+        "duration_sec": 1.4,
+        "description": "Cash register coin payout"
+      },
+      {
+        "file": "coin_unlock.wav",
+        "category": "Coins_Magic",
+        "duration_sec": 1.31,
+        "description": "Crisp coin unlock chime"
+      },
+      {
+        "file": "coin_win.wav",
+        "category": "Coins_Magic",
+        "duration_sec": 1.33,
+        "description": "Positive coin notification ping"
+      },
+      {
+        "file": "magic_sparkle.wav",
+        "category": "Coins_Magic",
+        "duration_sec": 0.45,
+        "description": "Crisp chime sparkle accent"
+      }
+    ],
+    "Success_Error_Timers": [
+      {
+        "file": "clock_tick_tock.wav",
+        "category": "Success_Error_Timers",
+        "duration_sec": 4.0,
+        "description": "Analog wall clock tick-tock"
+      },
+      {
+        "file": "error_buzz.wav",
+        "category": "Success_Error_Timers",
+        "duration_sec": 0.86,
+        "description": "Game-show wrong answer buzzer"
+      },
+      {
+        "file": "error_short.wav",
+        "category": "Success_Error_Timers",
+        "duration_sec": 0.32,
+        "description": "Short sharp error buzz"
+      },
+      {
+        "file": "success_chime.wav",
+        "category": "Success_Error_Timers",
+        "duration_sec": 1.71,
+        "description": "Bright ascending harp win fanfare"
+      },
+      {
+        "file": "success_ding.wav",
+        "category": "Success_Error_Timers",
+        "duration_sec": 0.79,
+        "description": "Two-note positive reward ding"
+      },
+      {
+        "file": "tension_pulse.wav",
+        "category": "Success_Error_Timers",
+        "duration_sec": 4.5,
+        "description": "Suspense marimba countdown pulse"
+      },
+      {
+        "file": "timer_beeps.wav",
+        "category": "Success_Error_Timers",
+        "duration_sec": 3.2,
+        "description": "Electronic countdown timer beeps"
+      }
+    ],
+    "Impacts_Risers": [
+      {
+        "file": "deep_impact.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 7.88,
+        "description": "Dramatic long trailer boom"
+      },
+      {
+        "file": "impact_big.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 2.94,
+        "description": "Big cinematic trailer boom"
+      },
+      {
+        "file": "impact_cinematic_multi.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 4.03,
+        "description": "Multi-hit cinematic percussion slam"
+      },
+      {
+        "file": "impact_debris.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 3.15,
+        "description": "Heavy collapse debris impact"
+      },
+      {
+        "file": "impact_reverse.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 4.93,
+        "description": "Reverse riser into deep drop"
+      },
+      {
+        "file": "punch_hit.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 0.21,
+        "description": "Tight quick punch hit"
+      },
+      {
+        "file": "riser_short_hit.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 1.5,
+        "description": "Short rising synth into whoosh hit"
+      },
+      {
+        "file": "riser_sweep.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 6.25,
+        "description": "Cinematic tension riser sweep"
+      },
+      {
+        "file": "sub_impact.wav",
+        "category": "Impacts_Risers",
+        "duration_sec": 1.3,
+        "description": "Tight punchy sub bass drop"
+      }
+    ],
+    "Glitch_Tech": [
+      {
+        "file": "electric_zap.wav",
+        "category": "Glitch_Tech",
+        "duration_sec": 0.56,
+        "description": "Crisp electric shock zap"
+      },
+      {
+        "file": "glitch_digital_bleeps.wav",
+        "category": "Glitch_Tech",
+        "duration_sec": 1.25,
+        "description": "Retro digital text glitch bleeps"
+      },
+      {
+        "file": "glitch_electric_arc.wav",
+        "category": "Glitch_Tech",
+        "duration_sec": 2.0,
+        "description": "Electric arc hum glitch"
+      },
+      {
+        "file": "glitch_snap.wav",
+        "category": "Glitch_Tech",
+        "duration_sec": 0.5,
+        "description": "Short radio glitch burst"
+      },
+      {
+        "file": "glitch_static.wav",
+        "category": "Glitch_Tech",
+        "duration_sec": 2.0,
+        "description": "Radio static crackle burst"
+      },
+      {
+        "file": "tech_data_stream.wav",
+        "category": "Glitch_Tech",
+        "duration_sec": 3.61,
+        "description": "High-tech rapid data stream bleeps"
+      }
+    ],
+    "Transitions": [
+      {
+        "file": "fire_sparkle_whoosh.wav",
+        "category": "Transitions",
+        "duration_sec": 2.5,
+        "description": "Crackling fire/sparkle burst"
+      },
+      {
+        "file": "laser_snap.wav",
+        "category": "Transitions",
+        "duration_sec": 0.19,
+        "description": "Crisp short laser snap"
+      },
+      {
+        "file": "swish_fast.wav",
+        "category": "Transitions",
+        "duration_sec": 0.5,
+        "description": "Crisp fast whip-swish for UI cards"
+      },
+      {
+        "file": "swoosh_vacuum.wav",
+        "category": "Transitions",
+        "duration_sec": 0.79,
+        "description": "Crisp short swoosh swipe"
+      },
+      {
+        "file": "swoosh_whip.wav",
+        "category": "Transitions",
+        "duration_sec": 0.22,
+        "description": "Ultra-tight whip crack swoosh"
+      },
+      {
+        "file": "tape_fast_forward.wav",
+        "category": "Transitions",
+        "duration_sec": 3.41,
+        "description": "Reel-to-reel fast forward warp"
+      },
+      {
+        "file": "tape_rewind.wav",
+        "category": "Transitions",
+        "duration_sec": 1.71,
+        "description": "Tape rewind spin-down"
+      },
+      {
+        "file": "tape_warp_rewind.wav",
+        "category": "Transitions",
+        "duration_sec": 3.46,
+        "description": "Warped cartoon rewind effect"
+      },
+      {
+        "file": "transition_scifi_whoosh.wav",
+        "category": "Transitions",
+        "duration_sec": 3.64,
+        "description": "Sci-fi laser whoosh transition"
+      },
+      {
+        "file": "whoosh_cinematic.wav",
+        "category": "Transitions",
+        "duration_sec": 0.97,
+        "description": "Cinematic headline/cut whoosh"
+      },
+      {
+        "file": "whoosh_explosion.wav",
+        "category": "Transitions",
+        "duration_sec": 3.2,
+        "description": "Cinematic whoosh into boom"
+      },
+      {
+        "file": "whoosh_rocket.wav",
+        "category": "Transitions",
+        "duration_sec": 0.55,
+        "description": "Fast rocket whoosh transition"
+      },
+      {
+        "file": "whoosh_transition.wav",
+        "category": "Transitions",
+        "duration_sec": 1.38,
+        "description": "Smooth air transition whoosh"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+    "hookTitle": "Committed by Mistake? Undo It Without Losing Code",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "narration": "Just ran git commit too early and forgot to add a file? Never use git reset hard unless you want to wipe your changes permanently. Run git reset soft HEAD tilde one instead. It undoes the commit while keeping every single modified file staged and ready.",
+    "slides": [
+        {
+            "badge": "Danger • Wipes Your Work",
+            "codeTitle": "terminal.sh",
+            "codeSnippet": "# DO NOT run unless deleting changes:\ngit reset --hard HEAD~1"
+        },
+        {
+            "badge": "Safe • Keeps Files Staged",
+            "codeTitle": "terminal.sh",
+            "codeSnippet": "# Undoes commit, keeps code intact:\ngit reset --soft HEAD~1"
+        }
+    ]
+}

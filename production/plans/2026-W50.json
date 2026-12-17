@@ -1,0 +1,72 @@
+{
+  "week": "2026-W50",
+  "generatedAt": "2026-12-09T00:27:30.150096+00:00",
+  "weeklyTarget": 3,
+  "autoPublish": false,
+  "slots": [
+    {
+      "day": "Monday",
+      "date": "2026-12-07",
+      "publishTime": "14:00",
+      "slotCategory": "AI Systems and Agents",
+      "defaultTemplate": "ai_explainer",
+      "recommendedDuration": {
+        "mode": "extended",
+        "minimumDurationSeconds": 45,
+        "targetDurationSeconds": 55,
+        "maximumDurationSeconds": 60
+      },
+      "contentId": "01_llm_fallback",
+      "topic": "Why Your AI Agent Crashes in Production",
+      "scriptRef": "scripts/01_llm_fallback.json",
+      "template": "ai_explainer",
+      "status": "packaged",
+      "missing": false
+    },
+    {
+      "day": "Wednesday",
+      "date": "2026-12-09",
+      "publishTime": "14:00",
+      "slotCategory": "n8n and Workflow Automation",
+      "defaultTemplate": "workflow_demo",
+      "recommendedDuration": {
+        "mode": "extended",
+        "minimumDurationSeconds": 45,
+        "targetDurationSeconds": 55,
+        "maximumDurationSeconds": 60
+      },
+      "contentId": "01_n8n_env",
+      "topic": "Stop Hardcoding API Keys in n8n Workflows",
+      "scriptRef": "scripts/01_n8n_env.json",
+      "template": "workflow_demo",
+      "status": "rendered",
+      "missing": false
+    },
+    {
+      "day": "Friday",
+      "date": "2026-12-11",
+      "publishTime": "14:00",
+      "slotCategory": "Python and Technical Tutorials",
+      "defaultTemplate": "code_tutorial",
+      "recommendedDuration": {
+        "mode": "standard",
+        "minimumDurationSeconds": 30,
+        "targetDurationSeconds": 45,
+        "maximumDurationSeconds": 60
+      },
+      "contentId": "02_dns_flush_commands",
+      "topic": "Internet Connected But Websites Won't Load?",
+      "scriptRef": "scripts/02_dns_flush_commands.json",
+      "template": "code_tutorial",
+      "status": "rendered",
+      "missing": false
+    }
+  ],
+  "summary": {
+    "assignedCount": 3,
+    "missingSlotsCount": 0,
+    "completedCount": 1,
+    "delayedCount": 0
+  },
+  "delayedJobs": []
+}

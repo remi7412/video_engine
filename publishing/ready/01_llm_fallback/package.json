@@ -1,0 +1,25 @@
+{
+  "videoId": "01_llm_fallback",
+  "packagedAt": "2026-12-08T23:31:08.883141+00:00",
+  "manualUploadOnly": true,
+  "autoPublished": false,
+  "approvedAt": "2026-12-08T23:31:07.606902+00:00",
+  "qcStatus": "passed",
+  "channelName": "Taskeen AIOps",
+  "channelHandle": "@taskeen_aiops",
+  "finalMp4": "publishing/ready/01_llm_fallback/01_llm_fallback.mp4",
+  "fileSizeBytes": 2046912,
+  "suggestedTitle": "Why Your AI Agent Crashes in Production",
+  "description": "Why Your AI Agent Crashes in Production\n\nTaskeen AIOps (@taskeen_aiops) — BUILD AI SYSTEMS THAT WORK\n\n#Shorts #TaskeenAIOps #AI #AIAutomation #AIAgents",
+  "hashtags": [
+    "#Shorts",
+    "#TaskeenAIOps",
+    "#AI",
+    "#AIAutomation",
+    "#AIAgents"
+  ],
+  "thumbnail": null,
+  "suggestedPublishDate": "2026-12-07T14:00:00Z",
+  "contentCategory": "AI Systems and Agents",
+  "durationSeconds": 18.93
+}

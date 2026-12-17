@@ -1,0 +1,27 @@
+{
+  "weeklyTarget": 3,
+  "autoPublish": false,
+  "slots": [
+    {
+      "day": "Monday",
+      "weekdayIndex": 0,
+      "category": "AI Systems and Agents",
+      "defaultTemplate": "ai_explainer",
+      "publishTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "weekdayIndex": 2,
+      "category": "n8n and Workflow Automation",
+      "defaultTemplate": "workflow_demo",
+      "publishTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "weekdayIndex": 4,
+      "category": "Python and Technical Tutorials",
+      "defaultTemplate": "code_tutorial",
+      "publishTime": "14:00"
+    }
+  ]
+}

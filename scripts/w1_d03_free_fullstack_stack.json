@@ -1,0 +1,38 @@
+{
+    "hookTitle": "Launch a Full-Stack AI App for $0",
+    "channelHandle": "@taskeen_aiops",
+    "voice": "hi-IN-MadhurNeural",
+    "narration": "Aapko apna pehla AI web app launch karne ke liye ek rupaya bhi kharch karne ki zaroorat nahi hai. Frontend ko Vercel par host karein, Python FastAPI backend ko Render par deploy karein, aur database ke liye Supabase ka free tier use karein. Ye teenon tools milkar ek production-ready stack banate hain.",
+    "slides": [
+        {
+            "mode": "workflow",
+            "badge": "Day 3/5 • $0 Cloud Stack",
+            "logos": [
+                "vercel",
+                "python",
+                "supabase",
+                "github"
+            ],
+            "nodes": [
+                {
+                    "title": "Next.js Frontend",
+                    "subtitle": "Hosted on Vercel Free",
+                    "logo": "vercel",
+                    "switchOn": true
+                },
+                {
+                    "title": "FastAPI AI Backend",
+                    "subtitle": "Deployed on Render",
+                    "logo": "python",
+                    "switchOn": true
+                },
+                {
+                    "title": "Postgres + Auth",
+                    "subtitle": "Supabase Free Tier",
+                    "logo": "supabase",
+                    "switchOn": true
+                }
+            ]
+        }
+    ]
+}

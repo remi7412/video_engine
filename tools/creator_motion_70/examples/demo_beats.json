@@ -1,0 +1,45 @@
+{
+  "fps": 30,
+  "beats": [
+    {
+      "id": "beat_1_hook",
+      "design": "NB01_comic_pop_hook",
+      "start": 0.2,
+      "end": 2.6,
+      "zone": "lower_card",
+      "props": {
+        "eyebrow": "CREATOR WORKFLOW",
+        "badge": "56 DESIGNS",
+        "title": "Ek Skill, 56 Viral Motion Cards!",
+        "tags": ["Playwright + GSAP", "Zero Manual Edit"]
+      }
+    },
+    {
+      "id": "beat_2_counter",
+      "design": "DC01_split_flap_counter",
+      "start": 2.8,
+      "end": 5.4,
+      "zone": "lower_card",
+      "props": {
+        "tape": "PRESET PACK",
+        "label": "TOTAL ANIMATION DESIGNS",
+        "from": 0,
+        "to": 56,
+        "digits": 2,
+        "suffix": "+"
+      }
+    },
+    {
+      "id": "beat_3_cta",
+      "design": "BC02_comment_cta_pill",
+      "start": 5.6,
+      "end": 8.0,
+      "zone": "bottom_banner",
+      "props": {
+        "prefix": "COMMENT",
+        "keyword": "\"MOTION\"",
+        "sub": "56-design skill setup share kar dunga!"
+      }
+    }
+  ]
+}
