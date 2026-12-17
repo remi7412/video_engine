@@ -1,5 +1,5 @@
 import React from "react";
-import { Audio, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { Audio, Sequence, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { whoosh } from "@remotion/sfx";
 import { SceneItem } from "../types";
 import { TemplateTheme } from "../utils/templates";
@@ -28,32 +28,18 @@ const SceneWrapper: React.FC<{
                 Math.max(1, Math.floor(durationFrames / 2))
             );
 
-    const enterSpring = spring({
-        frame: localFrame,
-        fps,
-        config: { damping: 16, stiffness: 135 },
-    });
+    // Simple, reliable transition: quick fade-in only, no slide/zoom/spring.
+    // The explainer cards already animate — stacking a second spring on
+    // the whole scene causes overlapping / duplicated text.
+    const opacity =
+        transitionType === "cut" || tFrames === 0
+            ? 1
+            : interpolate(localFrame, [0, tFrames], [0, 1], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+              });
 
-    let opacity = 1;
-    let transform = "none";
-
-    if (transitionType === "fade" || transitionType === "crossfade") {
-        const fadeIn =
-            tFrames > 0
-                ? interpolate(localFrame, [0, tFrames], [transitionType === "crossfade" ? 0.15 : 0.25, 1], {
-                    extrapolateLeft: "clamp",
-                    extrapolateRight: "clamp",
-                })
-                : 1;
-        opacity = fadeIn;
-        transform = `translateY(${interpolate(enterSpring, [0, 1], [12, 0])}px)`;
-    } else if (transitionType === "slide") {
-        opacity = enterSpring;
-        transform = `translateX(${interpolate(enterSpring, [0, 1], [48, 0])}px)`;
-    } else if (transitionType === "zoom") {
-        opacity = enterSpring;
-        transform = `scale(${interpolate(enterSpring, [0, 1], [0.92, 1])})`;
-    }
+    const transform = "none";
 
     const renderBody = () => {
         if (scene.explainer) {
@@ -147,6 +133,7 @@ const SceneWrapper: React.FC<{
                 width: "100%",
                 opacity,
                 transform,
+                overflow: "hidden",
             }}
         >
             {renderBody()}
@@ -162,7 +149,7 @@ export const SceneTimeline: React.FC<{
     const { fps } = useVideoConfig();
 
     return (
-        <div style={{ position: "relative", width: "100%" }}>
+        <div style={{ position: "relative", width: "100%", overflow: "hidden" }}>
             {scenes.map((scene, idx) => {
                 const duration = Math.max(1, scene.endFrame - scene.startFrame + 1);
                 const playSfx =
