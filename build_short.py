@@ -68,7 +68,7 @@ PUBLIC_DIR = "public"
 JOBS_DIR = "jobs"
 OUT_DIR = "out"
 
-DEFAULT_VOICE = "en-US-AndrewMultilingualNeural"
+DEFAULT_VOICE = "hi-IN-MadhurNeural"
 DEFAULT_CHANNEL_NAME = "Taskeen AIOps"
 DEFAULT_CHANNEL_HANDLE = "@taskeen_aiops"
 DEFAULT_CHANNEL_TAGLINE = "BUILD AI SYSTEMS THAT WORK"
